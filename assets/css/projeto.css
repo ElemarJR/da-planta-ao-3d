@@ -134,3 +134,9 @@ article p{font-size:16px;margin-bottom:6px}article span{font-size:15px}h3{font-s
 #tours .shared{max-width:970px;margin-bottom:28px}
 figure{position:relative}
 figcaption{position:absolute;bottom:12px;left:12px;color:white;background:#030b27cc;padding:5px 12px;border-radius:20px;font-size:12px}
+
+.eximia{margin-top:36px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(22px,3.5vw,46px);border-radius:22px;background:linear-gradient(110deg,#112976,#0a194a);border:1px solid var(--edge)}
+.eximia h2{max-width:670px;font-size:clamp(24px,2.6vw,38px);letter-spacing:-.035em;line-height:1.2;text-wrap:balance}
+.eximia a{display:inline-flex;align-items:center;gap:12px;flex:none;padding:13px 20px;border-radius:32px;background:var(--blue);font-size:15px;font-weight:700}
+.eximia a:hover{background:#4277ff}
+@media(max-width:760px){.eximia{flex-direction:column;align-items:start;gap:18px}.eximia a{font-size:14px;padding:12px 15px}}

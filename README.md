@@ -16,6 +16,10 @@ A reconstrução é experimental. As dimensões são aproximadas.
 
 Cada passeio tem uma entrada independente. Clique em “Planta original” na introdução para ampliar a imagem original. Os passeios 3D só são carregados ao entrar em cada versão e mantêm seus controles originais, pensados para computador.
 
+## IA na engenharia de software
+
+Quer explorar como aplicar IA no desenvolvimento de software da sua empresa? [Conheça a eximia.co](https://eximia.co/).
+
 ## Executar localmente
 
 Na raiz do projeto, execute `python3 -m http.server 8000 --bind 127.0.0.1` e abra http://127.0.0.1:8000/ no Chrome com aceleração gráfica.

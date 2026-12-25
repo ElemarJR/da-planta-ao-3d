@@ -4,7 +4,7 @@ plan.onclick=e=>{if(e.target===plan)plan.close()};
 const models={
  claude:['Claude Opus 5.6','experiments/claude-opus-5.6-high/dist/index.html'],
  gpt:['GPT Astra 6.3','experiments/gpt-astra-6.3-high/dist/index.html'],
- gemini:['Gemini Neon','experiments/gemini-neon-high/src/index.html']
+ gemini:['Gemini Neon','experiments/gemini-neon-high/dist/index.html']
 };
 const viewer=document.querySelector('#viewer'),main=document.querySelector('main');
 // Only the demos are in scope. Never prefetch all three on the home page.

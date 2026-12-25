@@ -1,0 +1,44 @@
+# Interior Design & Artistic Direction Document
+
+## 1. Architectural Concept: *"Brazilian Contemporary Warm Minimalism"*
+Inspired by contemporary São Paulo and Rio de Janeiro luxury full-floor residences (Studio MK27, Arthur Casas, Jacobsen Arquitetura), the apartment unites monumental architectural restraint with tactile natural materials:
+- **Spatial Dialogue:** The floor plan naturally divides the residence into two distinct material worlds: a luminous **Calacatta Gold marble social & service plane** (`tv_lounge`, `living_room`, `dining_room`, `gourmet_area`, `kitchen`, `laundry`, `social_hall`) and an intimate **brushed European oak private wing** (`corridor_bedrooms`, `master_suite`, `master_closet`, `suite_2`, `suite_3`, `suite_4`).
+- **Tactile Restraint:** Rather than clutter, luxury is expressed through material honesty—bookmatched marble veining, fluted smoked walnut millwork, limewash plaster walls, brushed champagne brass fixtures, woven bouclé textiles, full-grain charcoal & cognac leather, and sculptural greenery.
+- **Lived-In Warmth:** Carefully placed architectural monographs, ceramic vessels, stemmed wine glasses, folded throws, illuminated wine cellar bottles, glowing hearth embers on the south terrace, and curated gallery canvases give every room human warmth without visual noise.
+
+## 2. Material & Color Palette
+
+| Surface Category | Material Specification | Roughness / Finish | Visual Role |
+|---|---|---|---|
+| **Social Floors** | 90×90 cm Calacatta Gold porcelain slabs (warm ivory, soft taupe/gold veins) | Polished satin (`r=0.18`, clearcoat `0.35`) | Luminous daylight bounce across Living, Dining, Gourmet, Service |
+| **Private Floors** | Wide-plank European Brushed Oak (`18 cm × 180 cm` staggered planks) | Matte oil finish (`r=0.58`) | Acoustic and visual warmth across Master Suite & Suites 2–4 |
+| **Bathroom Surfaces** | Honed Roman Travertine & Warm Limestone porcelain | Honed satin (`r=0.38`) | Spa serenity across Master Bath, Baths 2–4, Powder Room, Staff Bath |
+| **Terrace Deck** | Flamed Warm Basalt architectural stone pavers | Matte textured (`r=0.78`) | Indoor-outdoor continuity onto the cantilevered South Terrace |
+| **Architectural Walls** | Warm Alabaster Venetian limewash plaster (`#F2EFE9`) | Dead-matte mineral (`r=0.86`) | Soft light diffusion, museum-like backdrop for art & furniture |
+| **Millwork & Doors** | Fluted Smoked Brazilian Walnut & Matte Warm Greige Lacquer | Satin wood (`r=0.46`) | Vertical rhythm on headboards, media walls, wardrobes, consoles |
+| **Window Frames & Accents** | Matte Black Anodized Aluminum (`#1E2022`) & Brushed Champagne Brass (`#C8A96E`) | Metallic (`m=0.88, r=0.28`) | Crisp graphic framing of panoramic openings and hardware |
+| **Textiles** | Cream Bouclé, Warm Taupe Linen, Deep Espresso Leather, Geometric Wool Rugs | High roughness (`r=0.88–0.94`) | Soft tactile contrast against stone and glass |
+
+## 3. Room-by-Room Interior Identity (All 24 Spaces)
+1. **Grand Formal Living Room:** Monumental cream bouclé sofa backed by a fluted walnut console; pair of iconic mid-century black-leather lounge chairs with ottomans flanking a walnut side table; sculptural solid-oak square coffee table with art books & travertine tray; woven oatmeal wool rug; linear architectural cove lighting + brass sculptural chandelier.
+2. **Home Theater & TV Lounge:** Plush warm-taupe L-shaped sectional anchored on a diamond-patterned ivory geometric rug; pair of cream swivel accent chairs; floating walnut media console beneath an 85" ultra-thin matte OLED display; slatted walnut acoustic wall backdrop.
+3. **South Panoramic Terrace:** Framed by a 3.0 m wide sliding glass portal; facing ivory outdoor loveseats with weather-linen cushions; terracotta/walnut cylindrical planters at the entry piers; linear stone bioethanol fire-pit glowing softly against the glass balustrade overlooking the skyline.
+4. **Formal Dining Room:** 3.0 m smoked walnut 10-seat dining table surrounded by charcoal-upholstered sculptural chairs; linear brushed-brass floating LED pendant bar suspended directly over the table axis; dual indoor Ficus/Olive trees in stone planters anchoring the panoramic east glass corner.
+5. **Gourmet Balcony & Bar:** Integrated blonde-oak & white-quartz social island with secondary cooktop and 8 cream upholstered bar chairs; full-width white marble gourmet counter against the north wall featuring a stainless-steel recessed Brazilian *churrasqueira* (barbecue grill), bar sink, and stone chimney hood.
+6. **Walk-in Wine Cellar (Adega):** Full-height glass door opening off the gourmet hall; dark walnut honeycomb wine racking stocked with backlit wine bottles; warm amber LED shelf grazing; small marble tasting ledge.
+7. **Chef's Kitchen & Dry Pantry:** U-shaped crisp white quartz countertops with matte greige cabinetry, stainless French-door refrigerator, 5-burner gas cooktop with stainless chimney hood, under-window double basin sink, pendant prep lighting; adjacent walk-in Pantry stocked with wooden shelving, glass canisters, and ceramic storage.
+8. **Social Elevator Gallery & Powder Room (Lavabo):** Fluted slatted display bar console along the south stairwell core; twin brushed-bronze elevator doors framed in marble surrounds; jewel-box Powder Room featuring a monolithic carved Calacatta pedestal sink, backlit circular brass mirror, wall-hung toilet, and warm pendant drop light.
+9. **Intimate Bedroom Gallery & Corridor:** Long walnut credenza topped with framed gallery artwork and sculptural table lamps; recessed ceiling downlights creating an inviting rhythmic gallery perspective leading north to the Master Suite.
+10. **Master Suite:** Hotel-caliber sanctuary featuring a floating Super-King upholstered platform bed against a wide fluted walnut headboard wall, twin walnut nightstands with brass globe sconces, opposite oak media console beneath panoramic north glazing, and three ivory bouclé reading armchairs grouped in the sunlit corners.
+11. **Master Walk-in Closet:** Boutique dressing room with illuminated glass-front wardrobe doors along the south wall, drawer cabinetry along the north, and a central 3-module tufted ivory ottoman island on a plush wool rug.
+12. **Master Spa Bathroom:** Architectural spa centered around a quarter-round corner whirlpool Jacuzzi tub beneath a frosted north window, double-sink Calacatta vanity with twin backlit mirrors, and signature symmetrical "His & Hers" private wet rooms (each with wall-hung WC, frameless glass rain-shower enclosure, and brass thermostatic fixtures).
+13. **Suites 2, 3 & 4 + Split En-Suite Bathrooms:** Distinct yet cohesive bedroom palettes (Suite 2: slate-navy & oak; Suite 3: warm dove-gray & taupe; Suite 4: deep indigo & walnut), each with Queen upholstered bed, nightstands, study desk & ergonomic chair, floor-to-ceiling wardrobes, open dressing vanity alcove, and tiled walk-in glass shower + WC.
+14. **Laundry Gallery, Service Hall & Staff Suite/Bath:** Crisp functional elegance—front-load washer/dryer bank, utility sink & folding counter in the Laundry; brushed steel service elevator portal; comfortable Staff Bedroom with single upholstered bed, reading lamp, and built-in wardrobe; cleanly tiled Staff Bathroom with walk-in shower, WC, and vanity.
+
+## 4. Visual Identity of the Three Visualization Modes
+
+| Attribute | Photorealistic Mode | Cinematic Mode | Architectural Model Mode |
+|---|---|---|---|
+| **Lighting Rig** | Physically balanced clear-sky daylight + soft sun key (`5600K`) + subtle interior fill + realistic PMREM sky reflections | Dramatic low-angle golden-hour raking sun (`3400K`, elevation 18°) vs. cool twilight indigo ambient (`#283A5E`) + luminous warm `2700K` interior pools & volumetric sunbeams | Bright soft omnidirectional gallery studio lighting (`5200K`) over a crisp matte architectural plinth with gentle soft contact shadows |
+| **Materials** | Full PBR textures (marble clearcoat, oak grain, travertine, fabric sheen, metallic brass, crisp reflections) | Enhanced contrast PBR + heightened warm emissive accents (pendants, cove LEDs, fireplace embers, wine rack glow) | Genuine architectural maquette material swap: alabaster museum-board walls (`#F5F3EE`), warm pale basswood timber floors & furniture (`#DFC8A6`), architectural graphite structural cores (`#4A4F58`), frosted blue-tint acrylic glazing, crisp dark architectural edge lines |
+| **Post-Processing** | ACES Filmic natural tone mapping (`exp=1.08`), crisp antialiasing, subtle contact shadows, zero artificial haze | Filmic contrast grade, selective high-threshold warm bloom (`threshold=0.92, strength=0.32`), subtle atmospheric depth & cinematic vignette | Clean neutral linear/ACES presentation (`exp=1.02`), zero bloom, optional floating metric room dimension badges & automatic cutaway readability |

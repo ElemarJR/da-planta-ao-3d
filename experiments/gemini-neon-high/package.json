@@ -1,0 +1,25 @@
+{
+  "name": "apartment-3d-viz",
+  "version": "1.1.0",
+  "description": "Vera Mendes 4-Suite Full-Floor Luxury Residence — Interactive Real-Time 3D Architectural Experience",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build && node tools/pack_standalone.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "ux-test": "node tools/capture_and_verify.mjs ux-test",
+    "benchmark": "node tools/capture_and_verify.mjs benchmark",
+    "gallery": "node tools/capture_and_verify.mjs gallery",
+    "videos": "node tools/capture_and_verify.mjs videos"
+  },
+  "dependencies": {
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.184.0",
+    "playwright-core": "^1.59.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5"
+  }
+}

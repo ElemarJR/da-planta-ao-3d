@@ -67,7 +67,7 @@ function fallback(){
 const query=new URLSearchParams(location.search).get('modelo');
 const first=Object.hasOwn(presets,query)?query:'claude';
 async function unpack(id){
- const r=await fetch('assets/scene/'+id+'.pack');
+ const r=await fetch('assets/scene/'+id+'.pack'+(id==='gemini'?'?v=8':''));
  if(!r.ok)throw Error(id);
  const raw=new Uint8Array(await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
  let pos=0;
@@ -102,7 +102,7 @@ async function launch(){
  const downloads=new Map();
  function prepare(id){
   if(!downloads.has(id)){
-   const img=new Image();img.src='assets/images/'+presets[id].file+'.webp';
+   const img=new Image();img.src='assets/images/'+presets[id].file+'.webp'+(id==='gemini'?'?v=8':'');
    const result=Promise.all([unpack(id),img.decode()]).then(([data])=>({data,img}));
    result.catch(()=>downloads.delete(id));
    downloads.set(id,result);

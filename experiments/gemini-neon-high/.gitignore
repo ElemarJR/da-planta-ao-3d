@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Temporary build / video frame staging
+videos/_frames/
+gallery/preview/
+*.zip

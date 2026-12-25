@@ -24,7 +24,7 @@ As posições da câmera na imagem original são (387, 934) para GPT, (455, 925)
 
 ## Passeios virtuais
 
-Cada passeio tem uma entrada independente. Clique em “Planta original” na introdução para ampliar a imagem original. Os passeios 3D só são carregados ao entrar em cada versão e mantêm seus controles originais, pensados para computador.
+Cada passeio tem uma entrada independente. Clique em “Planta original” na introdução para ampliar a imagem original. Os passeios mantêm seus controles originais, pensados para computador.
 
 ## IA na engenharia de software
 
@@ -52,7 +52,9 @@ Ao atualizar os arquivos de uma demo, execute `node tools/demo-manifest.mjs` na 
 
 - A raiz reúne a página inicial, a planta e o prompt original.
 - [assets](assets/) contém os estilos, scripts, imagens e fontes do site.
-- [experiments](experiments/) reúne as três versões distribuídas para navegador. Cada pasta contém uma cópia do aplicativo em `src/`, com o arquivo de entrada `index.html`.
+- [Claude Opus 5.6](experiments/claude-opus-5.6-high/) inclui o [código-fonte](experiments/claude-opus-5.6-high/src/), o modelo, as ferramentas de geração, a galeria e a documentação original. O site abre [dist/index.html](experiments/claude-opus-5.6-high/dist/index.html). Consulte o [README do Claude](experiments/claude-opus-5.6-high/README.md) para recompilar o projeto.
+- Os arquivos `src/packs.js` e `src/app.js` do Claude são adaptações do site para encaminhar o endereço antigo a `dist/`. O processo de compilação gera os arquivos de distribuição a partir de `src/main.js` e dos recursos do projeto.
+- [GPT](experiments/gpt-astra-6.3-high/src/) e [Gemini](experiments/gemini-neon-high/src/) mantêm as distribuições para navegador em `src/`.
 - [licenses](licenses/) reúne os avisos das fontes, do Three.js e do [GitHub Corners](https://tholman.com/github-corners/).
 
 ## Publicação

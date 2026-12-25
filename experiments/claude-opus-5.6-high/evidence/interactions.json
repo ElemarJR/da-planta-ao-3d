@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-23 11:36:04",
+ "passed": 58,
+ "total": 59,
+ "results": [
+  {
+   "test": "starts in photoreal walk mode",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "key 2 selects cine",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "key 3 selects model",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "key 1 selects photo",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "button Cinematic",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "button Model",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "button Photoreal",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "mode switch keeps position",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "W walks forward",
+   "passed": true,
+   "detail": "[0.527482361850986, 1.62, 9.304327239159445]"
+  },
+  {
+   "test": "eye height constant",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "drag rotates the view",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "Shift accelerates",
+   "passed": true,
+   "detail": "[0.3461051811785989, 0.7280760801779298]"
+  },
+  {
+   "test": "random walk never enters or crosses walls",
+   "passed": true,
+   "detail": "{'steps': 46500, 'cross': 0, 'inside': 0}"
+  },
+  {
+   "test": "every closed door blocks",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "test": "open doors let people through (lifts and service landing excluded)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "test": "door closes over time",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "door geometry moves",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "click on a door toggles it",
+   "passed": true,
+   "detail": "[560, 120, 'door:D08']"
+  },
+  {
+   "test": "64 fixtures, each one drives a baked light layer",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "test": "all lights off from the panel",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "all lights on again",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "time slider changes the hour",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "night turns the sun off",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "curtains and blinds close",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "closed curtains dim daylight in the room",
+   "passed": true,
+   "detail": "0.28"
+  },
+  {
+   "test": "unfurnished mode",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "architecture unchanged when unfurnished",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "furniture colliders removed",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "dimensions on",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "dimension layer drawn",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "V: fly",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "E rises",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "orbit mode",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "ceilings hidden in orbit",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "drag orbits",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "wheel zooms",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "shift-drag pans",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "top view",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "camera-facing walls hide",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "single wall hides",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "every room reachable from the plan",
+   "passed": false,
+   "detail": "[('gourmet', 'social'), ('study', 'corridor')]"
+  },
+  {
+   "test": "click on the plan walks to the kitchen",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "plan view Generated",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "plan view Overlay",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "plan view Original",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "comparison mode",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "comparison camera is orthographic",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "Esc leaves comparison",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "tour starts",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "tour pauses",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "tour resumes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "tour stops and returns control",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "tour path never touches walls (8 cm margin)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "test": "tour visits the main rooms",
+   "passed": true,
+   "detail": "['social', 'terrace', 'kitchen', 'laundry', 'corridor', 'linen', 'study', 'master_ante', 'master', 'closet', 'master_bath', 'suite1', 'suite2', 'suite3', 'lav_ante', 'lavabo']"
+  },
+  {
+   "test": "R resets the camera",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "restore brings back the default scene",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "H hides the interface",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "H brings it back",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "no console errors",
+   "passed": true,
+   "detail": "[]"
+  }
+ ]
+}

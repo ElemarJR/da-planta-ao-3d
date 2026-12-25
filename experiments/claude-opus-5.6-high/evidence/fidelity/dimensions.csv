@@ -1,0 +1,28 @@
+dimension,from,to,model_m,plan_measured_m,deviation_pct
+"Overall width, west pier to east pier",C09a.W,C14.E,17.314,17.314,-0.0
+"Overall depth, master north pier to south pier",C01a.N,C13a.S,24.038,24.038,0.0
+Master bedroom depth,C01a.S,M-S1.N,3.404,3.404,-0.0
+Master bedroom width,M-W2.E,M-E1.W,6.975,6.964,0.17
+Suite 1 width,C04a.E,CR-1.W,3.649,3.665,-0.42
+Suite 1 depth (north wall to desk wall),S1-N.S,B1-N.N,3.681,3.682,-0.01
+Suite 2 depth (desk wall to south wall),B2-S.S,S23.N,3.313,3.304,0.29
+Suite 3 depth (desk wall to south wall),B3-S.S,S3-S.N,3.327,3.322,0.15
+Bath 1 depth,B1-N.S,B12.N,1.43,1.436,-0.39
+Bath 2 depth,B12.S,B2-S.N,1.431,1.433,-0.14
+Bath 3 depth,S23.S,B3-S.N,1.422,1.421,0.04
+Corridor clear width,CR-2.E,K-W.W,1.123,1.123,0.01
+Building core width,K-W.W,K-E.E,5.508,5.488,0.37
+Building core depth,K-N.N,K-S.S,5.917,5.913,0.05
+"Lift shafts, clear width",E-W.E,E-E.W,3.782,3.782,0.0
+Master bath width,M-E3.E,MB-P3.W,1.951,1.95,0.04
+Master bath depth,MB-N2.S,L-N1.N,3.978,3.977,0.02
+Closet depth,M-S1.S,L-N1.N,2.526,2.528,-0.08
+Kitchen depth,C15.S,KT-S.N,2.596,2.595,0.04
+Wine cellar + pantry length,SH-E2.S,WN-S2.N,2.594,2.599,-0.2
+Powder room depth,LV-N.S,LV-S.N,2.024,2.022,0.1
+Staff room depth (to block),SB-N.S,C15.N,1.904,1.904,-0.0
+Linen gallery depth,K-S.S,E-N.N,1.35,1.35,0.0
+"Social area depth, lift wall to south pier",E-S3.S,C12.N,5.525,5.536,-0.19
+"Social width, west pier to south-east pier",C10a.E,C13b.W,13.257,13.25,0.05
+South piers C11-C12 clear,C11.E,C12.W,4.06,4.07,-0.26
+South piers C12-C13 clear,C12.E,C13a.W,2.438,2.453,-0.61

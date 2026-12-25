@@ -1,0 +1,5 @@
+// One continuous walk through every room. The route was computed on the collision model (tools/verify/route.mjs), so it never crosses walls or furniture.
+import W from './walk.json';import {clamp,mix} from '../gl.js';
+const L=[0];for(let i=1;i<W.length;i++)L.push(L[i-1]+Math.hypot(W[i][0]-W[i-1][0],W[i][1]-W[i-1][1]));export const LEN=L[L.length-1];
+const at=s=>{s=clamp(s,0,LEN);let a=0,b=W.length-1;while(b-a>1){const m=a+b>>1;L[m]<=s?a=m:b=m}const f=(s-L[a])/Math.max(1e-6,L[b]-L[a]);return[mix(W[a][0],W[b][0],f),mix(W[a][1],W[b][1],f)]};
+export function* oneTake(A,R){const n=A.nav,T=R.s.d;let t=0,yaw=null,rate=0;while(true){const u=clamp(t/T,0,1),e=u*.96+.04*(u*u*(3-2*u)),s=e*LEN,p=at(s),q=at(s+1.15),r=at(s+.5);const a=Math.atan2(q[0]*.7+r[0]*.3-p[0],-(q[1]*.7+r[1]*.3-p[1]));if(yaw===null)yaw=a;else{let d=a-yaw;d=Math.atan2(Math.sin(d),Math.cos(d));const want=clamp(d*2.6,-1.5,1.5);rate+=(want-rate)*.09;yaw+=rate/30}n.mode='free';n.pos=[p[0],1.6,p[1]];n.yaw=n.ty=yaw;n.pitch=n.tp=-.085;n.fov=n.fovT=66;t+=yield}}

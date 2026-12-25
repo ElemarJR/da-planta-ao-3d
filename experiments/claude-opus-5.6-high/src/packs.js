@@ -1,1 +1,2 @@
-window.__PACKS=[["geometry.js",14341871],["model.js",1408112],["materials1.js",2814897],["materials2.js",7533293],["materials3.js",5180351],["light_A_hi.js",7425235],["light_A_lo.js",4609713],["light_B_hi.js",8994891],["light_B_lo.js",5370777],["light_U_hi.js",8533791],["light_U_lo.js",4650225],["light_V.js",20602434]];
+// Site compatibility only. The original HTML template also served as the old public URL.
+location.replace('../dist/index.html' + location.search + location.hash);

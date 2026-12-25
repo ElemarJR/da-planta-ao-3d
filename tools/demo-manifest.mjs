@@ -2,7 +2,9 @@
 import { readdirSync,readFileSync,writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 const files={};
-for(const name of readdirSync('experiments',{recursive:true,withFileTypes:true})){
+// The source archive, documentation and gallery are not browser dependencies.
+const roots=['claude-opus-5.6-high/dist','gemini-neon-high/src','gpt-astra-6.3-high/src'];
+for(const root of roots)for(const name of readdirSync('experiments/'+root,{recursive:true,withFileTypes:true})){
  if(!name.isFile()||name.name.startsWith('.'))continue;
  const path=name.parentPath+'/'+name.name;
  const data=readFileSync(path);

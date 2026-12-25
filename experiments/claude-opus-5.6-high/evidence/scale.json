@@ -1,0 +1,17 @@
+{
+ "pitches_px": {
+  "x_dining": 23.5,
+  "x_south": 23.5,
+  "x_laundry": 23.5,
+  "y_social": 47.0
+ },
+ "ratio": 2.0,
+ "m_per_px_if_60cm": 0.025532,
+ "cross_checks_m": {
+  "queen mattress width (59 px, std 1.58)": 1.506,
+  "king mattress width (74 px, std 1.93)": 1.889,
+  "WC length (25.5 px, std 0.65)": 0.651,
+  "suite door leaf (30.5 px, std 0.80)": 0.779,
+  "counter depth (24.5 px, std 0.60-0.65)": 0.626
+ }
+}

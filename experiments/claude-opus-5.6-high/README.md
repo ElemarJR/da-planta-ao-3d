@@ -1,69 +1,50 @@
-# Residence, 4 suites: floor plan to real-time 3D
+# Claude Opus 5.6 · Residence, 4 suites
 
-A fully navigable apartment generated from one floor-plan image. Runs in a browser, offline, with no installation.
+[Todos os experimentos](../README.md) · [Planta](../../planta.png) · [Prompt](../../prompt.md)
 
-## Launch
-1. **Simplest:** open `dist/index.html` in Google Chrome (double click). Everything is packed in local script files, so no server is needed.
-2. **With a local server** (recommended for benchmarks): from the project root run `python3 -m http.server 8080 --directory dist` and open http://localhost:8080. On macOS, `start.command` does this.
+**[Entrar no apartamento](https://elemarjr.github.io/da-planta-ao-3d/#claude)** · [Ver a construção](https://elemarjr.github.io/da-planta-ao-3d/?modelo=claude) · [Abrir o código](src/main.js)
 
-Prerequisites: a browser with WebGL 2 (Chrome 113+, Edge, Safari 17+, Firefox 115+). About 1.2 GB of free graphics memory at default quality.
+[![Sala de estar na versão do Claude](../../assets/images/claude.webp)](https://elemarjr.github.io/da-planta-ao-3d/#claude)
 
-## Controls
-| Input | Action |
-|---|---|
-| W A S D or arrows | move |
-| drag, or double-click to capture the mouse (Esc releases) | look |
-| Shift | faster |
-| Q / E | down / up in Fly |
-| click or F | open or close doors, sliding windows, curtains, blinds; switch a lamp |
-| 1 2 3 | Photoreal, Cinematic, Architectural model |
-| V | Walk, Fly, Orbit |
-| T, Space | cinematic tour, pause |
-| C | compare with the supplied plan |
-| M, N | floor plan card, dimensions |
-| R, H, P | reset camera, hide interface, save image |
-| G, Shift+G | performance meter, cost of each render pass |
-| Orbit | drag rotates, right-drag or Shift-drag pans, wheel zooms, double-click a room to enter |
+O Claude separou a construção do apartamento em duas etapas. Ferramentas em Python e C++ geram a geometria, os materiais e parte da iluminação. No navegador, o renderizador WebGL 2 combina esses dados com a posição da câmera, o horário e as ações do visitante.
 
-The panel on the right has time of day, individual lamps, each curtain and blind, furnished or unfurnished, ceilings, section height, wall visibility, 3D plan overlay and quality (Adaptive, High, Maximum). `?lang=pt` or `?lang=en` forces the language.
+## Como explorar
 
-## Build from source
-```
-npm install                                   # esbuild and the UI font
-pip install numpy scipy opencv-python shapely mapbox_earcut playwright
-sh tools/baker/build.sh                       # needs Embree 4.3 and Open Image Denoise 2.3 in $RT (default /opt/rt)
-python3 tools/canonical/build_model.py        # plan_trace.py -> model/apartment.json
-python3 tools/scene/textures.py && python3 tools/scene/pack_textures.py
-LMRES=2048 python3 tools/scene/export.py      # meshes, light slots, probes
-./build/baker build/scene.bin build/bake 64 128 f && ./build/baker build/scene.bin build/bake 64 8 u
-python3 tools/baker/pack.py && node tools/build.mjs
-```
-Only code changed: `node tools/build.mjs --code`.
+Na sala, mude a hora do dia e feche as cortinas. Observe como varia a luz sobre o piso. Parte da iluminação indireta foi calculada com as portas abertas, por isso o efeito de fechá-las é aproximado.
 
-## Structure
-| Path | Content |
-|---|---|
-| `dist/` | the application |
-| `model/apartment.json` | canonical model: single source of truth for geometry |
-| `tools/canonical/` | plan trace in pixels, sub-pixel refinement, model builder with self-checks |
-| `tools/whitebox/` | C++ low-fidelity renderer: orthographic plan, sections, isometrics |
-| `tools/scene/` | procedural geometry, furniture, textures, exporter |
-| `tools/baker/` | C++ global-illumination baker and packer |
-| `tools/verify/` | fidelity, reachability, interaction, image, video and benchmark scripts |
-| `src/` | renderer, navigation, lighting, interface |
-| `docs/`, `evidence/` | documents, reports, measurements, images |
+| Ação | Controle |
+| --- | --- |
+| Caminhar e olhar ao redor | `WASD` ou setas e arraste do mouse |
+| Alternar caminhada, voo e órbita | `V` |
+| Interagir com portas, cortinas ou luzes | Clique ou pressione `F` |
+| Iniciar e pausar o passeio | `T` e barra de espaço |
+| Comparar com a planta | `C` |
 
-## Benchmark
-Open the application with `?bench=1` (or `#bench-1`): it warms up, then runs a 60-second scripted path with interactions in each visual mode at 1920 x 1080 and shows the results. `?bench=full` adds repeated runs for memory growth. Keep the tab visible.
+## Onde está cada parte
 
-## Reproduce the verification
-```
-python3 tools/verify/measure_scale.py; sh tools/whitebox/build_and_run.sh; python3 tools/verify/fidelity.py
-node tools/verify/reach.mjs                   # every room reachable on foot
-python3 tools/verify/interactions.py          # interaction tests
-python3 tools/verify/gallery.py               # image gallery
-python3 tools/verify/video.py tour out.mp4 1280x720 24   # walkthrough recording (not yet run)
+| Caminho | O que você encontra |
+| --- | --- |
+| [dist/](dist/) | Aplicação pronta e pacotes de recursos |
+| [model/apartment.json](model/apartment.json) e [tools/canonical/](tools/canonical/) | Modelo do apartamento e scripts que verificam o traçado |
+| [src/main.js](src/main.js), [renderer.js](src/renderer.js) e [nav.js](src/nav.js) | Inicialização, renderização e navegação |
+| [tools/scene/](tools/scene/) e [tools/baker/](tools/baker/) | Geração de móveis, texturas e iluminação indireta |
+| [gallery/](gallery/) e [evidence/](evidence/) | Imagens dos cômodos, medições e verificações |
+
+## Executar e recompilar
+
+Para visitar sem internet, mantenha [dist/](dist/) inteira e abra [dist/index.html](dist/index.html) no Chrome com aceleração gráfica. No macOS, [start.command](start.command) também permite servir a demo localmente.
+
+Se você mudou só o JavaScript ou a interface, execute nesta pasta com Node.js e npm. O comando atualiza os arquivos de `dist/` e reutiliza os recursos já gerados.
+
+```sh
+npm ci
+node tools/build.mjs --code
 ```
 
-## Known limitations
-See `docs/MISSION_REPORT.md`. In short: indirect light is precomputed for doors open; closing a door scales the light coming through it instead of recomputing bounces. Closing curtains scales daylight per room. Mirrors other than the nearest visible one show an approximate reflection.
+Para gerar a cena completa, siga o [guia técnico original](GUIA-TECNICO.md). Essa etapa também usa Python, C++, Embree e Open Image Denoise. Os arquivos `src/packs.js` e `src/app.js` mantêm o endereço antigo da demo funcionando. A entrada da aplicação é `src/main.js`.
+
+## Documentação e verificações
+
+- [Estrutura do projeto](structure.md) e [relatório do experimento](docs/MISSION_REPORT.md).
+- [Fidelidade à planta](docs/FIDELITY_REPORT.md) e [desempenho](docs/PERFORMANCE_REPORT.md).
+- [Scripts de verificação](tools/verify/) para testar circulação e interações.

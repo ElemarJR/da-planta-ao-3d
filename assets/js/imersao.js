@@ -61,11 +61,64 @@ function fallback(){
  $('.status').textContent='';stage.classList.remove('busy');
  stage.style.setProperty('--start',1);$('.chapter').classList.remove('gone');
  track.classList.add('static');stage.classList.remove('ready');
- $('.start').innerHTML='Escolher passeio ↘';
+ $('.start').innerHTML='Escolher passeio ↘';$('.start').onclick=animate;
+}
+const query=new URLSearchParams(location.search).get('modelo');
+const first=Object.hasOwn(presets,query)?query:'claude';
+async function unpack(id){
+ const r=await fetch('assets/scene/'+id+'.pack');
+ if(!r.ok)throw Error(id);
+ const raw=new Uint8Array(await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+ let pos=0;
+ function read(){
+  let value=0,shift=0;
+  while(pos<raw.length&&shift<32){
+   const b=raw[pos++];value|=(b&127)<<shift;
+   if(b<128)return value;
+   shift+=7;
+  }
+  throw Error('Invalid mesh');
+ }
+ function decode(array,stride){
+  for(let j=0;j<array.length;j++){
+   const n=read();
+   array[j]=(j<stride?0:array[j-stride])+((n>>>1)^-(n&1));
+  }
+  return array;
+ }
+ return ['arch','furniture','ceiling'].map(name=>{
+  const v=read(),i=read(),l=read();
+  const vertices=decode(new Int16Array(v),3);
+  return {name,positions:Float32Array.from(vertices,x=>x*.001),indices:decode(new Uint32Array(i),1),lines:decode(new Uint32Array(l),1)};
+ });
 }
 async function launch(){
- if(motion.matches)return fallback();
- const T=await import('../scene/three.module.js');
+ if(motion.matches||!window.DecompressionStream)return fallback();
+ if($('main').hidden)await new Promise(resolve=>{
+  function resume(){if(!$('main').hidden){removeEventListener('hashchange',resume);resolve()}}
+  addEventListener('hashchange',resume);
+ });
+ const downloads=new Map();
+ function prepare(id){
+  if(!downloads.has(id)){
+   const img=new Image();img.src='assets/images/'+presets[id].file+'.webp';
+   const result=Promise.all([unpack(id),img.decode()]).then(([data])=>({data,img}));
+   result.catch(()=>downloads.delete(id));
+   downloads.set(id,result);
+  }
+  return downloads.get(id);
+ }
+ let selected=first,queued=false;
+ function queue(id){
+  queued=true;selected=id;
+  identify(id);
+  $('.status').textContent='Preparando '+presets[id].name+'…';
+  prepare(id);
+ }
+ identify(first);prepare(first);
+ selector.forEach(b=>b.onclick=()=>queue(b.dataset.model));
+ $('.start').onclick=()=>queue(selected);
+ const [T]=await Promise.all([import('../scene/three.min.js'),$('#placeholder').decode()]);
  const renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'low-power'});
  // Cut the furniture mesh and its outlines along the same moving plane.
  renderer.localClippingEnabled=true;
@@ -75,16 +128,15 @@ async function launch(){
  const scene=new T.Scene(),camera=new T.PerspectiveCamera(56,1,.045,100);
  const target=new T.Vector3(),eye=new T.Vector3(-96/43,1.56,373/43),focus=new T.Vector3(67/43,1.15,288/43);
  const spot3=new T.Vector3((365-368)/43,.05,(866-547)/43);
- const texture=new T.TextureLoader().loadAsync('planta.png');
- const load=async (model,name)=>{
-  const prefix=model==='gemini'?'':model+'-';
-  const r=await fetch('assets/scene/'+prefix+name+'.bin');if(!r.ok)throw Error(name);
-  const buf=await r.arrayBuffer(),[v,i,l]=new Uint32Array(buf,0,3);
+ const texture=new T.Texture($('#placeholder'));
+ texture.needsUpdate=true;
+ function load({name,positions,indices,lines:lineIndex}){
   const geom=new T.BufferGeometry(),edges=new T.BufferGeometry();
-  function coords(off,n){return new T.BufferAttribute(Float32Array.from(new Int16Array(buf,off,n),x=>x*.001),3)}
-  geom.setAttribute('position',coords(12,v));
-  geom.setIndex(new T.BufferAttribute(new Uint32Array(buf.slice(12+2*v,12+2*v+i*4)),1));
-  edges.setAttribute('position',coords(12+2*v+i*4,l));
+  const points=new T.BufferAttribute(positions,3);
+  geom.setAttribute('position',points);
+  geom.setIndex(new T.BufferAttribute(indices,1));
+  edges.setAttribute('position',points);
+  edges.setIndex(new T.BufferAttribute(lineIndex,1));
   const group=new T.Group();
   const mat=new T.ShaderMaterial({
    uniforms:{sweep,progress,level,interior:{value:name==='furniture'?1:0}},side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:2,
@@ -121,8 +173,7 @@ async function launch(){
   const cfg=presets[id];
   $('.status').textContent='Preparando '+cfg.name+'…';
   if(!cache.has(id)){
-   const img=new Image();img.src='assets/images/'+cfg.file+'.jpg';
-   cache.set(id,Promise.all([load(id,'arch'),load(id,'furniture'),load(id,'ceiling'),img.decode().then(()=>img)]));
+   cache.set(id,prepare(id).then(({data,img})=>[...data.map(load),img]));
   }
   let parts;
   try{parts=await cache.get(id)}catch(error){
@@ -152,7 +203,7 @@ async function launch(){
   }
   draw();
  }
- const map=await texture;
+ const map=texture;
  const sheet=new T.Mesh(new T.PlaneGeometry(736/43,1094/43),new T.ShaderMaterial({
    uniforms:{plan:{value:map},amount:{value:0}},transparent:true,depthWrite:false,
    vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
@@ -178,7 +229,7 @@ async function launch(){
   if(!stage.offsetWidth||canvas.hidden)return;
   const w=stage.clientWidth,h=stage.clientHeight;
   portrait=w<h;ratio=w/h;
-  renderer.setPixelRatio(Math.min(devicePixelRatio,1.6,Math.sqrt(2450000/(w*h))));
+  renderer.setPixelRatio(Math.min(devicePixelRatio,1.35,Math.sqrt(1650000/(w*h))));
   renderer.setSize(w,h,false);camera.aspect=ratio;sweep.value=canvas.width;
   previous=-1;request();
  }
@@ -236,18 +287,17 @@ async function launch(){
   grid.material.opacity=.27*smooth(.01,.15,t)*(1-smooth(.5,.7,t));
   renderer.render(scene,camera);
  }
- const query=new URLSearchParams(location.search).get('modelo');
- const first=Object.hasOwn(presets,query)?query:'claude';
- await choose(first,false);
+ do{
+  const current=selected;
+  await choose(current,false);
+  if(current===selected)break;
+ }while(true);
+ $('.start').onclick=animate;
  stage.classList.add('ready');
  selector.forEach(b=>{b.disabled=false;b.onclick=()=>choose(b.dataset.model,true)});
  addEventListener('scroll',request,{passive:true});new ResizeObserver(size).observe(stage);
  canvas.addEventListener('webglcontextlost',fallback);
  size();
+ if(queued&&stage.offsetWidth&&scrollY<stage.offsetHeight*.2)animate();
 }
-const startButton=$('.start');
-selector.forEach(b=>b.disabled=true);startButton.disabled=true;
-const label=startButton.innerHTML;
-startButton.textContent='Preparando a cena…';
-launch().then(()=>{if(stage.classList.contains('ready'))startButton.innerHTML=label})
- .catch(error=>{console.warn(error);fallback()}).finally(()=>{startButton.disabled=false});
+launch().catch(error=>{console.warn(error);fallback()});

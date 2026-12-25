@@ -88,3 +88,7 @@ main{width:100%}.below{width:min(89%,1290px);margin:auto}.lead h2{font-size:clam
 #steps button:before{content:"";display:block;margin:0 auto 12px;width:12px;height:12px;border:2px solid #bcdcff;border-radius:50%;background:#051841}
 #steps button:is(:hover,[aria-current]):before{background:white;box-shadow:0 0 0 5px #225dff,0 0 20px 5px #246aff}
 @media(max-width:740px){#steps{left:4%;right:16%}#steps button{font-size:0}#steps span{font-size:12px;margin:0}}
+#placeholder{position:absolute;left:71.25%;top:50%;transform:translate(-50%,-50%);height:min(72.5%,59.8vw);width:auto;pointer-events:none}
+#stage.ready #placeholder{display:none}
+@media(orientation:portrait){#placeholder{left:50%;top:62%;height:min(46.9%,114vw)}}
+#placeholder{filter:url(#paper)}

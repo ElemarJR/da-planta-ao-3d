@@ -12,16 +12,18 @@
 <meta property="og:image" content="https://elemarjr.github.io/da-planta-ao-3d/assets/images/social.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/css/projeto.css">
-<link rel="stylesheet" href="assets/css/imersao.css?v=3">
+<link rel="stylesheet" href="assets/css/imersao.css?v=4">
+<link rel="preload" href="assets/images/plan.webp" as="image">
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.1c.5-1 1.9-1.9 3.8-1.9 4 0 4.8 2.5 4.8 6V21h-4v-4.9c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21h-4V9.75Z"/></symbol><symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol><symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></symbol><symbol id="arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="paper" color-interpolation-filters="sRGB"><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -9 -18 -3 29.91 0"/></filter><symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.1c.5-1 1.9-1.9 3.8-1.9 4 0 4.8 2.5 4.8 6V21h-4v-4.9c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21h-4V9.75Z"/></symbol><symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol><symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></symbol><symbol id="arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol></defs></svg>
 
 <main>
 <section id="journey" aria-label="Da planta à sala de estar">
 <div id="stage">
 <div class="grid"></div>
+<img id="placeholder" src="assets/images/plan.webp" alt="" fetchpriority="high">
 <canvas id="architecture" aria-hidden="true"></canvas>
-<img class="finished" src="assets/images/sala-gemini.jpg" alt="Sala de estar da experiência Gemini Neon">
+<img class="finished" alt="">
 <div class="shade"></div>
 <header><a href="https://elemarjr.com/"><svg aria-label="elemar JR." role="img" viewBox="0 0 150 22">
 <g fill="currentColor">
@@ -68,20 +70,20 @@
 <div class="below">
 <section class="intro" id="historia">
 <div class="lead">
-<button class="original" aria-haspopup="dialog" aria-label="Ampliar planta original"><img src="planta.png" alt=""><span>Ponto de partida<b>Planta original ↗</b></span></button>
+<button class="original" aria-haspopup="dialog" aria-label="Ampliar planta original"><img loading="lazy" src="assets/images/plan.webp" alt=""><span>Ponto de partida<b>Planta original ↗</b></span></button>
 <h2>A história do <em>experimento</em></h2>
 <p>Entreguei uma planta baixa e um <a href="#prompt">prompt</a> a três modelos de IA. Queria poder entrar no apartamento e caminhar por ele.</p>
 <a class="watch" href="https://www.youtube.com/watch?v=qjwwlnFqfIU&amp;list=PLUX06415w5mk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>Assista à história no YouTube</a>
 </div>
-<a class="movie" href="https://www.youtube.com/watch?v=qjwwlnFqfIU&amp;list=PLUX06415w5mk" target="_blank" rel="noopener" aria-label="Assistir ao vídeo de Elemar Jr no YouTube"><img src="https://i.ytimg.com/vi/qjwwlnFqfIU/maxresdefault.jpg" width="1280" height="720" alt="Desenvolver software mudou para sempre. Nem eu acredito no que fiz com uma planta baixa e um prompt"><svg class="play" viewBox="0 0 72 50" aria-hidden="true"><rect width="72" height="50" rx="13" fill="#f03"/><path fill="white" d="M29 13.5 49 25 29 36.5Z"/></svg></a>
+<a class="movie" href="https://www.youtube.com/watch?v=qjwwlnFqfIU&amp;list=PLUX06415w5mk" target="_blank" rel="noopener" aria-label="Assistir ao vídeo de Elemar Jr no YouTube"><img loading="lazy" src="https://i.ytimg.com/vi/qjwwlnFqfIU/maxresdefault.jpg" width="1280" height="720" alt="Desenvolver software mudou para sempre. Nem eu acredito no que fiz com uma planta baixa e um prompt"><svg class="play" viewBox="0 0 72 50" aria-hidden="true"><rect width="72" height="50" rx="13" fill="#f03"/><path fill="white" d="M29 13.5 49 25 29 36.5Z"/></svg></a>
 </section>
 <section id="tours" aria-labelledby="tour-title">
 <h2 id="tour-title">O mesmo apartamento, <em>três versões</em></h2>
 <p class="shared">Os três modelos me entregaram um apartamento mobiliado em 3D. Em qualquer versão, posso caminhar pelos cômodos, ver o apartamento de cima, mudar a hora do dia e fazer um passeio guiado.</p>
 <article>
-<a href="#gpt"><figure><img src="assets/images/gpt.jpg" alt="Apartamento visto de cima"><figcaption>Vista inicial</figcaption></figure><div><h3>GPT Astra 6.3</h3><span>Entrar no apartamento <svg aria-hidden="true"><use href="#arrow"/></svg></span></div></a>
-<a href="#claude"><figure><img src="assets/images/claude.jpg" alt="Sala de estar com duas poltronas de madeira"><figcaption>Vista inicial</figcaption></figure><div><h3>Claude Opus 5.6</h3><span>Entrar no apartamento <svg aria-hidden="true"><use href="#arrow"/></svg></span></div></a>
-<a href="#gemini"><figure><img src="assets/images/sala-gemini.jpg" alt="Sala com sofá branco e vista para a cidade"><figcaption>Vista inicial</figcaption></figure><div><h3>Gemini Neon</h3><span>Entrar no apartamento <svg aria-hidden="true"><use href="#arrow"/></svg></span></div></a>
+<a href="#gpt"><figure><img loading="lazy" src="assets/images/gpt.jpg" alt="Apartamento visto de cima"><figcaption>Vista inicial</figcaption></figure><div><h3>GPT Astra 6.3</h3><span>Entrar no apartamento <svg aria-hidden="true"><use href="#arrow"/></svg></span></div></a>
+<a href="#claude"><figure><img loading="lazy" src="assets/images/claude.webp" alt="Sala de estar com duas poltronas de madeira"><figcaption>Vista inicial</figcaption></figure><div><h3>Claude Opus 5.6</h3><span>Entrar no apartamento <svg aria-hidden="true"><use href="#arrow"/></svg></span></div></a>
+<a href="#gemini"><figure><img loading="lazy" src="assets/images/sala-gemini.webp" alt="Sala com sofá branco e vista para a cidade"><figcaption>Vista inicial</figcaption></figure><div><h3>Gemini Neon</h3><span>Entrar no apartamento <svg aria-hidden="true"><use href="#arrow"/></svg></span></div></a>
 </article></section>
 <section id="prompt" aria-labelledby="prompt-title">
 <div><small>Nos bastidores</small><h2 id="prompt-title">O <em>prompt<span>.</span></em></h2>
@@ -108,7 +110,7 @@
 </div>
 <dialog id="plan" aria-label="Planta original">
 <form method="dialog"><b>Planta original</b><a href="planta.png" target="_blank" rel="noopener">Tamanho real ↗</a><button aria-label="Fechar" autofocus>×</button></form>
-<img src="planta.png" alt="Planta original com quatro suítes, sala, cozinha e áreas de circulação">
+<img loading="lazy" src="planta.png" alt="Planta original com quatro suítes, sala, cozinha e áreas de circulação">
 </dialog>
 
-<script src="assets/js/projeto.js?v=3"></script><script type="module" src="assets/js/imersao.js?v=3"></script></body></html>
+<script src="assets/js/projeto.js?v=4"></script><script type="module" src="assets/js/imersao.js?v=4"></script></body></html>

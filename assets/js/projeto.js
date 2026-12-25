@@ -7,16 +7,48 @@ const models={
  gemini:['Gemini Neon','experiments/gemini-neon-high/src/index.html']
 };
 const viewer=document.querySelector('#viewer'),main=document.querySelector('main');
+let transitionTarget='', returnPoint=0;
+document.querySelector('.inside a').addEventListener('click',e=>{
+ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ transitionTarget=e.currentTarget.hash.slice(1);
+ returnPoint=scrollY;
+});
+// Reuse the public camera controls of the two demos without changing their files.
+function alignEntrance(frame,id){
+ const deadline=performance.now()+60000;
+ function ready(){
+  if(!frame.isConnected||performance.now()>deadline)return;
+  const win=frame.contentWindow;
+  if(id==='gpt'&&win.api&&!win.document.getElementById('loading')){
+   win.api.navigation(1,24);
+   frame.dataset.aligned='gpt';
+   return;
+  }
+  if(id==='gemini'&&win.__APP__){
+   win.__APP__.setCameraPosePx(272,920,1.56,435,835,1.15);
+   frame.dataset.aligned='gemini';
+   return;
+  }
+  if(id!=='claude')setTimeout(ready,120);
+ }
+ ready();
+}
 function change(){
  const id=location.hash.slice(1),active=Object.hasOwn(models,id);
  viewer.querySelector('iframe')?.remove();
  main.hidden=active;viewer.hidden=!active;
- if(!active)return;
+ if(!active){
+  if(returnPoint&&!id){const y=returnPoint;requestAnimationFrame(()=>scrollTo(0,y))}
+  returnPoint=0;transitionTarget='';
+  return;
+ }
  for(const a of viewer.querySelectorAll('a:not(#direct)'))a.hash===location.hash?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
  const frame=document.createElement('iframe');
  frame.title=models[id][0];
  frame.allowFullscreen=true;
  frame.src=document.querySelector('#direct').href=models[id][1];
+ if(transitionTarget===id)frame.addEventListener('load',()=>alignEntrance(frame,id),{once:true});
+ transitionTarget='';
  viewer.append(frame);
 }
 window.addEventListener('hashchange',change);change();

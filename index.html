@@ -12,10 +12,17 @@
 <meta property="og:image" content="https://elemarjr.github.io/da-planta-ao-3d/assets/images/social.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/css/projeto.css">
+<link rel="stylesheet" href="assets/css/imersao.css?v=3">
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.1c.5-1 1.9-1.9 3.8-1.9 4 0 4.8 2.5 4.8 6V21h-4v-4.9c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V21h-4V9.75Z"/></symbol><symbol id="i-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol><symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></symbol><symbol id="arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol></defs></svg>
 
 <main>
+<section id="journey" aria-label="Da planta à sala de estar">
+<div id="stage">
+<div class="grid"></div>
+<canvas id="architecture" aria-hidden="true"></canvas>
+<img class="finished" src="assets/images/sala-gemini.jpg" alt="Sala de estar da experiência Gemini Neon">
+<div class="shade"></div>
 <header><a href="https://elemarjr.com/"><svg aria-label="elemar JR." role="img" viewBox="0 0 150 22">
 <g fill="currentColor">
 <path d="M98.6396 8.32359C99.1588 7.60042 99.8541 7.05341 100.726 6.68256C101.616 6.31171 102.635 6.12628 103.785 6.12628V10.1315C103.303 10.0944 102.979 10.0759 102.812 10.0759C101.569 10.0759 100.596 10.4282 99.8912 11.1328C99.1866 11.8189 98.8343 12.8573 98.8343 14.248V21.3127H94.4953V6.34879H98.6396V8.32359Z"/>
@@ -31,12 +38,38 @@
 <path pathLength="1" d="M118.085 21.2974C116.67 21.2974 115.363 21.0382 114.167 20.5197C112.99 19.9813 112.023 19.2235 111.266 18.2464L113.958 15.0159C114.536 15.7736 115.144 16.3519 115.782 16.7508C116.42 17.1297 117.108 17.3191 117.846 17.3191C119.82 17.3191 120.807 16.1625 120.807 13.8493V3.88857H113.449V0H125.623V13.5801C125.623 16.1725 124.985 18.1068 123.709 19.383C122.433 20.6593 120.558 21.2974 118.085 21.2974Z"/>
 </g></g>
 </svg></a><div class="project">Projetos <i>/</i> Inteligência artificial</div>
+<div class="quick"><button class="view-plan">Planta original</button><a href="#prompt">O prompt</a><a href="#tours">Passeios ↗</a></div>
 <a id="repo" href="https://github.com/ElemarJR/da-planta-ao-3d" target="_blank" rel="noopener" title="Abrir no GitHub" class="github-corner" aria-label="Abrir no GitHub"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#275dff; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"/><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"/><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"/></svg></a></header>
 
-<section class="intro">
+<div class="chapter">
+<small>EXPERIMENTO COM IA</small>
+<h1>Da planta<br><em>ao 3D<span>.</span></em></h1>
+<p>Escolha uma versão e acompanhe a transformação da planta em um apartamento navegável.</p>
+<button class="start">Iniciar percurso <span>↓</span></button>
+<a class="history" href="#historia">▶ &nbsp; Assistir à história</a>
+</div>
+<button id="spot" aria-label="Aproximar a câmera da sala"><i></i><b>Sala de estar</b></button>
+<div class="inside"><small>GEMINI NEON</small><h2>Na sala de estar.</h2><a href="#gemini">Entrar no apartamento ↗</a></div>
+<div id="chooser" role="group" aria-label="Escolha o apartamento">
+<button data-model="gpt">GPT Astra 6.3</button>
+<button data-model="claude">Claude Opus 5.6</button>
+<button data-model="gemini">Gemini Neon</button>
+</div>
+<div id="steps" role="group" aria-label="Etapas da construção">
+<button data-step="0">01 <span>Planta</span></button>
+<button data-step=".34">02 <span>Estrutura</span></button>
+<button data-step=".68">03 <span>Interior</span></button>
+<button data-step="1">04 <span>Sala</span></button>
+</div>
+<div class="status" role="status"></div>
+<button id="play" aria-label="Reproduzir percurso">▶</button>
+<div class="ruler"><input type="range" min="0" max="1000" value="0" aria-label="Percurso da planta até a sala"></div>
+</div></section>
+<div class="below">
+<section class="intro" id="historia">
 <div class="lead">
 <button class="original" aria-haspopup="dialog" aria-label="Ampliar planta original"><img src="planta.png" alt=""><span>Ponto de partida<b>Planta original ↗</b></span></button>
-<h1>Da planta <em>ao 3D<span>.</span></em></h1>
+<h2>A história do <em>experimento</em></h2>
 <p>Entreguei uma planta baixa e um <a href="#prompt">prompt</a> a três modelos de IA. Queria poder entrar no apartamento e caminhar por ele.</p>
 <a class="watch" href="https://www.youtube.com/watch?v=qjwwlnFqfIU&amp;list=PLUX06415w5mk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>Assista à história no YouTube</a>
 </div>
@@ -69,7 +102,7 @@
           <a href="https://www.instagram.com/elemarjr" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
           <a href="https://www.linkedin.com/in/elemarjr" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
           <a href="https://www.youtube.com/@elemarjr" aria-label="YouTube"><svg><use href="#i-yt"/></svg></a></div></footer>
-</main>
+</div></main>
 <div id="viewer" hidden>
 <nav><a href="#">← Projeto</a><a href="#gpt">GPT</a><a href="#claude">Claude</a><a href="#gemini">Gemini</a><a id="direct" target="_blank" rel="noopener" aria-label="Abrir em nova aba" title="Abrir em nova aba">↗</a></nav>
 </div>
@@ -78,4 +111,4 @@
 <img src="planta.png" alt="Planta original com quatro suítes, sala, cozinha e áreas de circulação">
 </dialog>
 
-<script src="assets/js/projeto.js"></script></body></html>
+<script src="assets/js/projeto.js?v=3"></script><script type="module" src="assets/js/imersao.js?v=3"></script></body></html>

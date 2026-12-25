@@ -1,0 +1,5499 @@
+{
+  "schema_version": "1.1.0",
+  "project": "Vera Mendes 4-Suite Full-Floor Luxury Residence",
+  "source_image": {
+    "filename": "assets/floorplan/original_floorplan.jpg",
+    "width_px": 736,
+    "height_px": 1094
+  },
+  "coordinate_system": {
+    "units": "meters",
+    "handedness": "right-handed",
+    "up_axis": "+Y",
+    "east_axis": "+X",
+    "south_axis": "+Z",
+    "scale_px_per_m": 43.0,
+    "origin_px": [
+      368.0,
+      547.0
+    ],
+    "ceiling_height_m": 2.9,
+    "slab_thickness_m": 0.25
+  },
+  "summary": {
+    "room_count": 24,
+    "wall_count": 64,
+    "opening_count": 44,
+    "column_count": 16,
+    "exterior_ledge_count": 5,
+    "total_navigable_area_m2": 234.26,
+    "outer_footprint_width_m": 15.7209,
+    "outer_footprint_depth_m": 23.5349,
+    "outer_footprint_px": [
+      42,
+      34,
+      718,
+      1046
+    ],
+    "full_exterior_footprint_px": [
+      27,
+      34,
+      718,
+      1046
+    ],
+    "full_exterior_width_m": 16.0698,
+    "full_exterior_depth_m": 23.5349
+  },
+  "rooms": [
+    {
+      "id": "master_suite",
+      "name": "Master Suite",
+      "category": "bedroom",
+      "zone": "private",
+      "navigable": true,
+      "floor_material": "oak_plank",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          203,
+          46
+        ],
+        [
+          478,
+          46
+        ],
+        [
+          478,
+          184
+        ],
+        [
+          203,
+          184
+        ]
+      ],
+      "polygon_m": [
+        [
+          -3.8372,
+          -11.6512
+        ],
+        [
+          2.5581,
+          -11.6512
+        ],
+        [
+          2.5581,
+          -8.4419
+        ],
+        [
+          -3.8372,
+          -8.4419
+        ]
+      ],
+      "bbox_px": [
+        203,
+        46,
+        478,
+        184
+      ],
+      "width_m": 6.3953,
+      "depth_m": 3.2093,
+      "area_m2": 20.52,
+      "center_px": [
+        340.5,
+        115.0
+      ],
+      "center_m": [
+        -0.6395,
+        -10.0465
+      ],
+      "default_camera_m": [
+        -3.0233,
+        -9.093
+      ],
+      "default_look_m": [
+        -0.186,
+        -10.5814
+      ]
+    },
+    {
+      "id": "master_closet",
+      "name": "Master Walk-in Closet",
+      "category": "closet",
+      "zone": "private",
+      "navigable": true,
+      "floor_material": "oak_plank",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          254,
+          192
+        ],
+        [
+          478,
+          192
+        ],
+        [
+          478,
+          288
+        ],
+        [
+          254,
+          288
+        ]
+      ],
+      "polygon_m": [
+        [
+          -2.6512,
+          -8.2558
+        ],
+        [
+          2.5581,
+          -8.2558
+        ],
+        [
+          2.5581,
+          -6.0233
+        ],
+        [
+          -2.6512,
+          -6.0233
+        ]
+      ],
+      "bbox_px": [
+        254,
+        192,
+        478,
+        288
+      ],
+      "width_m": 5.2093,
+      "depth_m": 2.2326,
+      "area_m2": 11.63,
+      "center_px": [
+        366.0,
+        240.0
+      ],
+      "center_m": [
+        -0.0465,
+        -7.1395
+      ],
+      "default_camera_m": [
+        -1.7674,
+        -7.1395
+      ],
+      "default_look_m": [
+        1.3256,
+        -7.1395
+      ]
+    },
+    {
+      "id": "master_bath",
+      "name": "Master Spa Bathroom",
+      "category": "bathroom",
+      "zone": "private",
+      "navigable": true,
+      "floor_material": "bath_porcelain",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          486,
+          134
+        ],
+        [
+          620,
+          134
+        ],
+        [
+          620,
+          288
+        ],
+        [
+          486,
+          288
+        ]
+      ],
+      "polygon_m": [
+        [
+          2.7442,
+          -9.6047
+        ],
+        [
+          5.8605,
+          -9.6047
+        ],
+        [
+          5.8605,
+          -6.0233
+        ],
+        [
+          2.7442,
+          -6.0233
+        ]
+      ],
+      "bbox_px": [
+        486,
+        134,
+        620,
+        288
+      ],
+      "width_m": 3.1163,
+      "depth_m": 3.5814,
+      "area_m2": 10.32,
+      "center_px": [
+        553.0,
+        211.0
+      ],
+      "center_m": [
+        4.3023,
+        -7.814
+      ],
+      "default_camera_m": [
+        3.7209,
+        -7.093
+      ],
+      "default_look_m": [
+        4.1163,
+        -8.814
+      ]
+    },
+    {
+      "id": "suite_2",
+      "name": "Suite 2 (North-West)",
+      "category": "bedroom",
+      "zone": "private",
+      "navigable": true,
+      "floor_material": "oak_plank",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          59,
+          172
+        ],
+        [
+          199,
+          172
+        ],
+        [
+          199,
+          372
+        ],
+        [
+          174,
+          372
+        ],
+        [
+          174,
+          348
+        ],
+        [
+          144,
+          348
+        ],
+        [
+          144,
+          310
+        ],
+        [
+          59,
+          310
+        ]
+      ],
+      "polygon_m": [
+        [
+          -7.186,
+          -8.7209
+        ],
+        [
+          -3.9302,
+          -8.7209
+        ],
+        [
+          -3.9302,
+          -4.0698
+        ],
+        [
+          -4.5116,
+          -4.0698
+        ],
+        [
+          -4.5116,
+          -4.6279
+        ],
+        [
+          -5.2093,
+          -4.6279
+        ],
+        [
+          -5.2093,
+          -5.5116
+        ],
+        [
+          -7.186,
+          -5.5116
+        ]
+      ],
+      "bbox_px": [
+        59,
+        172,
+        199,
+        372
+      ],
+      "width_m": 3.2558,
+      "depth_m": 4.6512,
+      "area_m2": 11.9,
+      "center_px": [
+        144.0,
+        300.5
+      ],
+      "center_m": [
+        -5.2093,
+        -5.7326
+      ],
+      "default_camera_m": [
+        -4.7442,
+        -6.0698
+      ],
+      "default_look_m": [
+        -6.0,
+        -7.7442
+      ]
+    },
+    {
+      "id": "bath_2",
+      "name": "Suite 2 Bathroom",
+      "category": "bathroom",
+      "zone": "private",
+      "navigable": true,
+      "floor_material": "bath_porcelain",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          59,
+          316
+        ],
+        [
+          138,
+          316
+        ],
+        [
+          138,
+          348
+        ],
+        [
+          174,
+          348
+        ],
+        [
+          174,
+          372
+        ],
+        [
+          59,
+          372
+        ]
+      ],
+      "polygon_m": [
+        [
+          -7.186,
+          -5.3721
+        ],
+        [
+          -5.3488,
+          -5.3721
+        ],
+        [
+          -5.3488,
+          -4.6279
+        ],
+        [
+          -4.5116,
+          -4.6279
+        ],
+        [
+          -4.5116,
+          -4.0698
+        ],
+        [
+          -7.186,
+          -4.0698
+        ]
+      ],
+      "bbox_px": [
+        59,
+        316,
+        174,
+        372
+      ],
+      "width_m": 2.6744,
+      "depth_m": 1.3023,
+      "area_m2": 2.86,
+      "center_px": [
+        123.7,
+        345.3
+      ],
+      "center_m": [
+        -5.6822,
+        -4.6899
+      ],
+      "default_camera_m": [
+        -5.6279,
+        -4.6744
+      ],
+      "default_look_m": [
+        -6.6512,
+        -4.6744
+      ]
+    },
+    {
+      "id": "bath_3",
+      "name": "Suite 3 Bathroom",
+      "category": "bathroom",
+      "zone": "private",
+      "navigable": true,
+      "floor_material": "bath_porcelain",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          59,
+          378
+        ],
+        [
+          174,
+          378
+        ],
+        [
+          174,
+          402
+        ],
+        [
+          138,
+          402
+        ],
+        [
+          138,
+          432
+        ],
+        [
+          59,
+          432
+        ]
+      ],
+      "polygon_m": [
+        [
+          -7.186,
+          -3.9302
+        ],
+        [
+          -4.5116,
+          -3.9302
+        ],
+        [
+          -4.5116,
+          -3.3721
+        ],
+        [
+          -5.3488,
+          -3.3721
+        ],
+        [
+          -5.3488,
+          -2.6744
+        ],
+        [
+          -7.186,
+          -2.6744
+        ]
+      ],
+      "bbox_px": [
+        59,
+        378,
+        174,
+        432
+      ],
+      "width_m": 2.6744,
+      "depth_m": 1.2558,
+      "area_m2": 2.77,
+      "center_px": [
+        123.7,
+        404.0
+      ],
+      "center_m": [
+        -5.6822,
+        -3.3256
+      ],
+      "default_camera_m": [
+        -5.6279,
+        -3.2791
+      ],
+      "default_look_m": [
+        -6.6512,
+        -3.2791
+      ]
+    },
+    {
+      "id": "suite_3",
+      "name": "Suite 3 (Mid-West)",
+      "category": "bedroom",
+      "zone": "private",
+      "navigable": true,
+      "floor_material": "oak_plank",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          174,
+          378
+        ],
+        [
+          199,
+          378
+        ],
+        [
+          199,
+          570
+        ],
+        [
+          59,
+          570
+        ],
+        [
+          59,
+          438
+        ],
+        [
+          144,
+          438
+        ],
+        [
+          144,
+          402
+        ],
+        [
+          174,
+          402
+        ]
+      ],
+      "polygon_m": [
+        [
+          -4.5116,
+          -3.9302
+        ],
+        [
+          -3.9302,
+          -3.9302
+        ],
+        [
+          -3.9302,
+          0.5349
+        ],
+        [
+          -7.186,
+          0.5349
+        ],
+        [
+          -7.186,
+          -2.5349
+        ],
+        [
+          -5.2093,
+          -2.5349
+        ],
+        [
+          -5.2093,
+          -3.3721
+        ],
+        [
+          -4.5116,
+          -3.3721
+        ]
+      ],
+      "bbox_px": [
+        59,
+        378,
+        199,
+        570
+      ],
+      "width_m": 3.2558,
+      "depth_m": 4.4651,
+      "area_m2": 11.39,
+      "center_px": [
+        144.0,
+        447.0
+      ],
+      "center_m": [
+        -5.2093,
+        -2.3256
+      ],
+      "default_camera_m": [
+        -4.7442,
+        -1.9302
+      ],
+      "default_look_m": [
+        -6.0,
+        -0.6279
+      ]
+    },
+    {
+      "id": "bath_4",
+      "name": "Suite 4 Bathroom",
+      "category": "bathroom",
+      "zone": "private",
+      "navigable": true,
+      "floor_material": "bath_porcelain",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          59,
+          576
+        ],
+        [
+          174,
+          576
+        ],
+        [
+          174,
+          600
+        ],
+        [
+          138,
+          600
+        ],
+        [
+          138,
+          628
+        ],
+        [
+          59,
+          628
+        ]
+      ],
+      "polygon_m": [
+        [
+          -7.186,
+          0.6744
+        ],
+        [
+          -4.5116,
+          0.6744
+        ],
+        [
+          -4.5116,
+          1.2326
+        ],
+        [
+          -5.3488,
+          1.2326
+        ],
+        [
+          -5.3488,
+          1.8837
+        ],
+        [
+          -7.186,
+          1.8837
+        ]
+      ],
+      "bbox_px": [
+        59,
+        576,
+        174,
+        628
+      ],
+      "width_m": 2.6744,
+      "depth_m": 1.2093,
+      "area_m2": 2.69,
+      "center_px": [
+        123.7,
+        601.3
+      ],
+      "center_m": [
+        -5.6822,
+        1.2636
+      ],
+      "default_camera_m": [
+        -5.6279,
+        1.3256
+      ],
+      "default_look_m": [
+        -6.6512,
+        1.3256
+      ]
+    },
+    {
+      "id": "suite_4",
+      "name": "Suite 4 (South-West)",
+      "category": "bedroom",
+      "zone": "private",
+      "navigable": true,
+      "floor_material": "oak_plank",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          174,
+          576
+        ],
+        [
+          199,
+          576
+        ],
+        [
+          199,
+          762
+        ],
+        [
+          59,
+          762
+        ],
+        [
+          59,
+          634
+        ],
+        [
+          144,
+          634
+        ],
+        [
+          144,
+          600
+        ],
+        [
+          174,
+          600
+        ]
+      ],
+      "polygon_m": [
+        [
+          -4.5116,
+          0.6744
+        ],
+        [
+          -3.9302,
+          0.6744
+        ],
+        [
+          -3.9302,
+          5.0
+        ],
+        [
+          -7.186,
+          5.0
+        ],
+        [
+          -7.186,
+          2.0233
+        ],
+        [
+          -5.2093,
+          2.0233
+        ],
+        [
+          -5.2093,
+          1.2326
+        ],
+        [
+          -4.5116,
+          1.2326
+        ]
+      ],
+      "bbox_px": [
+        59,
+        576,
+        199,
+        762
+      ],
+      "width_m": 3.2558,
+      "depth_m": 4.3256,
+      "area_m2": 11.03,
+      "center_px": [
+        144.0,
+        643.0
+      ],
+      "center_m": [
+        -5.2093,
+        2.2326
+      ],
+      "default_camera_m": [
+        -4.7442,
+        2.5814
+      ],
+      "default_look_m": [
+        -6.0,
+        4.0233
+      ]
+    },
+    {
+      "id": "corridor_bedrooms",
+      "name": "Intimate Gallery & Corridor",
+      "category": "circulation",
+      "zone": "private",
+      "navigable": true,
+      "floor_material": "oak_plank",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          206,
+          190
+        ],
+        [
+          246,
+          190
+        ],
+        [
+          246,
+          296
+        ],
+        [
+          376,
+          296
+        ],
+        [
+          376,
+          358
+        ],
+        [
+          248,
+          358
+        ],
+        [
+          248,
+          590
+        ],
+        [
+          294,
+          590
+        ],
+        [
+          294,
+          638
+        ],
+        [
+          292,
+          638
+        ],
+        [
+          292,
+          680
+        ],
+        [
+          244,
+          680
+        ],
+        [
+          244,
+          770
+        ],
+        [
+          206,
+          770
+        ]
+      ],
+      "polygon_m": [
+        [
+          -3.7674,
+          -8.3023
+        ],
+        [
+          -2.8372,
+          -8.3023
+        ],
+        [
+          -2.8372,
+          -5.8372
+        ],
+        [
+          0.186,
+          -5.8372
+        ],
+        [
+          0.186,
+          -4.3953
+        ],
+        [
+          -2.7907,
+          -4.3953
+        ],
+        [
+          -2.7907,
+          1.0
+        ],
+        [
+          -1.7209,
+          1.0
+        ],
+        [
+          -1.7209,
+          2.1163
+        ],
+        [
+          -1.7674,
+          2.1163
+        ],
+        [
+          -1.7674,
+          3.093
+        ],
+        [
+          -2.8837,
+          3.093
+        ],
+        [
+          -2.8837,
+          5.186
+        ],
+        [
+          -3.7674,
+          5.186
+        ]
+      ],
+      "bbox_px": [
+        206,
+        190,
+        376,
+        770
+      ],
+      "width_m": 3.9535,
+      "depth_m": 13.4884,
+      "area_m2": 19.35,
+      "center_px": [
+        272.3,
+        503.1
+      ],
+      "center_m": [
+        -2.2259,
+        -1.0199
+      ],
+      "default_camera_m": [
+        -3.2558,
+        4.0233
+      ],
+      "default_look_m": [
+        -3.2558,
+        -2.9535
+      ]
+    },
+    {
+      "id": "powder_room",
+      "name": "Powder Room (Lavabo)",
+      "category": "bathroom",
+      "zone": "social",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          251,
+          688
+        ],
+        [
+          292,
+          688
+        ],
+        [
+          292,
+          738
+        ],
+        [
+          308,
+          738
+        ],
+        [
+          308,
+          760
+        ],
+        [
+          251,
+          760
+        ]
+      ],
+      "polygon_m": [
+        [
+          -2.7209,
+          3.2791
+        ],
+        [
+          -1.7674,
+          3.2791
+        ],
+        [
+          -1.7674,
+          4.4419
+        ],
+        [
+          -1.3953,
+          4.4419
+        ],
+        [
+          -1.3953,
+          4.9535
+        ],
+        [
+          -2.7209,
+          4.9535
+        ]
+      ],
+      "bbox_px": [
+        251,
+        688,
+        308,
+        760
+      ],
+      "width_m": 1.3256,
+      "depth_m": 1.6744,
+      "area_m2": 1.79,
+      "center_px": [
+        283.7,
+        728.7
+      ],
+      "center_m": [
+        -1.9612,
+        4.2248
+      ],
+      "default_camera_m": [
+        -2.2326,
+        4.5349
+      ],
+      "default_look_m": [
+        -2.2326,
+        3.4651
+      ]
+    },
+    {
+      "id": "social_hall",
+      "name": "Social Elevator Gallery",
+      "category": "circulation",
+      "zone": "social",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          294,
+          590
+        ],
+        [
+          468,
+          590
+        ],
+        [
+          468,
+          638
+        ],
+        [
+          294,
+          638
+        ]
+      ],
+      "polygon_m": [
+        [
+          -1.7209,
+          1.0
+        ],
+        [
+          2.3256,
+          1.0
+        ],
+        [
+          2.3256,
+          2.1163
+        ],
+        [
+          -1.7209,
+          2.1163
+        ]
+      ],
+      "bbox_px": [
+        294,
+        590,
+        468,
+        638
+      ],
+      "width_m": 4.0465,
+      "depth_m": 1.1163,
+      "area_m2": 4.52,
+      "center_px": [
+        381.0,
+        614.0
+      ],
+      "center_m": [
+        0.3023,
+        1.5581
+      ],
+      "default_camera_m": [
+        -1.1628,
+        1.6047
+      ],
+      "default_look_m": [
+        1.907,
+        1.6047
+      ]
+    },
+    {
+      "id": "tv_lounge",
+      "name": "Home Theater & TV Lounge",
+      "category": "living",
+      "zone": "social",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          78,
+          770
+        ],
+        [
+          254,
+          770
+        ],
+        [
+          254,
+          952
+        ],
+        [
+          78,
+          952
+        ]
+      ],
+      "polygon_m": [
+        [
+          -6.7442,
+          5.186
+        ],
+        [
+          -2.6512,
+          5.186
+        ],
+        [
+          -2.6512,
+          9.4186
+        ],
+        [
+          -6.7442,
+          9.4186
+        ]
+      ],
+      "bbox_px": [
+        78,
+        770,
+        254,
+        952
+      ],
+      "width_m": 4.093,
+      "depth_m": 4.2326,
+      "area_m2": 17.32,
+      "center_px": [
+        166.0,
+        861.0
+      ],
+      "center_m": [
+        -4.6977,
+        7.3023
+      ],
+      "default_camera_m": [
+        -3.3953,
+        6.2558
+      ],
+      "default_look_m": [
+        -5.7674,
+        8.1628
+      ]
+    },
+    {
+      "id": "living_room",
+      "name": "Grand Formal Living Room",
+      "category": "living",
+      "zone": "social",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          326,
+          740
+        ],
+        [
+          478,
+          740
+        ],
+        [
+          478,
+          952
+        ],
+        [
+          254,
+          952
+        ],
+        [
+          254,
+          768
+        ],
+        [
+          326,
+          768
+        ]
+      ],
+      "polygon_m": [
+        [
+          -0.9767,
+          4.4884
+        ],
+        [
+          2.5581,
+          4.4884
+        ],
+        [
+          2.5581,
+          9.4186
+        ],
+        [
+          -2.6512,
+          9.4186
+        ],
+        [
+          -2.6512,
+          5.1395
+        ],
+        [
+          -0.9767,
+          5.1395
+        ]
+      ],
+      "bbox_px": [
+        254,
+        740,
+        478,
+        952
+      ],
+      "width_m": 5.2093,
+      "depth_m": 4.9302,
+      "area_m2": 24.59,
+      "center_px": [
+        352.7,
+        820.0
+      ],
+      "center_m": [
+        -0.3566,
+        6.3488
+      ],
+      "default_camera_m": [
+        -2.1395,
+        8.814
+      ],
+      "default_look_m": [
+        1.2093,
+        6.4651
+      ]
+    },
+    {
+      "id": "south_terrace",
+      "name": "South Panoramic Terrace",
+      "category": "terrace",
+      "zone": "social",
+      "navigable": true,
+      "floor_material": "terrace_stone",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          242,
+          966
+        ],
+        [
+          436,
+          966
+        ],
+        [
+          436,
+          1038
+        ],
+        [
+          242,
+          1038
+        ]
+      ],
+      "polygon_m": [
+        [
+          -2.9302,
+          9.7442
+        ],
+        [
+          1.5814,
+          9.7442
+        ],
+        [
+          1.5814,
+          11.4186
+        ],
+        [
+          -2.9302,
+          11.4186
+        ]
+      ],
+      "bbox_px": [
+        242,
+        966,
+        436,
+        1038
+      ],
+      "width_m": 4.5116,
+      "depth_m": 1.6744,
+      "area_m2": 7.55,
+      "center_px": [
+        339.0,
+        1002.0
+      ],
+      "center_m": [
+        -0.6744,
+        10.5814
+      ],
+      "default_camera_m": [
+        -2.186,
+        10.814
+      ],
+      "default_look_m": [
+        0.8372,
+        10.6279
+      ]
+    },
+    {
+      "id": "dining_room",
+      "name": "Formal Dining Room",
+      "category": "dining",
+      "zone": "social",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          478,
+          740
+        ],
+        [
+          701,
+          740
+        ],
+        [
+          701,
+          912
+        ],
+        [
+          596,
+          912
+        ],
+        [
+          596,
+          952
+        ],
+        [
+          478,
+          952
+        ]
+      ],
+      "polygon_m": [
+        [
+          2.5581,
+          4.4884
+        ],
+        [
+          7.7442,
+          4.4884
+        ],
+        [
+          7.7442,
+          8.4884
+        ],
+        [
+          5.3023,
+          8.4884
+        ],
+        [
+          5.3023,
+          9.4186
+        ],
+        [
+          2.5581,
+          9.4186
+        ]
+      ],
+      "bbox_px": [
+        478,
+        740,
+        701,
+        952
+      ],
+      "width_m": 5.186,
+      "depth_m": 4.9302,
+      "area_m2": 23.3,
+      "center_px": [
+        591.7,
+        868.0
+      ],
+      "center_m": [
+        5.2016,
+        7.4651
+      ],
+      "default_camera_m": [
+        3.2093,
+        8.5814
+      ],
+      "default_look_m": [
+        5.814,
+        5.7442
+      ]
+    },
+    {
+      "id": "gourmet_area",
+      "name": "Gourmet Balcony & Bar",
+      "category": "dining",
+      "zone": "social",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          468,
+          586
+        ],
+        [
+          701,
+          586
+        ],
+        [
+          701,
+          740
+        ],
+        [
+          468,
+          740
+        ]
+      ],
+      "polygon_m": [
+        [
+          2.3256,
+          0.907
+        ],
+        [
+          7.7442,
+          0.907
+        ],
+        [
+          7.7442,
+          4.4884
+        ],
+        [
+          2.3256,
+          4.4884
+        ]
+      ],
+      "bbox_px": [
+        468,
+        586,
+        701,
+        740
+      ],
+      "width_m": 5.4186,
+      "depth_m": 3.5814,
+      "area_m2": 19.41,
+      "center_px": [
+        584.5,
+        663.0
+      ],
+      "center_m": [
+        5.0349,
+        2.6977
+      ],
+      "default_camera_m": [
+        3.3953,
+        4.0233
+      ],
+      "default_look_m": [
+        6.2791,
+        1.5581
+      ]
+    },
+    {
+      "id": "wine_cellar",
+      "name": "Walk-in Wine Cellar",
+      "category": "specialty",
+      "zone": "social",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          466,
+          524
+        ],
+        [
+          514,
+          524
+        ],
+        [
+          514,
+          578
+        ],
+        [
+          466,
+          578
+        ]
+      ],
+      "polygon_m": [
+        [
+          2.2791,
+          -0.5349
+        ],
+        [
+          3.3953,
+          -0.5349
+        ],
+        [
+          3.3953,
+          0.7209
+        ],
+        [
+          2.2791,
+          0.7209
+        ]
+      ],
+      "bbox_px": [
+        466,
+        524,
+        514,
+        578
+      ],
+      "width_m": 1.1163,
+      "depth_m": 1.2558,
+      "area_m2": 1.4,
+      "center_px": [
+        490.0,
+        551.0
+      ],
+      "center_m": [
+        2.8372,
+        0.093
+      ],
+      "default_camera_m": [
+        2.8372,
+        0.3488
+      ],
+      "default_look_m": [
+        2.8372,
+        -0.3023
+      ]
+    },
+    {
+      "id": "pantry",
+      "name": "Walk-in Dry Pantry",
+      "category": "service",
+      "zone": "service",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          466,
+          476
+        ],
+        [
+          512,
+          476
+        ],
+        [
+          512,
+          516
+        ],
+        [
+          466,
+          516
+        ]
+      ],
+      "polygon_m": [
+        [
+          2.2791,
+          -1.6512
+        ],
+        [
+          3.3488,
+          -1.6512
+        ],
+        [
+          3.3488,
+          -0.7209
+        ],
+        [
+          2.2791,
+          -0.7209
+        ]
+      ],
+      "bbox_px": [
+        466,
+        476,
+        512,
+        516
+      ],
+      "width_m": 1.0698,
+      "depth_m": 0.9302,
+      "area_m2": 1.0,
+      "center_px": [
+        489.0,
+        496.0
+      ],
+      "center_m": [
+        2.814,
+        -1.186
+      ],
+      "default_camera_m": [
+        3.1163,
+        -1.186
+      ],
+      "default_look_m": [
+        2.4651,
+        -1.186
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "Chef's Kitchen",
+      "category": "kitchen",
+      "zone": "service",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          564,
+          476
+        ],
+        [
+          700,
+          476
+        ],
+        [
+          700,
+          578
+        ],
+        [
+          564,
+          578
+        ]
+      ],
+      "polygon_m": [
+        [
+          4.5581,
+          -1.6512
+        ],
+        [
+          7.7209,
+          -1.6512
+        ],
+        [
+          7.7209,
+          0.7209
+        ],
+        [
+          4.5581,
+          0.7209
+        ]
+      ],
+      "bbox_px": [
+        564,
+        476,
+        700,
+        578
+      ],
+      "width_m": 3.1628,
+      "depth_m": 2.3721,
+      "area_m2": 7.5,
+      "center_px": [
+        632.0,
+        527.0
+      ],
+      "center_m": [
+        6.1395,
+        -0.4651
+      ],
+      "default_camera_m": [
+        5.2093,
+        -0.4884
+      ],
+      "default_look_m": [
+        7.2558,
+        -0.4884
+      ]
+    },
+    {
+      "id": "service_hall",
+      "name": "Service Hall & Lobby",
+      "category": "service",
+      "zone": "service",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          518,
+          364
+        ],
+        [
+          568,
+          364
+        ],
+        [
+          568,
+          476
+        ],
+        [
+          564,
+          476
+        ],
+        [
+          564,
+          586
+        ],
+        [
+          520,
+          586
+        ],
+        [
+          520,
+          432
+        ],
+        [
+          466,
+          432
+        ],
+        [
+          466,
+          376
+        ],
+        [
+          518,
+          376
+        ]
+      ],
+      "polygon_m": [
+        [
+          3.4884,
+          -4.2558
+        ],
+        [
+          4.6512,
+          -4.2558
+        ],
+        [
+          4.6512,
+          -1.6512
+        ],
+        [
+          4.5581,
+          -1.6512
+        ],
+        [
+          4.5581,
+          0.907
+        ],
+        [
+          3.5349,
+          0.907
+        ],
+        [
+          3.5349,
+          -2.6744
+        ],
+        [
+          2.2791,
+          -2.6744
+        ],
+        [
+          2.2791,
+          -3.9767
+        ],
+        [
+          3.4884,
+          -3.9767
+        ]
+      ],
+      "bbox_px": [
+        466,
+        364,
+        568,
+        586
+      ],
+      "width_m": 2.3721,
+      "depth_m": 5.1628,
+      "area_m2": 7.17,
+      "center_px": [
+        527.2,
+        446.8
+      ],
+      "center_m": [
+        3.7023,
+        -2.3302
+      ],
+      "default_camera_m": [
+        4.0465,
+        0.2558
+      ],
+      "default_look_m": [
+        4.0465,
+        -3.6512
+      ]
+    },
+    {
+      "id": "laundry",
+      "name": "Laundry & Utility Gallery",
+      "category": "service",
+      "zone": "service",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          382,
+          296
+        ],
+        [
+          626,
+          296
+        ],
+        [
+          626,
+          364
+        ],
+        [
+          382,
+          364
+        ]
+      ],
+      "polygon_m": [
+        [
+          0.3256,
+          -5.8372
+        ],
+        [
+          6.0,
+          -5.8372
+        ],
+        [
+          6.0,
+          -4.2558
+        ],
+        [
+          0.3256,
+          -4.2558
+        ]
+      ],
+      "bbox_px": [
+        382,
+        296,
+        626,
+        364
+      ],
+      "width_m": 5.6744,
+      "depth_m": 1.5814,
+      "area_m2": 8.97,
+      "center_px": [
+        504.0,
+        330.0
+      ],
+      "center_m": [
+        3.1628,
+        -5.0465
+      ],
+      "default_camera_m": [
+        5.0233,
+        -4.907
+      ],
+      "default_look_m": [
+        1.3023,
+        -5.3256
+      ]
+    },
+    {
+      "id": "staff_bedroom",
+      "name": "Staff Suite",
+      "category": "bedroom",
+      "zone": "service",
+      "navigable": true,
+      "floor_material": "marble_calacatta",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          575,
+          372
+        ],
+        [
+          646,
+          372
+        ],
+        [
+          646,
+          446
+        ],
+        [
+          622,
+          446
+        ],
+        [
+          622,
+          466
+        ],
+        [
+          575,
+          466
+        ]
+      ],
+      "polygon_m": [
+        [
+          4.814,
+          -4.0698
+        ],
+        [
+          6.4651,
+          -4.0698
+        ],
+        [
+          6.4651,
+          -2.3488
+        ],
+        [
+          5.907,
+          -2.3488
+        ],
+        [
+          5.907,
+          -1.8837
+        ],
+        [
+          4.814,
+          -1.8837
+        ]
+      ],
+      "bbox_px": [
+        575,
+        372,
+        646,
+        466
+      ],
+      "width_m": 1.6512,
+      "depth_m": 2.186,
+      "area_m2": 3.35,
+      "center_px": [
+        614.3,
+        428.0
+      ],
+      "center_m": [
+        5.7287,
+        -2.7674
+      ],
+      "default_camera_m": [
+        5.3023,
+        -2.7209
+      ],
+      "default_look_m": [
+        5.907,
+        -3.6977
+      ]
+    },
+    {
+      "id": "staff_bath",
+      "name": "Staff Bathroom",
+      "category": "bathroom",
+      "zone": "service",
+      "navigable": true,
+      "floor_material": "bath_porcelain",
+      "ceiling_height_m": 2.9,
+      "polygon_px": [
+        [
+          653,
+          370
+        ],
+        [
+          700,
+          370
+        ],
+        [
+          700,
+          446
+        ],
+        [
+          653,
+          446
+        ]
+      ],
+      "polygon_m": [
+        [
+          6.6279,
+          -4.1163
+        ],
+        [
+          7.7209,
+          -4.1163
+        ],
+        [
+          7.7209,
+          -2.3488
+        ],
+        [
+          6.6279,
+          -2.3488
+        ]
+      ],
+      "bbox_px": [
+        653,
+        370,
+        700,
+        446
+      ],
+      "width_m": 1.093,
+      "depth_m": 1.7674,
+      "area_m2": 1.93,
+      "center_px": [
+        676.5,
+        408.0
+      ],
+      "center_m": [
+        7.1744,
+        -3.2326
+      ],
+      "default_camera_m": [
+        7.1163,
+        -2.7209
+      ],
+      "default_look_m": [
+        7.1628,
+        -3.7442
+      ]
+    }
+  ],
+  "walls": [
+    {
+      "id": "ext_north_master",
+      "kind": "exterior",
+      "orientation": "horizontal",
+      "px_box": [
+        188,
+        34,
+        496,
+        46
+      ],
+      "p0_px": [
+        188,
+        40.0
+      ],
+      "p1_px": [
+        496,
+        40.0
+      ],
+      "p0_m": [
+        -4.186,
+        -11.7907
+      ],
+      "p1_m": [
+        2.9767,
+        -11.7907
+      ],
+      "length_m": 7.1628,
+      "thickness_m": 0.2791,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_north",
+      "openings": [
+        {
+          "id": "win_master_north",
+          "type": "window_panoramic",
+          "start_px": 236,
+          "end_px": 446,
+          "t0": 0.15584,
+          "t1": 0.83766,
+          "width_m": 4.8837,
+          "sill_m": 0.15,
+          "head_m": 2.65,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "Master Panoramic Window",
+          "room_a": "master_suite",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_west_master",
+      "kind": "exterior",
+      "orientation": "vertical",
+      "px_box": [
+        190,
+        46,
+        203,
+        172
+      ],
+      "p0_px": [
+        196.5,
+        46
+      ],
+      "p1_px": [
+        196.5,
+        172
+      ],
+      "p0_m": [
+        -3.9884,
+        -11.6512
+      ],
+      "p1_m": [
+        -3.9884,
+        -8.7209
+      ],
+      "length_m": 2.9302,
+      "thickness_m": 0.3023,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_west",
+      "openings": [
+        {
+          "id": "win_master_west",
+          "type": "window_panoramic",
+          "start_px": 78,
+          "end_px": 156,
+          "t0": 0.25397,
+          "t1": 0.87302,
+          "width_m": 1.814,
+          "sill_m": 0.15,
+          "head_m": 2.65,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "Master West Window",
+          "room_a": "master_suite",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_east_master_top",
+      "kind": "exterior",
+      "orientation": "vertical",
+      "px_box": [
+        478,
+        46,
+        492,
+        134
+      ],
+      "p0_px": [
+        485.0,
+        46
+      ],
+      "p1_px": [
+        485.0,
+        134
+      ],
+      "p0_m": [
+        2.7209,
+        -11.6512
+      ],
+      "p1_m": [
+        2.7209,
+        -9.6047
+      ],
+      "length_m": 2.0465,
+      "thickness_m": 0.3256,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_east",
+      "openings": []
+    },
+    {
+      "id": "ext_north_master_bath",
+      "kind": "exterior",
+      "orientation": "horizontal",
+      "px_box": [
+        478,
+        124,
+        634,
+        134
+      ],
+      "p0_px": [
+        478,
+        129.0
+      ],
+      "p1_px": [
+        634,
+        129.0
+      ],
+      "p0_m": [
+        2.5581,
+        -9.7209
+      ],
+      "p1_m": [
+        6.186,
+        -9.7209
+      ],
+      "length_m": 3.6279,
+      "thickness_m": 0.2326,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_north",
+      "openings": [
+        {
+          "id": "win_master_bath_n",
+          "type": "window_frosted",
+          "start_px": 494,
+          "end_px": 554,
+          "t0": 0.10256,
+          "t1": 0.48718,
+          "width_m": 1.3953,
+          "sill_m": 1.15,
+          "head_m": 2.45,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": true,
+          "label": "Jacuzzi Frosted Window",
+          "room_a": "master_bath",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_east_master_bath",
+      "kind": "exterior",
+      "orientation": "vertical",
+      "px_box": [
+        620,
+        134,
+        632,
+        296
+      ],
+      "p0_px": [
+        626.0,
+        134
+      ],
+      "p1_px": [
+        626.0,
+        296
+      ],
+      "p0_m": [
+        6.0,
+        -9.6047
+      ],
+      "p1_m": [
+        6.0,
+        -5.8372
+      ],
+      "length_m": 3.7674,
+      "thickness_m": 0.2791,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_east",
+      "openings": [
+        {
+          "id": "win_mbath_e1",
+          "type": "window_frosted",
+          "start_px": 176,
+          "end_px": 204,
+          "t0": 0.25926,
+          "t1": 0.4321,
+          "width_m": 0.6512,
+          "sill_m": 1.55,
+          "head_m": 2.45,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": true,
+          "label": "win_mbath_e1",
+          "room_a": "master_bath",
+          "room_b": null
+        },
+        {
+          "id": "win_mbath_e2",
+          "type": "window_frosted",
+          "start_px": 222,
+          "end_px": 250,
+          "t0": 0.54321,
+          "t1": 0.71605,
+          "width_m": 0.6512,
+          "sill_m": 1.55,
+          "head_m": 2.45,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": true,
+          "label": "win_mbath_e2",
+          "room_a": "master_bath",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_east_laundry",
+      "kind": "exterior",
+      "orientation": "vertical",
+      "px_box": [
+        626,
+        296,
+        636,
+        368
+      ],
+      "p0_px": [
+        631.0,
+        296
+      ],
+      "p1_px": [
+        631.0,
+        368
+      ],
+      "p0_m": [
+        6.1163,
+        -5.8372
+      ],
+      "p1_m": [
+        6.1163,
+        -4.1628
+      ],
+      "length_m": 1.6744,
+      "thickness_m": 0.2326,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_east",
+      "openings": [
+        {
+          "id": "win_laundry_e",
+          "type": "window_frosted",
+          "start_px": 304,
+          "end_px": 356,
+          "t0": 0.11111,
+          "t1": 0.83333,
+          "width_m": 1.2093,
+          "sill_m": 1.15,
+          "head_m": 2.45,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": true,
+          "label": "Laundry Ventilation Window",
+          "room_a": "laundry",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_north_staff",
+      "kind": "exterior",
+      "orientation": "horizontal",
+      "px_box": [
+        626,
+        360,
+        710,
+        370
+      ],
+      "p0_px": [
+        626,
+        365.0
+      ],
+      "p1_px": [
+        710,
+        365.0
+      ],
+      "p0_m": [
+        6.0,
+        -4.2326
+      ],
+      "p1_m": [
+        7.9535,
+        -4.2326
+      ],
+      "length_m": 1.9535,
+      "thickness_m": 0.2326,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_north",
+      "openings": [
+        {
+          "id": "win_staff_bath_n",
+          "type": "window_frosted",
+          "start_px": 656,
+          "end_px": 692,
+          "t0": 0.35714,
+          "t1": 0.78571,
+          "width_m": 0.8372,
+          "sill_m": 1.55,
+          "head_m": 2.45,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": true,
+          "label": "win_staff_bath_n",
+          "room_a": "staff_bath",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_east_kitchen",
+      "kind": "exterior",
+      "orientation": "vertical",
+      "px_box": [
+        700,
+        370,
+        710,
+        624
+      ],
+      "p0_px": [
+        705.0,
+        370
+      ],
+      "p1_px": [
+        705.0,
+        624
+      ],
+      "p0_m": [
+        7.8372,
+        -4.1163
+      ],
+      "p1_m": [
+        7.8372,
+        1.7907
+      ],
+      "length_m": 5.907,
+      "thickness_m": 0.2326,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_east",
+      "openings": [
+        {
+          "id": "win_kitchen_e",
+          "type": "window_standard",
+          "start_px": 506,
+          "end_px": 554,
+          "t0": 0.53543,
+          "t1": 0.72441,
+          "width_m": 1.1163,
+          "sill_m": 1.1,
+          "head_m": 2.45,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": true,
+          "label": "Kitchen Sink Window",
+          "room_a": "kitchen",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_east_gourmet_dining",
+      "kind": "exterior",
+      "orientation": "vertical",
+      "px_box": [
+        701,
+        624,
+        710,
+        916
+      ],
+      "p0_px": [
+        705.5,
+        624
+      ],
+      "p1_px": [
+        705.5,
+        916
+      ],
+      "p0_m": [
+        7.8488,
+        1.7907
+      ],
+      "p1_m": [
+        7.8488,
+        8.5814
+      ],
+      "length_m": 6.7907,
+      "thickness_m": 0.2093,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_east",
+      "openings": [
+        {
+          "id": "win_gourmet_east",
+          "type": "window_panoramic",
+          "start_px": 634,
+          "end_px": 736,
+          "t0": 0.03425,
+          "t1": 0.38356,
+          "width_m": 2.3721,
+          "sill_m": 0.15,
+          "head_m": 2.65,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "Gourmet Panoramic Glazing",
+          "room_a": "gourmet_area",
+          "room_b": null
+        },
+        {
+          "id": "win_dining_east",
+          "type": "window_panoramic",
+          "start_px": 744,
+          "end_px": 906,
+          "t0": 0.41096,
+          "t1": 0.96575,
+          "width_m": 3.7674,
+          "sill_m": 0.15,
+          "head_m": 2.65,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "Dining Panoramic Glazing",
+          "room_a": "dining_room",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_south_dining_step",
+      "kind": "exterior",
+      "orientation": "horizontal",
+      "px_box": [
+        596,
+        912,
+        710,
+        922
+      ],
+      "p0_px": [
+        596,
+        917.0
+      ],
+      "p1_px": [
+        710,
+        917.0
+      ],
+      "p0_m": [
+        5.3023,
+        8.6047
+      ],
+      "p1_m": [
+        7.9535,
+        8.6047
+      ],
+      "length_m": 2.6512,
+      "thickness_m": 0.2326,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_south",
+      "openings": [
+        {
+          "id": "win_dining_se",
+          "type": "window_panoramic",
+          "start_px": 612,
+          "end_px": 698,
+          "t0": 0.14035,
+          "t1": 0.89474,
+          "width_m": 2.0,
+          "sill_m": 0.15,
+          "head_m": 2.65,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "win_dining_se",
+          "room_a": "dining_room",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_east_dining_corner",
+      "kind": "exterior",
+      "orientation": "vertical",
+      "px_box": [
+        596,
+        916,
+        610,
+        964
+      ],
+      "p0_px": [
+        603.0,
+        916
+      ],
+      "p1_px": [
+        603.0,
+        964
+      ],
+      "p0_m": [
+        5.4651,
+        8.5814
+      ],
+      "p1_m": [
+        5.4651,
+        9.6977
+      ],
+      "length_m": 1.1163,
+      "thickness_m": 0.3256,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_south",
+      "openings": []
+    },
+    {
+      "id": "ext_south_main",
+      "kind": "exterior",
+      "orientation": "horizontal",
+      "px_box": [
+        68,
+        952,
+        608,
+        966
+      ],
+      "p0_px": [
+        68,
+        959.0
+      ],
+      "p1_px": [
+        608,
+        959.0
+      ],
+      "p0_m": [
+        -6.9767,
+        9.5814
+      ],
+      "p1_m": [
+        5.5814,
+        9.5814
+      ],
+      "length_m": 12.5581,
+      "thickness_m": 0.3256,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_south",
+      "openings": [
+        {
+          "id": "win_tv_south",
+          "type": "window_panoramic",
+          "start_px": 116,
+          "end_px": 212,
+          "t0": 0.08889,
+          "t1": 0.26667,
+          "width_m": 2.2326,
+          "sill_m": 0.15,
+          "head_m": 2.65,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "TV Lounge South Window",
+          "room_a": "tv_lounge",
+          "room_b": null
+        },
+        {
+          "id": "door_terrace_slide",
+          "type": "door_sliding",
+          "start_px": 274,
+          "end_px": 406,
+          "t0": 0.38148,
+          "t1": 0.62593,
+          "width_m": 3.0698,
+          "sill_m": 0.0,
+          "head_m": 2.45,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "Terrace Sliding Glass Doors",
+          "room_a": "living_room",
+          "room_b": "south_terrace"
+        },
+        {
+          "id": "win_dining_south",
+          "type": "window_panoramic",
+          "start_px": 466,
+          "end_px": 560,
+          "t0": 0.73704,
+          "t1": 0.91111,
+          "width_m": 2.186,
+          "sill_m": 0.15,
+          "head_m": 2.65,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "Dining South Window",
+          "room_a": "dining_room",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_terrace_west",
+      "kind": "exterior",
+      "orientation": "vertical",
+      "px_box": [
+        230,
+        966,
+        242,
+        1044
+      ],
+      "p0_px": [
+        236.0,
+        966
+      ],
+      "p1_px": [
+        236.0,
+        1044
+      ],
+      "p0_m": [
+        -3.0698,
+        9.7442
+      ],
+      "p1_m": [
+        -3.0698,
+        11.5581
+      ],
+      "length_m": 1.814,
+      "thickness_m": 0.2791,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_south",
+      "openings": []
+    },
+    {
+      "id": "ext_terrace_east",
+      "kind": "exterior",
+      "orientation": "vertical",
+      "px_box": [
+        436,
+        966,
+        448,
+        1044
+      ],
+      "p0_px": [
+        442.0,
+        966
+      ],
+      "p1_px": [
+        442.0,
+        1044
+      ],
+      "p0_m": [
+        1.7209,
+        9.7442
+      ],
+      "p1_m": [
+        1.7209,
+        11.5581
+      ],
+      "length_m": 1.814,
+      "thickness_m": 0.2791,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_south",
+      "openings": []
+    },
+    {
+      "id": "ext_terrace_south",
+      "kind": "railing",
+      "orientation": "horizontal",
+      "px_box": [
+        230,
+        1038,
+        448,
+        1046
+      ],
+      "p0_px": [
+        230,
+        1042.0
+      ],
+      "p1_px": [
+        448,
+        1042.0
+      ],
+      "p0_m": [
+        -3.2093,
+        11.5116
+      ],
+      "p1_m": [
+        1.8605,
+        11.5116
+      ],
+      "length_m": 5.0698,
+      "thickness_m": 0.186,
+      "height_m": 1.1,
+      "cutaway_group": "exterior_south",
+      "openings": [
+        {
+          "id": "rail_terrace_south",
+          "type": "glass_railing",
+          "start_px": 244,
+          "end_px": 434,
+          "t0": 0.06422,
+          "t1": 0.93578,
+          "width_m": 4.4186,
+          "sill_m": 0.12,
+          "head_m": 1.08,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Terrace Glass Balustrade",
+          "room_a": "south_terrace",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_west_tv",
+      "kind": "exterior",
+      "orientation": "vertical",
+      "px_box": [
+        66,
+        764,
+        78,
+        966
+      ],
+      "p0_px": [
+        72.0,
+        764
+      ],
+      "p1_px": [
+        72.0,
+        966
+      ],
+      "p0_m": [
+        -6.8837,
+        5.0465
+      ],
+      "p1_m": [
+        -6.8837,
+        9.7442
+      ],
+      "length_m": 4.6977,
+      "thickness_m": 0.2791,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_west",
+      "openings": [
+        {
+          "id": "win_tv_west",
+          "type": "window_panoramic",
+          "start_px": 794,
+          "end_px": 914,
+          "t0": 0.14851,
+          "t1": 0.74257,
+          "width_m": 2.7907,
+          "sill_m": 0.15,
+          "head_m": 2.65,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "TV Lounge West Window",
+          "room_a": "tv_lounge",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_west_step_s4",
+      "kind": "exterior",
+      "orientation": "horizontal",
+      "px_box": [
+        44,
+        760,
+        78,
+        774
+      ],
+      "p0_px": [
+        44,
+        767.0
+      ],
+      "p1_px": [
+        78,
+        767.0
+      ],
+      "p0_m": [
+        -7.5349,
+        5.1163
+      ],
+      "p1_m": [
+        -6.7442,
+        5.1163
+      ],
+      "length_m": 0.7907,
+      "thickness_m": 0.3256,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_west",
+      "openings": []
+    },
+    {
+      "id": "ext_west_suites",
+      "kind": "exterior",
+      "orientation": "vertical",
+      "px_box": [
+        44,
+        158,
+        59,
+        766
+      ],
+      "p0_px": [
+        51.5,
+        158
+      ],
+      "p1_px": [
+        51.5,
+        766
+      ],
+      "p0_m": [
+        -7.3605,
+        -9.0465
+      ],
+      "p1_m": [
+        -7.3605,
+        5.093
+      ],
+      "length_m": 14.1395,
+      "thickness_m": 0.3488,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_west",
+      "openings": [
+        {
+          "id": "win_suite2_w",
+          "type": "window_standard",
+          "start_px": 190,
+          "end_px": 284,
+          "t0": 0.05263,
+          "t1": 0.20724,
+          "width_m": 2.186,
+          "sill_m": 0.85,
+          "head_m": 2.5,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "Suite 2 West Window",
+          "room_a": "suite_2",
+          "room_b": null
+        },
+        {
+          "id": "win_bath2_w",
+          "type": "window_frosted",
+          "start_px": 336,
+          "end_px": 370,
+          "t0": 0.29276,
+          "t1": 0.34868,
+          "width_m": 0.7907,
+          "sill_m": 1.55,
+          "head_m": 2.45,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": true,
+          "label": "win_bath2_w",
+          "room_a": "bath_2",
+          "room_b": null
+        },
+        {
+          "id": "win_bath3_w",
+          "type": "window_frosted",
+          "start_px": 380,
+          "end_px": 414,
+          "t0": 0.36513,
+          "t1": 0.42105,
+          "width_m": 0.7907,
+          "sill_m": 1.55,
+          "head_m": 2.45,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": true,
+          "label": "win_bath3_w",
+          "room_a": "bath_3",
+          "room_b": null
+        },
+        {
+          "id": "win_suite3_w",
+          "type": "window_standard",
+          "start_px": 462,
+          "end_px": 540,
+          "t0": 0.5,
+          "t1": 0.62829,
+          "width_m": 1.814,
+          "sill_m": 0.85,
+          "head_m": 2.5,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "Suite 3 West Window",
+          "room_a": "suite_3",
+          "room_b": null
+        },
+        {
+          "id": "win_bath4_w",
+          "type": "window_frosted",
+          "start_px": 592,
+          "end_px": 624,
+          "t0": 0.71382,
+          "t1": 0.76645,
+          "width_m": 0.7442,
+          "sill_m": 1.55,
+          "head_m": 2.45,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": true,
+          "label": "win_bath4_w",
+          "room_a": "bath_4",
+          "room_b": null
+        },
+        {
+          "id": "win_suite4_w",
+          "type": "window_standard",
+          "start_px": 662,
+          "end_px": 740,
+          "t0": 0.82895,
+          "t1": 0.95724,
+          "width_m": 1.814,
+          "sill_m": 0.85,
+          "head_m": 2.5,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": true,
+          "has_blind": false,
+          "label": "Suite 4 West Window",
+          "room_a": "suite_4",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "ext_north_suite2",
+      "kind": "exterior",
+      "orientation": "horizontal",
+      "px_box": [
+        44,
+        160,
+        203,
+        172
+      ],
+      "p0_px": [
+        44,
+        166.0
+      ],
+      "p1_px": [
+        203,
+        166.0
+      ],
+      "p0_m": [
+        -7.5349,
+        -8.8605
+      ],
+      "p1_m": [
+        -3.8372,
+        -8.8605
+      ],
+      "length_m": 3.6977,
+      "thickness_m": 0.2791,
+      "height_m": 2.9,
+      "cutaway_group": "exterior_north",
+      "openings": []
+    },
+    {
+      "id": "int_master_entry",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        203,
+        182,
+        250,
+        190
+      ],
+      "p0_px": [
+        203,
+        186.0
+      ],
+      "p1_px": [
+        250,
+        186.0
+      ],
+      "p0_m": [
+        -3.8372,
+        -8.3953
+      ],
+      "p1_m": [
+        -2.7442,
+        -8.3953
+      ],
+      "length_m": 1.093,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_master_suite",
+          "type": "door_hinged",
+          "start_px": 207,
+          "end_px": 244,
+          "t0": 0.08511,
+          "t1": 0.87234,
+          "width_m": 0.8605,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "start",
+          "swing_dir": -1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Master Suite Door",
+          "room_a": "corridor_bedrooms",
+          "room_b": "master_suite"
+        }
+      ]
+    },
+    {
+      "id": "int_master_headboard",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        248,
+        184,
+        478,
+        192
+      ],
+      "p0_px": [
+        248,
+        188.0
+      ],
+      "p1_px": [
+        478,
+        188.0
+      ],
+      "p0_m": [
+        -2.7907,
+        -8.3488
+      ],
+      "p1_m": [
+        2.5581,
+        -8.3488
+      ],
+      "length_m": 5.3488,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_master_closet_pocket",
+          "type": "door_pocket",
+          "start_px": 424,
+          "end_px": 472,
+          "t0": 0.76522,
+          "t1": 0.97391,
+          "width_m": 1.1163,
+          "sill_m": 0.0,
+          "head_m": 2.2,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Master Closet Pocket Door",
+          "room_a": "master_suite",
+          "room_b": "master_closet"
+        }
+      ]
+    },
+    {
+      "id": "int_master_closet_west",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        246,
+        186,
+        254,
+        294
+      ],
+      "p0_px": [
+        250.0,
+        186
+      ],
+      "p1_px": [
+        250.0,
+        294
+      ],
+      "p0_m": [
+        -2.7442,
+        -8.3953
+      ],
+      "p1_m": [
+        -2.7442,
+        -5.8837
+      ],
+      "length_m": 2.5116,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_master_closet_corr",
+          "type": "door_hinged",
+          "start_px": 220,
+          "end_px": 254,
+          "t0": 0.31481,
+          "t1": 0.62963,
+          "width_m": 0.7907,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Closet Corridor Door",
+          "room_a": "corridor_bedrooms",
+          "room_b": "master_closet"
+        }
+      ]
+    },
+    {
+      "id": "int_master_south_wall",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        248,
+        288,
+        628,
+        296
+      ],
+      "p0_px": [
+        248,
+        292.0
+      ],
+      "p1_px": [
+        628,
+        292.0
+      ],
+      "p0_m": [
+        -2.7907,
+        -5.9302
+      ],
+      "p1_m": [
+        6.0465,
+        -5.9302
+      ],
+      "length_m": 8.8372,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_master_bath_west",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        478,
+        134,
+        486,
+        294
+      ],
+      "p0_px": [
+        482.0,
+        134
+      ],
+      "p1_px": [
+        482.0,
+        294
+      ],
+      "p0_m": [
+        2.6512,
+        -9.6047
+      ],
+      "p1_m": [
+        2.6512,
+        -5.8837
+      ],
+      "length_m": 3.7209,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_master_bath",
+          "type": "door_hinged",
+          "start_px": 208,
+          "end_px": 244,
+          "t0": 0.4625,
+          "t1": 0.6875,
+          "width_m": 0.8372,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "end",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Master Bathroom Door",
+          "room_a": "master_closet",
+          "room_b": "master_bath"
+        }
+      ]
+    },
+    {
+      "id": "int_mbath_wet_west",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        558,
+        134,
+        565,
+        288
+      ],
+      "p0_px": [
+        561.5,
+        134
+      ],
+      "p1_px": [
+        561.5,
+        288
+      ],
+      "p0_m": [
+        4.5,
+        -9.6047
+      ],
+      "p1_m": [
+        4.5,
+        -6.0233
+      ],
+      "length_m": 3.5814,
+      "thickness_m": 0.1628,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_mbath_wc1",
+          "type": "door_hinged",
+          "start_px": 172,
+          "end_px": 204,
+          "t0": 0.24675,
+          "t1": 0.45455,
+          "width_m": 0.7442,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "end",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Master WC North Door",
+          "room_a": "master_bath",
+          "room_b": "master_bath"
+        },
+        {
+          "id": "door_mbath_wc2",
+          "type": "door_hinged",
+          "start_px": 220,
+          "end_px": 252,
+          "t0": 0.55844,
+          "t1": 0.76623,
+          "width_m": 0.7442,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Master WC South Door",
+          "room_a": "master_bath",
+          "room_b": "master_bath"
+        }
+      ]
+    },
+    {
+      "id": "int_mbath_wet_mid",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        562,
+        208,
+        620,
+        216
+      ],
+      "p0_px": [
+        562,
+        212.0
+      ],
+      "p1_px": [
+        620,
+        212.0
+      ],
+      "p0_m": [
+        4.5116,
+        -7.7907
+      ],
+      "p1_m": [
+        5.8605,
+        -7.7907
+      ],
+      "length_m": 1.3488,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_corridor_west",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        199,
+        172,
+        206,
+        768
+      ],
+      "p0_px": [
+        202.5,
+        172
+      ],
+      "p1_px": [
+        202.5,
+        768
+      ],
+      "p0_m": [
+        -3.8488,
+        -8.7209
+      ],
+      "p1_m": [
+        -3.8488,
+        5.1395
+      ],
+      "length_m": 13.8605,
+      "thickness_m": 0.1628,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_suite2",
+          "type": "door_hinged",
+          "start_px": 268,
+          "end_px": 304,
+          "t0": 0.16107,
+          "t1": 0.22148,
+          "width_m": 0.8372,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "start",
+          "swing_dir": -1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Suite 2 Door",
+          "room_a": "corridor_bedrooms",
+          "room_b": "suite_2"
+        },
+        {
+          "id": "door_suite3",
+          "type": "door_hinged",
+          "start_px": 438,
+          "end_px": 474,
+          "t0": 0.44631,
+          "t1": 0.50671,
+          "width_m": 0.8372,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "end",
+          "swing_dir": -1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Suite 3 Door",
+          "room_a": "corridor_bedrooms",
+          "room_b": "suite_3"
+        },
+        {
+          "id": "door_suite4",
+          "type": "door_hinged",
+          "start_px": 636,
+          "end_px": 672,
+          "t0": 0.77852,
+          "t1": 0.83893,
+          "width_m": 0.8372,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "end",
+          "swing_dir": -1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Suite 4 Door",
+          "room_a": "corridor_bedrooms",
+          "room_b": "suite_4"
+        }
+      ]
+    },
+    {
+      "id": "int_bath2_north",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        59,
+        310,
+        144,
+        316
+      ],
+      "p0_px": [
+        59,
+        313.0
+      ],
+      "p1_px": [
+        144,
+        313.0
+      ],
+      "p0_m": [
+        -7.186,
+        -5.4419
+      ],
+      "p1_m": [
+        -5.2093,
+        -5.4419
+      ],
+      "length_m": 1.9767,
+      "thickness_m": 0.1395,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_bath2_east",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        138,
+        314,
+        144,
+        348
+      ],
+      "p0_px": [
+        141.0,
+        314
+      ],
+      "p1_px": [
+        141.0,
+        348
+      ],
+      "p0_m": [
+        -5.2791,
+        -5.4186
+      ],
+      "p1_m": [
+        -5.2791,
+        -4.6279
+      ],
+      "length_m": 0.7907,
+      "thickness_m": 0.1395,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_bath2",
+          "type": "door_hinged",
+          "start_px": 318,
+          "end_px": 346,
+          "t0": 0.11765,
+          "t1": 0.94118,
+          "width_m": 0.6512,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "start",
+          "swing_dir": -1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Suite 2 Bath Door",
+          "room_a": "suite_2",
+          "room_b": "bath_2"
+        }
+      ]
+    },
+    {
+      "id": "int_suite2_3_div",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        59,
+        372,
+        201,
+        378
+      ],
+      "p0_px": [
+        59,
+        375.0
+      ],
+      "p1_px": [
+        201,
+        375.0
+      ],
+      "p0_m": [
+        -7.186,
+        -4.0
+      ],
+      "p1_m": [
+        -3.8837,
+        -4.0
+      ],
+      "length_m": 3.3023,
+      "thickness_m": 0.1395,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_bath3_east",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        138,
+        402,
+        144,
+        438
+      ],
+      "p0_px": [
+        141.0,
+        402
+      ],
+      "p1_px": [
+        141.0,
+        438
+      ],
+      "p0_m": [
+        -5.2791,
+        -3.3721
+      ],
+      "p1_m": [
+        -5.2791,
+        -2.5349
+      ],
+      "length_m": 0.8372,
+      "thickness_m": 0.1395,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_bath3",
+          "type": "door_hinged",
+          "start_px": 404,
+          "end_px": 432,
+          "t0": 0.05556,
+          "t1": 0.83333,
+          "width_m": 0.6512,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "end",
+          "swing_dir": -1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Suite 3 Bath Door",
+          "room_a": "suite_3",
+          "room_b": "bath_3"
+        }
+      ]
+    },
+    {
+      "id": "int_bath3_south",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        59,
+        432,
+        144,
+        438
+      ],
+      "p0_px": [
+        59,
+        435.0
+      ],
+      "p1_px": [
+        144,
+        435.0
+      ],
+      "p0_m": [
+        -7.186,
+        -2.6047
+      ],
+      "p1_m": [
+        -5.2093,
+        -2.6047
+      ],
+      "length_m": 1.9767,
+      "thickness_m": 0.1395,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_suite3_4_div",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        59,
+        570,
+        201,
+        576
+      ],
+      "p0_px": [
+        59,
+        573.0
+      ],
+      "p1_px": [
+        201,
+        573.0
+      ],
+      "p0_m": [
+        -7.186,
+        0.6047
+      ],
+      "p1_m": [
+        -3.8837,
+        0.6047
+      ],
+      "length_m": 3.3023,
+      "thickness_m": 0.1395,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_bath4_east",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        138,
+        600,
+        144,
+        634
+      ],
+      "p0_px": [
+        141.0,
+        600
+      ],
+      "p1_px": [
+        141.0,
+        634
+      ],
+      "p0_m": [
+        -5.2791,
+        1.2326
+      ],
+      "p1_m": [
+        -5.2791,
+        2.0233
+      ],
+      "length_m": 0.7907,
+      "thickness_m": 0.1395,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_bath4",
+          "type": "door_hinged",
+          "start_px": 602,
+          "end_px": 630,
+          "t0": 0.05882,
+          "t1": 0.88235,
+          "width_m": 0.6512,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "end",
+          "swing_dir": -1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Suite 4 Bath Door",
+          "room_a": "suite_4",
+          "room_b": "bath_4"
+        }
+      ]
+    },
+    {
+      "id": "int_bath4_south",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        59,
+        628,
+        144,
+        634
+      ],
+      "p0_px": [
+        59,
+        631.0
+      ],
+      "p1_px": [
+        144,
+        631.0
+      ],
+      "p0_m": [
+        -7.186,
+        1.9535
+      ],
+      "p1_m": [
+        -5.2093,
+        1.9535
+      ],
+      "length_m": 1.9767,
+      "thickness_m": 0.1395,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_suite4_south",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        59,
+        762,
+        206,
+        770
+      ],
+      "p0_px": [
+        59,
+        766.0
+      ],
+      "p1_px": [
+        206,
+        766.0
+      ],
+      "p0_m": [
+        -7.186,
+        5.093
+      ],
+      "p1_m": [
+        -3.7674,
+        5.093
+      ],
+      "length_m": 3.4186,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_gallery_laundry_div",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        376,
+        294,
+        382,
+        360
+      ],
+      "p0_px": [
+        379.0,
+        294
+      ],
+      "p1_px": [
+        379.0,
+        360
+      ],
+      "p0_m": [
+        0.2558,
+        -5.8837
+      ],
+      "p1_m": [
+        0.2558,
+        -4.3488
+      ],
+      "length_m": 1.5349,
+      "thickness_m": 0.1395,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_service_gallery",
+          "type": "door_pocket",
+          "start_px": 314,
+          "end_px": 356,
+          "t0": 0.30303,
+          "t1": 0.93939,
+          "width_m": 0.9767,
+          "sill_m": 0.0,
+          "head_m": 2.2,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Service Gallery Pocket Door",
+          "room_a": "corridor_bedrooms",
+          "room_b": "laundry"
+        }
+      ]
+    },
+    {
+      "id": "core_stair_west",
+      "kind": "core",
+      "orientation": "vertical",
+      "px_box": [
+        248,
+        358,
+        258,
+        590
+      ],
+      "p0_px": [
+        253.0,
+        358
+      ],
+      "p1_px": [
+        253.0,
+        590
+      ],
+      "p0_m": [
+        -2.6744,
+        -4.3953
+      ],
+      "p1_m": [
+        -2.6744,
+        1.0
+      ],
+      "length_m": 5.3953,
+      "thickness_m": 0.2326,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "core_stair_north",
+      "kind": "core",
+      "orientation": "horizontal",
+      "px_box": [
+        248,
+        358,
+        518,
+        376
+      ],
+      "p0_px": [
+        248,
+        367.0
+      ],
+      "p1_px": [
+        518,
+        367.0
+      ],
+      "p0_m": [
+        -2.7907,
+        -4.186
+      ],
+      "p1_m": [
+        3.4884,
+        -4.186
+      ],
+      "length_m": 6.2791,
+      "thickness_m": 0.4186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "core_stair_south",
+      "kind": "core",
+      "orientation": "horizontal",
+      "px_box": [
+        248,
+        574,
+        466,
+        590
+      ],
+      "p0_px": [
+        248,
+        582.0
+      ],
+      "p1_px": [
+        466,
+        582.0
+      ],
+      "p0_m": [
+        -2.7907,
+        0.814
+      ],
+      "p1_m": [
+        2.2791,
+        0.814
+      ],
+      "length_m": 5.0698,
+      "thickness_m": 0.3721,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "core_stair_east",
+      "kind": "core",
+      "orientation": "vertical",
+      "px_box": [
+        452,
+        374,
+        466,
+        588
+      ],
+      "p0_px": [
+        459.0,
+        374
+      ],
+      "p1_px": [
+        459.0,
+        588
+      ],
+      "p0_m": [
+        2.1163,
+        -4.0233
+      ],
+      "p1_m": [
+        2.1163,
+        0.9535
+      ],
+      "length_m": 4.9767,
+      "thickness_m": 0.3256,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_fire_stair",
+          "type": "door_hinged",
+          "start_px": 384,
+          "end_px": 418,
+          "t0": 0.04673,
+          "t1": 0.20561,
+          "width_m": 0.7907,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "start",
+          "swing_dir": -1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Emergency Stairwell Fire Door",
+          "room_a": "service_hall",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "core_serv_elev_north",
+      "kind": "core",
+      "orientation": "horizontal",
+      "px_box": [
+        456,
+        432,
+        518,
+        440
+      ],
+      "p0_px": [
+        456,
+        436.0
+      ],
+      "p1_px": [
+        518,
+        436.0
+      ],
+      "p0_m": [
+        2.0465,
+        -2.5814
+      ],
+      "p1_m": [
+        3.4884,
+        -2.5814
+      ],
+      "length_m": 1.4419,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "core_serv_elev_south",
+      "kind": "core",
+      "orientation": "horizontal",
+      "px_box": [
+        456,
+        466,
+        518,
+        476
+      ],
+      "p0_px": [
+        456,
+        471.0
+      ],
+      "p1_px": [
+        518,
+        471.0
+      ],
+      "p0_m": [
+        2.0465,
+        -1.7674
+      ],
+      "p1_m": [
+        3.4884,
+        -1.7674
+      ],
+      "length_m": 1.4419,
+      "thickness_m": 0.2326,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "core_serv_elev_east",
+      "kind": "core",
+      "orientation": "vertical",
+      "px_box": [
+        510,
+        432,
+        520,
+        474
+      ],
+      "p0_px": [
+        515.0,
+        432
+      ],
+      "p1_px": [
+        515.0,
+        474
+      ],
+      "p0_m": [
+        3.4186,
+        -2.6744
+      ],
+      "p1_m": [
+        3.4186,
+        -1.6977
+      ],
+      "length_m": 0.9767,
+      "thickness_m": 0.2326,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_service_elev",
+          "type": "door_sliding",
+          "start_px": 440,
+          "end_px": 466,
+          "t0": 0.19048,
+          "t1": 0.80952,
+          "width_m": 0.6047,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Service Elevator Door",
+          "room_a": "service_hall",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "int_pantry_wine_div",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        464,
+        516,
+        518,
+        524
+      ],
+      "p0_px": [
+        464,
+        520.0
+      ],
+      "p1_px": [
+        518,
+        520.0
+      ],
+      "p0_m": [
+        2.2326,
+        -0.6279
+      ],
+      "p1_m": [
+        3.4884,
+        -0.6279
+      ],
+      "length_m": 1.2558,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_pantry_east",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        512,
+        474,
+        520,
+        520
+      ],
+      "p0_px": [
+        516.0,
+        474
+      ],
+      "p1_px": [
+        516.0,
+        520
+      ],
+      "p0_m": [
+        3.4419,
+        -1.6977
+      ],
+      "p1_m": [
+        3.4419,
+        -0.6279
+      ],
+      "length_m": 1.0698,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_pantry",
+          "type": "door_hinged",
+          "start_px": 488,
+          "end_px": 516,
+          "t0": 0.30435,
+          "t1": 0.91304,
+          "width_m": 0.6512,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "end",
+          "swing_dir": -1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Pantry Door",
+          "room_a": "pantry",
+          "room_b": "service_hall"
+        }
+      ]
+    },
+    {
+      "id": "int_wine_east",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        514,
+        522,
+        520,
+        584
+      ],
+      "p0_px": [
+        517.0,
+        522
+      ],
+      "p1_px": [
+        517.0,
+        584
+      ],
+      "p0_m": [
+        3.4651,
+        -0.5814
+      ],
+      "p1_m": [
+        3.4651,
+        0.8605
+      ],
+      "length_m": 1.4419,
+      "thickness_m": 0.1395,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_wine_south",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        464,
+        578,
+        520,
+        585
+      ],
+      "p0_px": [
+        464,
+        581.5
+      ],
+      "p1_px": [
+        520,
+        581.5
+      ],
+      "p0_m": [
+        2.2326,
+        0.8023
+      ],
+      "p1_m": [
+        3.5349,
+        0.8023
+      ],
+      "length_m": 1.3023,
+      "thickness_m": 0.1628,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_wine_cellar",
+          "type": "door_hinged",
+          "start_px": 468,
+          "end_px": 502,
+          "t0": 0.07143,
+          "t1": 0.67857,
+          "width_m": 0.7907,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Wine Cellar Glass Door",
+          "room_a": "wine_cellar",
+          "room_b": "gourmet_area"
+        }
+      ]
+    },
+    {
+      "id": "core_soc_elev_north",
+      "kind": "core",
+      "orientation": "horizontal",
+      "px_box": [
+        292,
+        638,
+        468,
+        654
+      ],
+      "p0_px": [
+        292,
+        646.0
+      ],
+      "p1_px": [
+        468,
+        646.0
+      ],
+      "p0_m": [
+        -1.7674,
+        2.3023
+      ],
+      "p1_m": [
+        2.3256,
+        2.3023
+      ],
+      "length_m": 4.093,
+      "thickness_m": 0.3721,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "core_soc_elev_west",
+      "kind": "core",
+      "orientation": "vertical",
+      "px_box": [
+        292,
+        646,
+        306,
+        738
+      ],
+      "p0_px": [
+        299.0,
+        646
+      ],
+      "p1_px": [
+        299.0,
+        738
+      ],
+      "p0_m": [
+        -1.6047,
+        2.3023
+      ],
+      "p1_m": [
+        -1.6047,
+        4.4419
+      ],
+      "length_m": 2.1395,
+      "thickness_m": 0.3256,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "core_soc_elev_east",
+      "kind": "core",
+      "orientation": "vertical",
+      "px_box": [
+        454,
+        646,
+        468,
+        738
+      ],
+      "p0_px": [
+        461.0,
+        646
+      ],
+      "p1_px": [
+        461.0,
+        738
+      ],
+      "p0_m": [
+        2.1628,
+        2.3023
+      ],
+      "p1_m": [
+        2.1628,
+        4.4419
+      ],
+      "length_m": 2.1395,
+      "thickness_m": 0.3256,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "core_soc_elev_south",
+      "kind": "core",
+      "orientation": "horizontal",
+      "px_box": [
+        292,
+        728,
+        468,
+        740
+      ],
+      "p0_px": [
+        292,
+        734.0
+      ],
+      "p1_px": [
+        468,
+        734.0
+      ],
+      "p0_m": [
+        -1.7674,
+        4.3488
+      ],
+      "p1_m": [
+        2.3256,
+        4.3488
+      ],
+      "length_m": 4.093,
+      "thickness_m": 0.2791,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_soc_elev_w",
+          "type": "door_sliding",
+          "start_px": 322,
+          "end_px": 362,
+          "t0": 0.17045,
+          "t1": 0.39773,
+          "width_m": 0.9302,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Social Elevator West",
+          "room_a": "living_room",
+          "room_b": null
+        },
+        {
+          "id": "door_soc_elev_e",
+          "type": "door_sliding",
+          "start_px": 398,
+          "end_px": 438,
+          "t0": 0.60227,
+          "t1": 0.82955,
+          "width_m": 0.9302,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "start",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Social Elevator East",
+          "room_a": "living_room",
+          "room_b": null
+        }
+      ]
+    },
+    {
+      "id": "int_powder_north",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        244,
+        680,
+        294,
+        688
+      ],
+      "p0_px": [
+        244,
+        684.0
+      ],
+      "p1_px": [
+        294,
+        684.0
+      ],
+      "p0_m": [
+        -2.8837,
+        3.186
+      ],
+      "p1_m": [
+        -1.7209,
+        3.186
+      ],
+      "length_m": 1.1628,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_powder_west",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        244,
+        684,
+        251,
+        766
+      ],
+      "p0_px": [
+        247.5,
+        684
+      ],
+      "p1_px": [
+        247.5,
+        766
+      ],
+      "p0_m": [
+        -2.8023,
+        3.186
+      ],
+      "p1_m": [
+        -2.8023,
+        5.093
+      ],
+      "length_m": 1.907,
+      "thickness_m": 0.1628,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_powder",
+          "type": "door_hinged",
+          "start_px": 730,
+          "end_px": 760,
+          "t0": 0.56098,
+          "t1": 0.92683,
+          "width_m": 0.6977,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "end",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Powder Room Door",
+          "room_a": "corridor_bedrooms",
+          "room_b": "powder_room"
+        }
+      ]
+    },
+    {
+      "id": "int_powder_south",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        244,
+        760,
+        326,
+        768
+      ],
+      "p0_px": [
+        244,
+        764.0
+      ],
+      "p1_px": [
+        326,
+        764.0
+      ],
+      "p0_m": [
+        -2.8837,
+        5.0465
+      ],
+      "p1_m": [
+        -0.9767,
+        5.0465
+      ],
+      "length_m": 1.907,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "shaft_powder",
+      "kind": "shaft",
+      "orientation": "vertical",
+      "px_box": [
+        308,
+        732,
+        326,
+        766
+      ],
+      "p0_px": [
+        317.0,
+        732
+      ],
+      "p1_px": [
+        317.0,
+        766
+      ],
+      "p0_m": [
+        -1.186,
+        4.3023
+      ],
+      "p1_m": [
+        -1.186,
+        5.093
+      ],
+      "length_m": 0.7907,
+      "thickness_m": 0.4186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_staff_north",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        568,
+        364,
+        654,
+        372
+      ],
+      "p0_px": [
+        568,
+        368.0
+      ],
+      "p1_px": [
+        654,
+        368.0
+      ],
+      "p0_m": [
+        4.6512,
+        -4.1628
+      ],
+      "p1_m": [
+        6.6512,
+        -4.1628
+      ],
+      "length_m": 2.0,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_staff_west",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        568,
+        368,
+        575,
+        474
+      ],
+      "p0_px": [
+        571.5,
+        368
+      ],
+      "p1_px": [
+        571.5,
+        474
+      ],
+      "p0_m": [
+        4.7326,
+        -4.1628
+      ],
+      "p1_m": [
+        4.7326,
+        -1.6977
+      ],
+      "length_m": 2.4651,
+      "thickness_m": 0.1628,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_staff_suite",
+          "type": "door_hinged",
+          "start_px": 410,
+          "end_px": 444,
+          "t0": 0.39623,
+          "t1": 0.71698,
+          "width_m": 0.7907,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "end",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Staff Suite Door",
+          "room_a": "service_hall",
+          "room_b": "staff_bedroom"
+        }
+      ]
+    },
+    {
+      "id": "int_staff_bath_div",
+      "kind": "interior",
+      "orientation": "vertical",
+      "px_box": [
+        646,
+        368,
+        653,
+        452
+      ],
+      "p0_px": [
+        649.5,
+        368
+      ],
+      "p1_px": [
+        649.5,
+        452
+      ],
+      "p0_m": [
+        6.5465,
+        -4.1628
+      ],
+      "p1_m": [
+        6.5465,
+        -2.2093
+      ],
+      "length_m": 1.9535,
+      "thickness_m": 0.1628,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": [
+        {
+          "id": "door_staff_bath",
+          "type": "door_hinged",
+          "start_px": 406,
+          "end_px": 438,
+          "t0": 0.45238,
+          "t1": 0.83333,
+          "width_m": 0.7442,
+          "sill_m": 0.0,
+          "head_m": 2.15,
+          "hinge_side": "end",
+          "swing_dir": 1,
+          "has_curtain": false,
+          "has_blind": false,
+          "label": "Staff Bath Door",
+          "room_a": "staff_bedroom",
+          "room_b": "staff_bath"
+        }
+      ]
+    },
+    {
+      "id": "shaft_staff_block",
+      "kind": "shaft",
+      "orientation": "horizontal",
+      "px_box": [
+        622,
+        446,
+        666,
+        474
+      ],
+      "p0_px": [
+        622,
+        460.0
+      ],
+      "p1_px": [
+        666,
+        460.0
+      ],
+      "p0_m": [
+        5.907,
+        -2.0233
+      ],
+      "p1_m": [
+        6.9302,
+        -2.0233
+      ],
+      "length_m": 1.0233,
+      "thickness_m": 0.6512,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_staff_kitchen_div",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        562,
+        466,
+        704,
+        476
+      ],
+      "p0_px": [
+        562,
+        471.0
+      ],
+      "p1_px": [
+        704,
+        471.0
+      ],
+      "p0_m": [
+        4.5116,
+        -1.7674
+      ],
+      "p1_m": [
+        7.814,
+        -1.7674
+      ],
+      "length_m": 3.3023,
+      "thickness_m": 0.2326,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "shaft_staff_east",
+      "kind": "shaft",
+      "orientation": "horizontal",
+      "px_box": [
+        666,
+        446,
+        704,
+        474
+      ],
+      "p0_px": [
+        666,
+        460.0
+      ],
+      "p1_px": [
+        704,
+        460.0
+      ],
+      "p0_m": [
+        6.9302,
+        -2.0233
+      ],
+      "p1_m": [
+        7.814,
+        -2.0233
+      ],
+      "length_m": 0.8837,
+      "thickness_m": 0.6512,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "int_kitchen_gourmet_div",
+      "kind": "interior",
+      "orientation": "horizontal",
+      "px_box": [
+        562,
+        578,
+        704,
+        586
+      ],
+      "p0_px": [
+        562,
+        582.0
+      ],
+      "p1_px": [
+        704,
+        582.0
+      ],
+      "p0_m": [
+        4.5116,
+        0.814
+      ],
+      "p1_m": [
+        7.814,
+        0.814
+      ],
+      "length_m": 3.3023,
+      "thickness_m": 0.186,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    },
+    {
+      "id": "shaft_gourmet_grill",
+      "kind": "shaft",
+      "orientation": "horizontal",
+      "px_box": [
+        672,
+        584,
+        704,
+        612
+      ],
+      "p0_px": [
+        672,
+        598.0
+      ],
+      "p1_px": [
+        704,
+        598.0
+      ],
+      "p0_m": [
+        7.0698,
+        1.186
+      ],
+      "p1_m": [
+        7.814,
+        1.186
+      ],
+      "length_m": 0.7442,
+      "thickness_m": 0.6512,
+      "height_m": 2.9,
+      "cutaway_group": "interior",
+      "openings": []
+    }
+  ],
+  "columns": [
+    {
+      "id": "col_nw_master_n",
+      "px_box": [
+        184,
+        34,
+        236,
+        48
+      ],
+      "cutaway_group": "exterior_north",
+      "label": "Master NW Pier North",
+      "center_m": [
+        -3.6744,
+        -11.7674
+      ],
+      "size_m": [
+        1.2093,
+        2.9,
+        0.3256
+      ]
+    },
+    {
+      "id": "col_nw_master_w",
+      "px_box": [
+        184,
+        34,
+        203,
+        80
+      ],
+      "cutaway_group": "exterior_west",
+      "label": "Master NW Pier West",
+      "center_m": [
+        -4.0581,
+        -11.3953
+      ],
+      "size_m": [
+        0.4419,
+        2.9,
+        1.0698
+      ]
+    },
+    {
+      "id": "col_ne_master_n",
+      "px_box": [
+        446,
+        34,
+        498,
+        48
+      ],
+      "cutaway_group": "exterior_north",
+      "label": "Master NE Pier North",
+      "center_m": [
+        2.4186,
+        -11.7674
+      ],
+      "size_m": [
+        1.2093,
+        2.9,
+        0.3256
+      ]
+    },
+    {
+      "id": "col_ne_master_e",
+      "px_box": [
+        478,
+        34,
+        498,
+        86
+      ],
+      "cutaway_group": "exterior_east",
+      "label": "Master NE Pier East",
+      "center_m": [
+        2.7907,
+        -11.3256
+      ],
+      "size_m": [
+        0.4651,
+        2.9,
+        1.2093
+      ]
+    },
+    {
+      "id": "col_ne_mbath_n",
+      "px_box": [
+        594,
+        120,
+        636,
+        136
+      ],
+      "cutaway_group": "exterior_north",
+      "label": "Master Bath NE Pier North",
+      "center_m": [
+        5.7442,
+        -9.7442
+      ],
+      "size_m": [
+        0.9767,
+        2.9,
+        0.3721
+      ]
+    },
+    {
+      "id": "col_ne_mbath_e",
+      "px_box": [
+        620,
+        120,
+        636,
+        166
+      ],
+      "cutaway_group": "exterior_east",
+      "label": "Master Bath NE Pier East",
+      "center_m": [
+        6.0465,
+        -9.3953
+      ],
+      "size_m": [
+        0.3721,
+        2.9,
+        1.0698
+      ]
+    },
+    {
+      "id": "col_nw_suite2",
+      "px_box": [
+        42,
+        158,
+        76,
+        172
+      ],
+      "cutaway_group": "exterior_north",
+      "label": "Suite 2 NW Pier",
+      "center_m": [
+        -7.186,
+        -8.8837
+      ],
+      "size_m": [
+        0.7907,
+        2.9,
+        0.3256
+      ]
+    },
+    {
+      "id": "col_w_s2_s3",
+      "px_box": [
+        42,
+        424,
+        59,
+        462
+      ],
+      "cutaway_group": "exterior_west",
+      "label": "West Facade Pier 1",
+      "center_m": [
+        -7.3837,
+        -2.4186
+      ],
+      "size_m": [
+        0.3953,
+        2.9,
+        0.8837
+      ]
+    },
+    {
+      "id": "col_w_s3_s4",
+      "px_box": [
+        42,
+        624,
+        59,
+        660
+      ],
+      "cutaway_group": "exterior_west",
+      "label": "West Facade Pier 2",
+      "center_m": [
+        -7.3837,
+        2.2093
+      ],
+      "size_m": [
+        0.3953,
+        2.9,
+        0.8372
+      ]
+    },
+    {
+      "id": "col_sw_tv_w",
+      "px_box": [
+        60,
+        916,
+        76,
+        972
+      ],
+      "cutaway_group": "exterior_south",
+      "label": "TV Lounge SW Pier West",
+      "center_m": [
+        -6.9767,
+        9.2326
+      ],
+      "size_m": [
+        0.3721,
+        2.9,
+        1.3023
+      ]
+    },
+    {
+      "id": "col_sw_tv_s",
+      "px_box": [
+        60,
+        952,
+        116,
+        972
+      ],
+      "cutaway_group": "exterior_south",
+      "label": "TV Lounge SW Pier South",
+      "center_m": [
+        -6.5116,
+        9.6512
+      ],
+      "size_m": [
+        1.3023,
+        2.9,
+        0.4651
+      ]
+    },
+    {
+      "id": "col_s_living_w",
+      "px_box": [
+        212,
+        952,
+        274,
+        974
+      ],
+      "cutaway_group": "exterior_south",
+      "label": "Terrace West Pier",
+      "center_m": [
+        -2.907,
+        9.6744
+      ],
+      "size_m": [
+        1.4419,
+        2.9,
+        0.5116
+      ]
+    },
+    {
+      "id": "col_s_living_e",
+      "px_box": [
+        406,
+        952,
+        468,
+        974
+      ],
+      "cutaway_group": "exterior_south",
+      "label": "Terrace East Pier",
+      "center_m": [
+        1.6047,
+        9.6744
+      ],
+      "size_m": [
+        1.4419,
+        2.9,
+        0.5116
+      ]
+    },
+    {
+      "id": "col_se_dining_e",
+      "px_box": [
+        596,
+        916,
+        614,
+        972
+      ],
+      "cutaway_group": "exterior_south",
+      "label": "Dining SE Pier East",
+      "center_m": [
+        5.5116,
+        9.2326
+      ],
+      "size_m": [
+        0.4186,
+        2.9,
+        1.3023
+      ]
+    },
+    {
+      "id": "col_se_dining_s",
+      "px_box": [
+        560,
+        952,
+        614,
+        972
+      ],
+      "cutaway_group": "exterior_south",
+      "label": "Dining SE Pier South",
+      "center_m": [
+        5.093,
+        9.6512
+      ],
+      "size_m": [
+        1.2558,
+        2.9,
+        0.4651
+      ]
+    },
+    {
+      "id": "col_e_gourmet",
+      "px_box": [
+        700,
+        554,
+        718,
+        628
+      ],
+      "cutaway_group": "exterior_east",
+      "label": "Gourmet East Pier",
+      "center_m": [
+        7.9302,
+        1.0233
+      ],
+      "size_m": [
+        0.4186,
+        2.9,
+        1.7209
+      ]
+    }
+  ],
+  "exterior_ledges": [
+    {
+      "id": "ledge_west_s2",
+      "px_box": [
+        27,
+        186,
+        44,
+        290
+      ],
+      "elevation_m": 0.0,
+      "height_m": 0.85,
+      "label": "Suite 2 Exterior Bay Ledge",
+      "center_m": [
+        -7.7326,
+        -7.186
+      ],
+      "size_m": [
+        0.3953,
+        0.85,
+        2.4186
+      ]
+    },
+    {
+      "id": "ledge_west_baths",
+      "px_box": [
+        32,
+        326,
+        44,
+        418
+      ],
+      "elevation_m": 0.0,
+      "height_m": 0.85,
+      "label": "Bath 2-3 Exterior Ledge",
+      "center_m": [
+        -7.6744,
+        -4.0698
+      ],
+      "size_m": [
+        0.2791,
+        0.85,
+        2.1395
+      ]
+    },
+    {
+      "id": "ledge_west_s3",
+      "px_box": [
+        27,
+        458,
+        44,
+        548
+      ],
+      "elevation_m": 0.0,
+      "height_m": 0.85,
+      "label": "Suite 3 Exterior Bay Ledge",
+      "center_m": [
+        -7.7326,
+        -1.0233
+      ],
+      "size_m": [
+        0.3953,
+        0.85,
+        2.093
+      ]
+    },
+    {
+      "id": "ledge_west_s4",
+      "px_box": [
+        27,
+        656,
+        44,
+        748
+      ],
+      "elevation_m": 0.0,
+      "height_m": 0.85,
+      "label": "Suite 4 Exterior Bay Ledge",
+      "center_m": [
+        -7.7326,
+        3.6047
+      ],
+      "size_m": [
+        0.3953,
+        0.85,
+        2.1395
+      ]
+    },
+    {
+      "id": "ledge_east_ac",
+      "px_box": [
+        632,
+        160,
+        656,
+        305
+      ],
+      "elevation_m": 0.0,
+      "height_m": 1.15,
+      "label": "Master Bath AC Technical Ledge",
+      "center_m": [
+        6.4186,
+        -7.314
+      ],
+      "size_m": [
+        0.5581,
+        1.15,
+        3.3721
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "living_room",
+      "to": "tv_lounge",
+      "via": "open"
+    },
+    {
+      "from": "living_room",
+      "to": "dining_room",
+      "via": "open"
+    },
+    {
+      "from": "living_room",
+      "to": "south_terrace",
+      "via": "door_terrace_slide"
+    },
+    {
+      "from": "living_room",
+      "to": "corridor_bedrooms",
+      "via": "open"
+    },
+    {
+      "from": "dining_room",
+      "to": "gourmet_area",
+      "via": "open"
+    },
+    {
+      "from": "gourmet_area",
+      "to": "social_hall",
+      "via": "open"
+    },
+    {
+      "from": "gourmet_area",
+      "to": "wine_cellar",
+      "via": "door_wine_cellar"
+    },
+    {
+      "from": "gourmet_area",
+      "to": "service_hall",
+      "via": "open"
+    },
+    {
+      "from": "social_hall",
+      "to": "corridor_bedrooms",
+      "via": "open"
+    },
+    {
+      "from": "corridor_bedrooms",
+      "to": "powder_room",
+      "via": "door_powder"
+    },
+    {
+      "from": "corridor_bedrooms",
+      "to": "suite_4",
+      "via": "door_suite4"
+    },
+    {
+      "from": "suite_4",
+      "to": "bath_4",
+      "via": "door_bath4"
+    },
+    {
+      "from": "corridor_bedrooms",
+      "to": "suite_3",
+      "via": "door_suite3"
+    },
+    {
+      "from": "suite_3",
+      "to": "bath_3",
+      "via": "door_bath3"
+    },
+    {
+      "from": "corridor_bedrooms",
+      "to": "suite_2",
+      "via": "door_suite2"
+    },
+    {
+      "from": "suite_2",
+      "to": "bath_2",
+      "via": "door_bath2"
+    },
+    {
+      "from": "corridor_bedrooms",
+      "to": "master_suite",
+      "via": "door_master_suite"
+    },
+    {
+      "from": "corridor_bedrooms",
+      "to": "master_closet",
+      "via": "door_master_closet_corr"
+    },
+    {
+      "from": "master_suite",
+      "to": "master_closet",
+      "via": "door_master_closet_pocket"
+    },
+    {
+      "from": "master_closet",
+      "to": "master_bath",
+      "via": "door_master_bath"
+    },
+    {
+      "from": "corridor_bedrooms",
+      "to": "laundry",
+      "via": "door_service_gallery"
+    },
+    {
+      "from": "laundry",
+      "to": "service_hall",
+      "via": "open"
+    },
+    {
+      "from": "service_hall",
+      "to": "pantry",
+      "via": "door_pantry"
+    },
+    {
+      "from": "service_hall",
+      "to": "kitchen",
+      "via": "open"
+    },
+    {
+      "from": "service_hall",
+      "to": "staff_bedroom",
+      "via": "door_staff_suite"
+    },
+    {
+      "from": "staff_bedroom",
+      "to": "staff_bath",
+      "via": "door_staff_bath"
+    }
+  ]
+}

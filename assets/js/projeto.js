@@ -7,11 +7,34 @@ const models={
  gemini:['Gemini Neon','experiments/gemini-neon-high/src/index.html']
 };
 const viewer=document.querySelector('#viewer'),main=document.querySelector('main');
+// Only the demos are in scope. Never prefetch all three on the home page.
+const demoWorker='serviceWorker' in navigator
+ ? navigator.serviceWorker.register('./demo-worker.js',{scope:'./experiments/',updateViaCache:'none'})
+   .then(reg=>new Promise(resolve=>{
+    const worker=reg.active||reg.installing||reg.waiting;
+    if(!worker)return resolve(null);
+    function ready(){
+     if(worker.state==='activated')resolve(worker);
+     if(worker.state==='redundant')resolve(null);
+    }
+    worker.addEventListener('statechange',ready);ready();
+   })).catch(()=>null)
+ : Promise.resolve(null);
+const constrained=()=>navigator.connection?.saveData||/2g|3g/.test(navigator.connection?.effectiveType);
+let intent=0;
+async function prepareDemo(id){
+ const request=++intent;
+ const worker=await demoWorker;
+ if(worker&&request===intent)worker.postMessage({type:'prepare',id});
+}
+window.addEventListener('journey-start',e=>{
+ if(!constrained())prepareDemo(e.detail);
+});
 let transitionTarget='', returnPoint=0;
 document.querySelector('.inside a').addEventListener('click',e=>{
  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
  transitionTarget=e.currentTarget.hash.slice(1);
- returnPoint=scrollY;
+ returnPoint=document.querySelector('#journey').offsetHeight-document.querySelector('#stage').offsetHeight;
 });
 // Reuse the public camera controls of the two demos without changing their files.
 function alignEntrance(frame,id){
@@ -35,7 +58,9 @@ function alignEntrance(frame,id){
 }
 function change(){
  const id=location.hash.slice(1),active=Object.hasOwn(models,id);
- viewer.querySelector('iframe')?.remove();
+ const previous=viewer.querySelector('iframe');
+ previous?.remove();
+ if(previous)prepareDemo(null);
  main.hidden=active;viewer.hidden=!active;
  if(!active){
   if(returnPoint&&!id){const y=returnPoint;requestAnimationFrame(()=>scrollTo(0,y))}
@@ -46,10 +71,21 @@ function change(){
  const frame=document.createElement('iframe');
  frame.title=models[id][0];
  frame.allowFullscreen=true;
- frame.src=document.querySelector('#direct').href=models[id][1];
+ document.querySelector('#direct').href=models[id][1];
  if(transitionTarget===id)frame.addEventListener('load',()=>alignEntrance(frame,id),{once:true});
  transitionTarget='';
- viewer.append(frame);
+ // Give the worker a short chance to handle a cold deep link, then fall back.
+ const sequence=++intent;
+ viewer.classList.add('loading');
+ frame.addEventListener('load',()=>{
+  if(frame.isConnected)viewer.classList.remove('loading');
+ },{once:true});
+ Promise.race([demoWorker,new Promise(r=>setTimeout(r,800))]).then(worker=>{
+  if(sequence!==intent||location.hash!=='#'+id)return;
+  if(worker)worker.postMessage({type:'prepare',id,entering:true});
+  frame.src=models[id][1];
+  viewer.append(frame);
+ });
 }
 window.addEventListener('hashchange',change);change();
 const reader=document.querySelector('#reader'), index=reader.querySelector('select'), page=reader.querySelector('pre');

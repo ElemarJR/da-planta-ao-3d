@@ -40,6 +40,14 @@ As versões [GPT](licenses/gpt-THREE-LICENSE.txt) e [Gemini](licenses/gemini-THR
 
 A seção do prompt lê o arquivo [prompt.md](prompt.md) via HTTP. O índice usa os nove títulos principais do texto original.
 
+## Carregamento das demos
+
+Ao iniciar a animação, a página antecipa o download apenas da versão escolhida. Essa antecipação é desativada se o navegador sinalizar economia de dados ou uma conexão 2G ou 3G. A rolagem manual por si só não baixa os apartamentos. A entrada direta no Claude antecipa o último arquivo de iluminação enquanto o restante do aplicativo carrega.
+
+O [service worker](demo-worker.js) atende apenas a pasta `experiments/` e guarda cópias dos arquivos originais no navegador. Enquanto houver espaço e o navegador conservar os dados, é possível voltar a uma demo sem repetir os downloads. A página inicial ainda precisa de conexão. Sem suporte a service workers, o navegador acessa os arquivos normalmente.
+
+Ao atualizar os arquivos de uma demo, execute `node tools/demo-manifest.mjs` na raiz com Node.js 22 ou superior e publique também o [manifesto](demo-manifest.js) atualizado. Ele identifica a versão do cache e contém os hashes SHA-256 usados para verificar os arquivos baixados antecipadamente.
+
 ## Estrutura
 
 - A raiz reúne a página inicial, a planta e o prompt original.

@@ -32,6 +32,7 @@ function animate(){
  if(playback)return stop();
  let at=clamp(-track.getBoundingClientRect().top/reach());
  if(at>.999)at=0;
+ window.dispatchEvent(new CustomEvent('journey-start',{detail:stage.dataset.model}));
  const start=performance.now()-at*11500;
  play.textContent='Ⅱ';play.setAttribute('aria-label','Pausar percurso');
  function tick(now){

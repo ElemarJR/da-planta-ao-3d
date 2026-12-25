@@ -2,7 +2,7 @@
 
 Para quem precisa compreender, auditar ou modificar a revisão R16 corrigida. Uma imagem interpretada na produção dá origem a um modelo comum e a uma página 3D que abre sem rede. A documentação acompanha o caminho da informação até o visitante e volta pelas evidências de verificação.
 
-[Referência HTML](reference.html) · [Edição PDF](reference.pdf) · [50 decisões existentes](../../ADRs/) · [Índice de decisões](evidence/decisions.md) · [Relatório final](final-mission-report.md) · [Auditorias](evidence/verification.md)
+[Referência HTML](reference.html) · [Edição PDF](reference.pdf) · [Índice de decisões](evidence/decisions.md) · [Relatório final](final-mission-report.md) · [Auditorias](evidence/verification.md)
 
 ## Comece pela sua pergunta
 

@@ -54,7 +54,7 @@ Ao atualizar os arquivos de uma demo, execute `node tools/demo-manifest.mjs` na 
 - [assets](assets/) contém os estilos, scripts, imagens e fontes do site.
 - [Claude Opus 5.6](experiments/claude-opus-5.6-high/) inclui o [código-fonte](experiments/claude-opus-5.6-high/src/), o modelo, as ferramentas de geração, a galeria e a documentação original. O site abre [dist/index.html](experiments/claude-opus-5.6-high/dist/index.html). Consulte o [README do Claude](experiments/claude-opus-5.6-high/README.md) para recompilar o projeto.
 - Os arquivos `src/packs.js` e `src/app.js` do Claude são adaptações do site para encaminhar o endereço antigo a `dist/`. O processo de compilação gera os arquivos de distribuição a partir de `src/main.js` e dos recursos do projeto.
-- [GPT Astra 6.3](experiments/gpt-astra-6.3-high/) inclui os [fontes](experiments/gpt-astra-6.3-high/src/), a [arquitetura](experiments/gpt-astra-6.3-high/src/docs/architecture/README.md) e [50 decisões](experiments/gpt-astra-6.3-high/src/ADRs/). O site abre `dist/index.html`.
+- [GPT Astra 6.3](experiments/gpt-astra-6.3-high/) inclui os [fontes](experiments/gpt-astra-6.3-high/src/) e a [arquitetura](experiments/gpt-astra-6.3-high/src/docs/architecture/README.md). O site abre `dist/index.html`.
 - [Gemini](experiments/gemini-neon-high/src/) mantém a distribuição para navegador em `src/`.
 - [licenses](licenses/) reúne os avisos das fontes, do Three.js e do [GitHub Corners](https://tholman.com/github-corners/).
 

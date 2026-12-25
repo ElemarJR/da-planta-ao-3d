@@ -1,6 +1,6 @@
 # Forma · Residence 04
 
-[Abrir o apartamento](https://elemarjr.github.io/da-planta-ao-3d/#gpt) · [Fontes](src/) · [Arquitetura](src/docs/architecture/README.md) · [50 decisões](src/ADRs/) · [Relatório](src/REPORT.md)
+[Abrir o apartamento](https://elemarjr.github.io/da-planta-ao-3d/#gpt) · [Fontes](src/) · [Arquitetura](src/docs/architecture/README.md) · [Relatório](src/REPORT.md)
 
 A pasta `dist/` contém a versão offline original, as instruções e a licença do Three.js. A página pública usa apenas `dist/index.html`. A pasta `work/` reúne dois scripts auxiliares citados na documentação.
 

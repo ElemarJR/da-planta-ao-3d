@@ -4,7 +4,7 @@
 
 A referência da R16 corrigida passou nas quatro avaliações documentais. A entrada é o [guia de leitura](README.md). A [edição HTML](reference.html) e o [PDF de 38 páginas](reference.pdf) derivam dos mesmos 17 documentos normativos da referência, um guia e 16 capítulos. O [catálogo](diagrams/README.md) reúne os 17 diagramas com fontes JSON, saídas SVG e capítulos correspondentes.
 
-O objeto documentado é o [HTML entregue](../../index.html) de SHA-256 `5a7dc309f5248e3a55e628f99d50057a76cd1fccf31d8b85e1888c637ef3df41`. A implementação e a [coleção original de ADRs](../../ADRs/) foram preservadas.
+O objeto documentado é o [HTML entregue](../../index.html) de SHA-256 `5a7dc309f5248e3a55e628f99d50057a76cd1fccf31d8b85e1888c637ef3df41`. A implementação foi preservada.
 
 ## Aceitação independente
 

@@ -1,9 +1,0 @@
-# Gate 1 · decisão independente de escopo
-
-Aceito o escopo de reconciliation.md após comparar a descoberta original (40 linhas) com author-initial.md (37 linhas). Todos os itens originais têm destino. O denominador reconciliado é 50 escolhas, das quais 33 de alto impacto (1–8, 10–15, 17, 19, 20, 22–27, 29–32, 34, 38–41, 47). Não há exclusão de linha. A cobertura efetiva será verificada após produção.
-
-A separação entre dados, limites físicos e construção da malha preserva as regras existentes apenas em scene.js 162–209. A fronteira entre seleção no painel, estado, configuração e API é verificável em app.js 11–35, 129–146, 167 e 227. Verificação, derivação e captura têm consumidores e riscos diferentes. As elevações de impacto de 13, 15, 17 e 25 refletem, respectivamente, iluminação global, custo por quadro, comportamento temporal e rastreabilidade central.
-
-Aceito a separação de políticas históricas de textura, espelhos, cidade, prontidão, porta, seção e teto. Além dos contrastes já descritos na descoberta, há volumes procedurais em history/baseline/scene.js 287–296, descrição do antigo colisor em history/baseline/technical.md T2, retirada do teto e lâmpadas em history/r8/app.js 38–41 e exclusão do teto das sombras em history/r12/scene.js 588. Para o colisor, o relatório e as sondas evidenciam o defeito sem provar a fórmula antiga exata. O impacto médio dessas etapas localizadas não rebaixa o impacto alto das famílias atuais.
-
-Aceito explicitamente não contar como escolhas autônomas o erro de identificador GLSL, a etiqueta incorreta e o obstáculo omitido. São falhas nas escolhas 11, 47 e 23, a preservar como evidência de consequência e correção, sem política própria concorrente. A animação das cortinas e persianas de D27 continua no escopo de 24, mesmo com título centrado em portas. A revisão final conferirá isso e a distinção entre os refletores atuais elegíveis e o antigo único mais próximo.

@@ -14,9 +14,9 @@ E07 | PLAN.md, build.mjs, package*.json, index.html, Forma-offline.zip | plano, 
 E08 | cycle.sh, gate1.cjs, ux.cjs, regression/, *-current.md | processo, pareceres e testes finais | amostras e julgamentos humanos ou de avaliadores, sem autenticação integral do processo
 E09 | benchmark.mjs, benchmark-release.json, performance-release.md, retention.json, timing-audit.json | instrumentos e medições | M3 Max, sem confirmação no Pro
 E10 | history/, gate1-initial/, REPORT.md, summary.md | versões preservadas e reconstrução | sem genealogia Git nem diário integral de comandos
-E11 | ADRs/ | registros atuais de decisões | reconstruções posteriores, validar contra a revisão correta
+E11 | [Índice](decisions.md) | síntese das decisões | reconstruções posteriores, validar contra a revisão correta
 E12 | capture.mjs, film.sh, demo.mjs, gallery/, video-check.txt | mídia e produção de prova | codificação e enquadramentos não medem apresentação física
 
-Os artefatos do produto ficam fora da árvore documental. Os registros da missão anterior em ADR/ são auxiliares históricos. A coleção canônica de leitura é ADRs/. O build original e as medições não são recriados por compilar esta documentação.
+Os artefatos do produto ficam fora da árvore documental. O build original e as medições não são recriados por compilar esta documentação.
 
 E13 abrange a [sondagem dirigida](probe.json) e seu [controle inicial](probe-default.json) nesta missão. Evidência de comportamento limitada ao Chrome medido. E14 é dedução de manutenção a partir das referências posicionais e não um experimento. Ver [afirmações por vista e ADR](claims.md) e [relações por decisão](trace.csv).

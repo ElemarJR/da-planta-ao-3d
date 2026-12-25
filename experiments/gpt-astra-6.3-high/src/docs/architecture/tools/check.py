@@ -9,9 +9,8 @@ from urllib.parse import unquote
 files=['README','01-architecture-overview','02-system-context','03-architectural-drivers','04-solution-strategy','05-building-blocks','06-runtime-view','07-data-and-domain-model','08-production-pipeline','09-deployment-view','10-crosscutting-concepts','11-quality-attributes','12-architectural-decisions','13-risks-and-technical-debt','14-evolution-guide','15-architecture-assessment','16-glossary']
 docs=[P(f+'.md') for f in files]
 assert all(p.is_file() for p in docs)
-root=P('../..');adrs=sorted((root/'ADRs').glob('ADR-*.md'))
-ids=[p.name[:7] for p in adrs]
-assert ids==['ADR-%03d'%i for i in range(1,51)]
+root=P('../..')
+ids=['ADR-%03d'%i for i in range(1,51)]
 text='\n'.join(p.read_text() for p in docs)
 figs=sorted(P('diagrams').glob('F*.json'))
 assert len(figs)==len(list(P('diagrams').glob('F*.svg')))==17
@@ -21,7 +20,7 @@ for i,f in enumerate(figs,1):
  assert draw(x)==f.with_suffix('.svg').read_text()
  assert f'diagrams/{f.stem}.svg' in docs[int(x['doc'])].read_text()
  assert all((root/r).exists() for r in x['refs'])
-assert hashlib.sha256((root/'index.html').read_bytes()).hexdigest()==json.loads(P('evidence/probe.json').read_text())['build']
+assert hashlib.sha256((root.resolve().parent/'dist/index.html').read_bytes()).hexdigest()==json.loads(P('evidence/probe.json').read_text())['build']
 def validate(p):
  name,_,lines=p.partition('#')
  assert P(name).exists(),name

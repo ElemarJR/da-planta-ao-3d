@@ -1,6 +1,6 @@
 # Gate 3 — Respostas independentes antes do confronto
 
-Leitura documental da R16 corrigida. As referências numéricas remetem aos capítulos do [guia](../../README.md), F às figuras e ADR à [coleção original](../../../../ADRs/). Todas as perguntas se aplicam. Fundamentais 1–10, 12–15, 17 e 20. Esta etapa registra a interpretação do revisor, sem inspeção da implementação ou dos ensaios originais.
+Leitura documental da R16 corrigida. As referências numéricas remetem aos capítulos do [guia](../../README.md), F às figuras e ADR ao [índice de decisões](../decisions.md). Todas as perguntas se aplicam. Fundamentais 1–10, 12–15, 17 e 20. Esta etapa registra a interpretação do revisor, sem inspeção da implementação ou dos ensaios originais.
 
 1. **Qual problema resolve?** Demonstrar que se pode interpretar uma planta 2D e entregar uma visita 3D em tempo real cuja correspondência espacial possa ser conferida por terceiros. A fidelidade tem prioridade sobre o acabamento. A entrega contempla um apartamento específico. (Brief, Mission e Priorities, 01, 03 P1–P3.)
 

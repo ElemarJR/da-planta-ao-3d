@@ -56,16 +56,16 @@ def path(f):
  return '../../../'+a+('#L'+b.replace('-','-L') if b else '')
 def group(a,t):return ' '.join(t+x for x in a.split(','))
 rows=[['ADR','Estado','Motivação','Linhas brief','Prioridade','Qualidades','Blocos','Capítulo','Cenário','Risco','Mudança','Prova','Local','Mecanismo','Verificação']]
-idx=['# Decisões e confirmação na revisão','Para revisores. Cada linha aponta à coleção preservada e à fonte de confronto. A datação da motivação é a classificação do registro, distinta da confirmação da escolha. Rejected e Superseded referem-se a revisões anteriores. O bloco da matriz indica a responsabilidade equivalente na leitura atual. [Matriz completa](trace.csv) · [Lacunas](discrepancies.md)','|ID|Estado|Motivação|Evidência do mecanismo|','|---|---|---|---|']
+idx=['# Decisões e confirmação na revisão','Para revisores. Cada linha identifica uma decisão da revisão original e aponta para a evidência correspondente. A datação da motivação é a classificação do registro, distinta da confirmação da escolha. Rejected e Superseded referem-se a revisões anteriores. O bloco da matriz indica a responsabilidade equivalente na leitura atual. [Matriz completa](trace.csv) · [Lacunas](discrepancies.md)','|ID|Estado|Motivação|Evidência do mecanismo|','|---|---|---|---|']
+with P('evidence/trace.csv').open(encoding='utf-8-sig') as f:
+ metadata={row[0]:row[1:3] for row in list(csv.reader(f))[1:]}
 tests=['architecture-current.md','visual-current.md','ux-current.md','performance-release.md','technical-current.md','switch-release.json','REPORT.md','retention.json','assets.md']
 for n,l in enumerate(data.splitlines(),1):
  req,p,q,b,c,s,r,m,e,f,mechanism=l.split()
  adr='ADR-%03d'%n
- ad=next(P('../../ADRs').glob(adr+'-*.md'))
- t=ad.read_text()
- status=t.split('**Estado** ')[1].split()[0];why=t.split('## Fundamentação')[1].split('**')[1].strip('.')
+ status,why=metadata[adr]
  test='REPORT.md' if status!='Accepted' else tests[int(q.split(',')[0])-1]
  rows.append([adr,status,why,req,'P'+p,group(q,'Q'),group(b,'B'),'%02d'%int(c),'S'+s,'R'+r,'M'+m,'E'+e,f,mechanism,test])
- idx.append(f'|[{adr}](../{ad})|{status}|{why}|[{mechanism}]({path(f)})|')
+ idx.append(f'|<a id="{adr.lower()}"></a>{adr}|{status}|{why}|[{mechanism}]({path(f)})|')
 P('evidence/decisions.md').write_text('\n\n'.join(idx[:2])+'\n\n'+'\n'.join(idx[2:])+'\n')
 with open('evidence/trace.csv','w',encoding='utf-8-sig') as out:csv.writer(out).writerows(rows)

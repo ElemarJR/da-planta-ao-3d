@@ -21,8 +21,7 @@ corrigida. Uma imagem interpretada na produção dá origem a um modelo
 comum e a uma página 3D que abre sem rede. A documentação acompanha o
 caminho da informação até o visitante e volta pelas evidências de
 verificação.</p>
-<p><a href="../../ADRs/">50 decisões existentes</a> · <a
-href="evidence/decisions.md">Índice de decisões</a> · <a
+<p><a href="evidence/decisions.md">Índice de decisões</a> · <a
 href="final-mission-report.md">Relatório final</a> · <a
 href="evidence/verification.md">Auditorias</a></p>
 <h2 id="v0-comece-pela-sua-pergunta">Comece pela sua pergunta</h2>
@@ -155,19 +154,19 @@ há um produto demonstrável e uma missão original ainda incompleta. O
 principal cuidado ao evoluí-lo é preservar a correspondência espacial
 sem confundir coerência interna com exatidão física.</p>
 <p>Decisões centrais • <a
-href="../../ADRs/ADR-001-manter-pixels-da-imagem-e-estimar-45-px-por-metro.md">ADR-001</a>,
+href="evidence/decisions.md#adr-001">ADR-001</a>,
 <a
-href="../../ADRs/ADR-004-gerar-um-contrato-json-ortogonal-em-python.md">ADR-004</a>,
+href="evidence/decisions.md#adr-004">ADR-004</a>,
 <a
-href="../../ADRs/ADR-006-usar-three-js-sobre-webgl-2-no-chrome.md">ADR-006</a>,
+href="evidence/decisions.md#adr-006">ADR-006</a>,
 <a
-href="../../ADRs/ADR-020-aplicar-residence-film-e-study-a-mesma-cena.md">ADR-020</a>,
+href="evidence/decisions.md#adr-020">ADR-020</a>,
 <a
-href="../../ADRs/ADR-023-resolver-caminhada-com-disco-e-retangulos-por-eixo.md">ADR-023</a>,
+href="evidence/decisions.md#adr-023">ADR-023</a>,
 <a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>
+href="evidence/decisions.md#adr-030">ADR-030</a>
 e <a
-href="../../ADRs/ADR-034-submeter-revisoes-a-quatro-avaliacoes-sem-herdar-aprovacao.md">ADR-034</a>.</p>
+href="evidence/decisions.md#adr-034">ADR-034</a>.</p>
 </section><section id="ch2"><div class="label">FORMA 04 &nbsp; / &nbsp; R16 &nbsp; / &nbsp; 02</div><h1 id="v2-02--contexto-fronteiras-e-responsabilidades">02 · Contexto,
 fronteiras e responsabilidades</h1>
 <p>Para líderes técnicos e responsáveis pela distribuição. A fronteira
@@ -196,7 +195,7 @@ ambiguidades. Não há importador automático na página.</td>
 </tr>
 <tr>
 <td>Produção → repositórios de pacotes e imagens</td>
-<td>npm resolve o lock. O <a href="../../history/r15/fetch.py">auxiliar
+<td>npm resolve o lock. O <a href="../../assets.md">auxiliar
 histórico</a> consulta Poly Haven por HTTPS e baixa mapas. Respostas
 voltam como arquivos.</td>
 <td>Disponibilidade e licença precisam ser verificadas antes de
@@ -254,13 +253,13 @@ produzir uma nova versão precisará do <a href="#ch9">ambiente de
 build</a>. Os filmes de apresentação e o comparador de versões são
 consumidores do resultado. O filme não substitui o percurso gerado
 durante a interação. Ver <a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>,
+href="evidence/decisions.md#adr-030">ADR-030</a>,
 <a
-href="../../ADRs/ADR-035-capturar-a-aplicacao-em-galeria-filme-amostrado-e-demonstracao-de-controles.md">ADR-035</a>,
+href="evidence/decisions.md#adr-035">ADR-035</a>,
 <a
-href="../../ADRs/ADR-036-registrar-origens-e-distribuir-o-aviso-do-three-junto-ao-pacote.md">ADR-036</a>
+href="evidence/decisions.md#adr-036">ADR-036</a>
 e <a
-href="../../ADRs/ADR-048-expor-controle-de-quadro-e-inspecao-no-cliente-distribuido.md">ADR-048</a>.</p>
+href="evidence/decisions.md#adr-048">ADR-048</a>.</p>
 </section><section id="ch3"><div class="label">FORMA 04 &nbsp; / &nbsp; R16 &nbsp; / &nbsp; 03</div><h1 id="v3-03--forças-que-moldaram-a-arquitetura">03 · Forças que
 moldaram a arquitetura</h1>
 <p>Para quem arbitra requisitos concorrentes. A ordem vem do <a
@@ -284,13 +283,13 @@ conflito</h2>
 <td>Não alargar um corredor para facilitar Walk. Manter o traçado e
 ajustar os obstáculos inferidos. A escala continua provisória.</td>
 <td><a
-href="../../ADRs/ADR-001-manter-pixels-da-imagem-e-estimar-45-px-por-metro.md">ADR-001</a>,
+href="evidence/decisions.md#adr-001">ADR-001</a>,
 <a
-href="../../ADRs/ADR-003-delimitar-nucleo-fechado-terraco-aberto-e-acessos-revisados.md">ADR-003</a>,
+href="evidence/decisions.md#adr-003">ADR-003</a>,
 <a
-href="../../ADRs/ADR-004-gerar-um-contrato-json-ortogonal-em-python.md">ADR-004</a>,
+href="evidence/decisions.md#adr-004">ADR-004</a>,
 <a
-href="../../ADRs/ADR-005-validar-em-projecoes-e-mascaras-antes-do-acabamento.md">ADR-005</a>.
+href="evidence/decisions.md#adr-005">ADR-005</a>.
 Q1 combina sobreposição, extensões e acesso mobiliado.</td>
 </tr>
 <tr>
@@ -299,13 +298,13 @@ Q1 combina sobreposição, extensões e acesso mobiliado.</td>
 o apartamento. A paisagem posterior deve representar uma cidade
 moderna.</td>
 <td><a
-href="../../ADRs/ADR-010-combinar-fotos-e-normais-locais-com-texturas-geradas.md">ADR-010</a>,
+href="evidence/decisions.md#adr-010">ADR-010</a>,
 <a
-href="../../ADRs/ADR-019-compor-baia-parque-e-torres-em-camadas-diurnas-e-noturnas.md">ADR-019</a>,
+href="evidence/decisions.md#adr-019">ADR-019</a>,
 <a
-href="../../ADRs/ADR-020-aplicar-residence-film-e-study-a-mesma-cena.md">ADR-020</a>,
+href="evidence/decisions.md#adr-020">ADR-020</a>,
 <a
-href="../../ADRs/ADR-040-organizar-interiores-modernistas-por-materiais-recorrentes-e-identidades-de-quartos.md">ADR-040</a>.
+href="evidence/decisions.md#adr-040">ADR-040</a>.
 Q2 confronta cada tratamento com a rubrica visual.</td>
 </tr>
 <tr>
@@ -313,9 +312,9 @@ Q2 confronta cada tratamento com a rubrica visual.</td>
 <td>Porta visível, área livre e orientação no mapa precisam concordar. O
 voo é uma exceção deliberada à barreira física.</td>
 <td><a
-href="../../ADRs/ADR-022-compartilhar-camera-em-orbita-caminhada-e-voo.md">ADR-022</a>
+href="evidence/decisions.md#adr-022">ADR-022</a>
 a <a
-href="../../ADRs/ADR-025-sobrepor-raster-svg-e-plano-3d-no-mesmo-registro.md">ADR-025</a>.
+href="evidence/decisions.md#adr-025">ADR-025</a>.
 Q3 inclui transições, ações e repetição de passagem.</td>
 </tr>
 <tr>
@@ -324,15 +323,15 @@ Q3 inclui transições, ações e repetição de passagem.</td>
 limites. A escolha de pré-calcular e selecionar passes desloca custo,
 sem garantia universal.</td>
 <td><a
-href="../../ADRs/ADR-013-calcular-um-campo-bidimensional-de-luz-natural-na-partida.md">ADR-013</a>,
+href="evidence/decisions.md#adr-013">ADR-013</a>,
 <a
-href="../../ADRs/ADR-015-amostrar-profundidade-opaca-para-oclusao-em-tela.md">ADR-015</a>,
+href="evidence/decisions.md#adr-015">ADR-015</a>,
 <a
-href="../../ADRs/ADR-017-unir-espelhos-do-spa-e-habilitar-reflexoes-elegiveis-sem-recursao.md">ADR-017</a>,
+href="evidence/decisions.md#adr-017">ADR-017</a>,
 <a
-href="../../ADRs/ADR-028-oferecer-resolucao-manual-1x-ou-2x-por-eixo.md">ADR-028</a>,
+href="evidence/decisions.md#adr-028">ADR-028</a>,
 <a
-href="../../ADRs/ADR-032-medir-percursos-de-60-s-por-estilo-com-relogios-separados.md">ADR-032</a>.
+href="evidence/decisions.md#adr-032">ADR-032</a>.
 Q4 mede cauda e média no perfil declarado.</td>
 </tr>
 <tr>
@@ -340,9 +339,9 @@ Q4 mede cauda e média no perfil declarado.</td>
 <td>A demonstração deve abrir sem instalação ou rede. A missão permitia
 servidor local. O HTML único foi a resposta adotada.</td>
 <td><a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>
+href="evidence/decisions.md#adr-030">ADR-030</a>
 e <a
-href="../../ADRs/ADR-036-registrar-origens-e-distribuir-o-aviso-do-three-junto-ao-pacote.md">ADR-036</a>.
+href="evidence/decisions.md#adr-036">ADR-036</a>.
 Q5 observa requisições e repete build.</td>
 </tr>
 <tr>
@@ -350,9 +349,9 @@ Q5 observa requisições e repete build.</td>
 <td>Um pacote maior e aquecimento podem ser aceitáveis se preservarem
 imagem e uso. Não há teto arbitrário de bytes.</td>
 <td><a
-href="../../ADRs/ADR-029-aguardar-recursos-gerenciados-e-aquecer-poses-antes-de-liberar-a-cena.md">ADR-029</a>
+href="evidence/decisions.md#adr-029">ADR-029</a>
 e <a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>.
+href="evidence/decisions.md#adr-030">ADR-030</a>.
 Q6 separa prontidão, custo do download local e primeira troca.</td>
 </tr>
 </tbody>
@@ -401,9 +400,9 @@ aceitou a base corrigida. O custo dessa simplicidade aparece nas
 exceções geométricas de <a href="../../scene.js#L162-L209">scene.js</a>.
 Um guarda identificado pela coordenada perde significado se o edifício
 mudar de lugar. <a
-href="../../ADRs/ADR-004-gerar-um-contrato-json-ortogonal-em-python.md">ADR-004</a>
+href="evidence/decisions.md#adr-004">ADR-004</a>
 e <a
-href="../../ADRs/ADR-039-extrudar-a-casca-no-cliente-com-convencoes-verticais.md">ADR-039</a>
+href="evidence/decisions.md#adr-039">ADR-039</a>
 precisam ser lidas juntas.</p>
 <h2 id="v4-compor-uma-vez-e-variar-durante-a-sessão">Compor uma vez e
 variar durante a sessão</h2>
@@ -416,13 +415,13 @@ por material recebem primitivas transformadas e fundidas. Uma porta
 mantém seu próprio grupo porque seu pivô precisa sobreviver à fusão.
 Editar uma cadeira depois da fusão seria mais difícil. Não há medição
 que isole a economia desta escolha, <a
-href="../../ADRs/ADR-007-fundir-malhas-estaticas-por-grupo-e-material.md">ADR-007</a>.</p>
+href="evidence/decisions.md#adr-007">ADR-007</a>.</p>
 <p>A câmera e o estado dos objetos sobrevivem à troca de estilo porque a
 rotina de tratamento percorre materiais e chama a iluminação sem trocar
 o controlador de navegação. Uma troca de navegação, ao contrário, pode
 reposicionar a pessoa. Essa assimetria separa a comparação artística do
 acesso físico. A contrapartida de <a
-href="../../ADRs/ADR-020-aplicar-residence-film-e-study-a-mesma-cena.md">ADR-020</a>
+href="evidence/decisions.md#adr-020">ADR-020</a>
 é que um defeito de shader comum pode aparecer em várias
 apresentações.</p>
 <h2 id="v4-distribuir-custo-no-tempo">Distribuir custo no tempo</h2>
@@ -434,7 +433,7 @@ todos os tipos de luz. Fechar uma cortina movimenta a malha e pode
 invalidar sombras, mas não reconstrói o campo bidimensional. A <a
 href="#ch6">vista dinâmica</a> distingue esses efeitos. O
 carregamento antecipado de <a
-href="../../ADRs/ADR-029-aguardar-recursos-gerenciados-e-aquecer-poses-antes-de-liberar-a-cena.md">ADR-029</a>
+href="evidence/decisions.md#adr-029">ADR-029</a>
 responde à pausa observada na R4, ao custo de uma espera inicial.</p>
 <h2 id="v4-verificar-pelo-lado-do-consumidor">Verificar pelo lado do
 consumidor</h2>
@@ -474,7 +473,7 @@ model.json, projeção, mistura e corte. Possui as sequências
 autorais.</td>
 <td>Verifica fim crescente por segmento, sem inferir escala
 automaticamente. Traçado errado propaga erro Q1. <a
-href="../../ADRs/ADR-004-gerar-um-contrato-json-ortogonal-em-python.md">ADR-004</a>.</td>
+href="evidence/decisions.md#adr-004">ADR-004</a>.</td>
 </tr>
 <tr>
 <td>B2 <a href="../../verify.py">verify.py</a>, <a
@@ -484,18 +483,18 @@ href="../../route.mjs">route.mjs</a></td>
 Pillow ou o predicado JS de B6.</td>
 <td>Não validam todos os móveis de B7. Uma máscara sem obstáculo pode
 aceitar passagem falsa. Q1, <a
-href="../../ADRs/ADR-005-validar-em-projecoes-e-mascaras-antes-do-acabamento.md">ADR-005</a>.</td>
+href="evidence/decisions.md#adr-005">ADR-005</a>.</td>
 </tr>
 <tr>
 <td>B3 <a href="../../materials/">Mapas</a> e <a
-href="../../history/r15/fetch.py">aquisição histórica</a></td>
+href="../../assets.md">aquisição histórica</a></td>
 <td>Cor, normais e imagens da cidade ficam no disco. O auxiliar
 histórico precisa de rede, curl e nomes da API. O inventário registra
 procedência.</td>
 <td>Não decide onde aplicar UV. Mudança de nomes rompe B8. Q2, Q5, <a
-href="../../ADRs/ADR-010-combinar-fotos-e-normais-locais-com-texturas-geradas.md">ADR-010</a>
+href="evidence/decisions.md#adr-010">ADR-010</a>
 e <a
-href="../../ADRs/ADR-036-registrar-origens-e-distribuir-o-aviso-do-three-junto-ao-pacote.md">ADR-036</a>.</td>
+href="evidence/decisions.md#adr-036">ADR-036</a>.</td>
 </tr>
 <tr>
 <td>B4 <a href="../../build.mjs">build.mjs</a> e <a
@@ -504,9 +503,9 @@ href="../../../work/publish.sh">publicação</a></td>
 produzem HTML. O script histórico copia artefatos e empacota.</td>
 <td>Não gera o JSON nem garante compilação GLSL. Pode publicar modelo
 desatualizado. Q5, <a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>
+href="evidence/decisions.md#adr-030">ADR-030</a>
 e <a
-href="../../ADRs/ADR-049-preservar-versoes-em-diretorios-e-retomar-r8-para-r10.md">ADR-049</a>.</td>
+href="evidence/decisions.md#adr-049">ADR-049</a>.</td>
 </tr>
 </tbody>
 </table>
@@ -522,9 +521,9 @@ treatment muda estilo e operate muda intenção. ui lê pose e atualiza
 DOM. O mapa recebe os mesmos segmentos de B6. O controlador não calcula
 luz por fragmento. Um ID ausente no shell ou uma zona renumerada pode
 interromper comandos. Q3, <a
-href="../../ADRs/ADR-026-coordenar-modulos-mutaveis-por-um-ciclo-de-quadro-unico.md">ADR-026</a>
+href="evidence/decisions.md#adr-026">ADR-026</a>
 e <a
-href="../../ADRs/ADR-045-combinar-painel-dom-lista-por-tipo-e-acao-por-proximidade.md">ADR-045</a>.</p>
+href="evidence/decisions.md#adr-045">ADR-045</a>.</p>
 <p><strong>B6 • Contrato de circulação.</strong> <a
 href="../../geometry.js">geometry.js</a> importa JSON e expõe H,
 segment, block, obstacles, doors, hits, blocked. As caixas estruturais
@@ -532,9 +531,9 @@ nascem durante a importação. B7 acrescenta caixas e grupos de folhas. B5
 fornece posição e configuração. O predicado não conhece altura, DOM ou
 aparência. Deixar de passar o estado de móveis testa a configuração
 errada. Q1 e Q3, <a
-href="../../ADRs/ADR-023-resolver-caminhada-com-disco-e-retangulos-por-eixo.md">ADR-023</a>
+href="evidence/decisions.md#adr-023">ADR-023</a>
 e <a
-href="../../ADRs/ADR-024-animar-folhas-e-tecidos-por-escala-e-sincronizar-o-bloqueio-da-porta.md">ADR-024</a>.</p>
+href="evidence/decisions.md#adr-024">ADR-024</a>.</p>
 <p><strong>B7 • Construção e grupos.</strong> <a
 href="../../scene.js#L143-L210">scene.js 143–210</a> aplica
 transformações, UV e cores. solid registra caixa e marca de contato. O
@@ -545,11 +544,11 @@ limpa os lotes. Detalhes de cama, bancada e assento têm dimensões
 próprias. Uma primitiva desenhada sem caixa não bloqueia
 automaticamente. A geometria fundida não conserva uma entidade editável
 por cadeira. Q1, Q2, Q4, <a
-href="../../ADRs/ADR-007-fundir-malhas-estaticas-por-grupo-e-material.md">ADR-007</a>,
+href="evidence/decisions.md#adr-007">ADR-007</a>,
 <a
-href="../../ADRs/ADR-008-construir-moveis-e-equipamentos-por-familias-de-malhas-em-javascript.md">ADR-008</a>
+href="evidence/decisions.md#adr-008">ADR-008</a>
 e <a
-href="../../ADRs/ADR-041-sincronizar-mobiliario-visivel-colisoes-e-mapa-de-contato.md">ADR-041</a>.</p>
+href="evidence/decisions.md#adr-041">ADR-041</a>.</p>
 <p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDUwIiBoZWlnaHQ9IjUxMCIgdmlld0JveD0iMCAwIDEwNTAgNTEwIiByb2xlPSJpbWciPjx0aXRsZT5QYXNzZXMgZSByZWN1cnNvcyBncsOhZmljb3M8L3RpdGxlPjxkZWZzPjxtYXJrZXIgaWQ9ImFycm93IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI2IiByZWZZPSIzLjUiIG9yaWVudD0iYXV0byI+PHBhdGggZmlsbD0iIzEyNmY2MyIgZD0iTTAgMEw3IDMuNUwwIDdaIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDUwIiBoZWlnaHQ9IjUxMCIgcng9IjE0IiBmaWxsPSIjZjVmN2Y0Ii8+PHRleHQgeD0iMjYiIHk9IjQyIiBmaWxsPSIjOGQ0ODI1IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5GMDY8L3RleHQ+PHRleHQgeD0iOTYiIHk9IjQyIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNyIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5QYXNzZXMgZSByZWN1cnNvcyBncsOhZmljb3M8L3RleHQ+PHRleHQgeD0iMTAyMCIgeT0iNDEiIGZpbGw9IiMxMjZmNjMiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj5DT01QT05FTlRFUzwvdGV4dD48cmVjdCB4PSIyMy4wIiB5PSI2OSIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSIxMzQuMCIgeT0iMTAzIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QjUgwrcgcmVuZGVyPC90ZXh0PjxwYXRoIGQ9Ik0yNTcuNSAxMDRINDAxLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iMzI5LjUiIHk9IjkzIiBmaWxsPSIjMTI2ZjYzIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Y2hhbWE8L3RleHQ+PHJlY3QgeD0iNDE0LjAiIHk9IjY5IiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iIzEwM2EzYSIvPjx0ZXh0IHg9IjUyNS4wIiB5PSIxMDMiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QjggwrcgcHJlcGFzczwvdGV4dD48cGF0aCBkPSJNNjQ4LjUgMTA0SDc5Mi41IiBzdHJva2U9IiMxMjZmNjMiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjx0ZXh0IHg9IjcyMC41IiB5PSI5MyIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmdyYXZhPC90ZXh0PjxyZWN0IHg9IjgwNS4wIiB5PSI2OSIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSI5MTYuMCIgeT0iMTAzIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UHJvZnVuZGlkYWRlPC90ZXh0PjxyZWN0IHg9IjIzLjAiIHk9IjE0NSIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSIxMzQuMCIgeT0iMTc5IiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Qjkgwrcgc2hhZGVyPC90ZXh0PjxwYXRoIGQ9Ik0yNTcuNSAxODBINDAxLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iMzI5LjUiIHk9IjE2OSIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmNvbnN1bHRhPC90ZXh0PjxyZWN0IHg9IjQxNC4wIiB5PSIxNDUiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjMTAzYTNhIi8+PHRleHQgeD0iNTI1LjAiIHk9IjE3OSIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Qcm9mdW5kaWRhZGU8L3RleHQ+PHBhdGggZD0iTTY0OC41IDE4MEg3OTIuNSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSI3MjAuNSIgeT0iMTY5IiBmaWxsPSIjMTI2ZjYzIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+b3JpZW50YTwvdGV4dD48cmVjdCB4PSI4MDUuMCIgeT0iMTQ1IiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iI2RjZWJlNiIvPjx0ZXh0IHg9IjkxNi4wIiB5PSIxNzkiIGZpbGw9IiMxMDNhM2EiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5PY2x1c8OjbzwvdGV4dD48cmVjdCB4PSIyMy4wIiB5PSIyMjEiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjZGNlYmU2Ii8+PHRleHQgeD0iMTM0LjAiIHk9IjI1NSIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkI5IMK3IHNoYWRlcjwvdGV4dD48cGF0aCBkPSJNMjU3LjUgMjU2SDQwMS41IiBzdHJva2U9IiMxMjZmNjMiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjx0ZXh0IHg9IjMyOS41IiB5PSIyNDUiIGZpbGw9IiMxMjZmNjMiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5hbW9zdHJhPC90ZXh0PjxyZWN0IHg9IjQxNC4wIiB5PSIyMjEiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjMTAzYTNhIi8+PHRleHQgeD0iNTI1LjAiIHk9IjI1NSIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DYW1wbyBkZSBsdXo8L3RleHQ+PHBhdGggZD0iTTY0OC41IDI1Nkg3OTIuNSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSI3MjAuNSIgeT0iMjQ1IiBmaWxsPSIjMTI2ZjYzIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+dmVtIGRlPC90ZXh0PjxyZWN0IHg9IjgwNS4wIiB5PSIyMjEiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjZGNlYmU2Ii8+PHRleHQgeD0iOTE2LjAiIHk9IjI1NSIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmRheWxpZ2h0LmpzPC90ZXh0PjxyZWN0IHg9IjIzLjAiIHk9IjI5NyIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSIxMzQuMCIgeT0iMzMxIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QjUgwrcgcmVuZGVyPC90ZXh0PjxwYXRoIGQ9Ik0yNTcuNSAzMzJINDAxLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iMzI5LjUiIHk9IjMyMSIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnNlbGVjaW9uYTwvdGV4dD48cmVjdCB4PSI0MTQuMCIgeT0iMjk3IiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iIzEwM2EzYSIvPjx0ZXh0IHg9IjUyNS4wIiB5PSIzMzEiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QjEwIMK3IHJlZmxleG9zPC90ZXh0PjxwYXRoIGQ9Ik02NDguNSAzMzJINzkyLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iNzIwLjUiIHk9IjMyMSIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnNpbmFsaXphbTwvdGV4dD48cmVjdCB4PSI4MDUuMCIgeT0iMjk3IiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iI2RjZWJlNiIvPjx0ZXh0IHg9IjkxNi4wIiB5PSIzMzEiIGZpbGw9IiMxMDNhM2EiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5COCDCtyBhbWJpZW50PC90ZXh0PjxyZWN0IHg9IjIzLjAiIHk9IjM3MyIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSIxMzQuMCIgeT0iNDA3IiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QjkgwrcgbGlnaHQ8L3RleHQ+PHBhdGggZD0iTTI1Ny41IDQwOEg0MDEuNSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSIzMjkuNSIgeT0iMzk3IiBmaWxsPSIjMTI2ZjYzIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Y29uZmlndXJhPC90ZXh0PjxyZWN0IHg9IjQxNC4wIiB5PSIzNzMiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjMTAzYTNhIi8+PHRleHQgeD0iNTI1LjAiIHk9IjQwNyIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5CMTEgwrcgY2lkYWRlPC90ZXh0PjxwYXRoIGQ9Ik02NDguNSA0MDhINzkyLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iNzIwLjUiIHk9IjM5NyIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnVzYTwvdGV4dD48cmVjdCB4PSI4MDUuMCIgeT0iMzczIiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iI2RjZWJlNiIvPjx0ZXh0IHg9IjkxNi4wIiB5PSI0MDciIGZpbGw9IiMxMDNhM2EiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5COCDCtyB0ZXh0dXJhczwvdGV4dD48dGV4dCB4PSIyNiIgeT0iNDkwIiBmaWxsPSIjOGQ0ODI1IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5MZWlhIGNhZGEgbGluaGEgZGEgZXNxdWVyZGEgcGFyYSBhIGRpcmVpdGEgICDigKIgICBvIHZlcmJvIG91IGRhZG8gaW5kaWNhIGEgcmVsYcOnw6NvPC90ZXh0Pjwvc3ZnPg=="
 alt="Como materiais, iluminação e passes dividem trabalho" /></p>
 <p><a href="diagrams/README.md">F06 · Fonte e interpretação</a></p>
@@ -560,7 +559,7 @@ prepass usa uma lista de exclusão de B7, material de profundidade e
 dimensões do buffer real. Restaura o fundo e força os omitidos a
 visíveis. Não guarda a visibilidade anterior de cada item. Adicionar um
 omitido que já estava invisível pode surpreender o chamador. Q2 e Q4, <a
-href="../../ADRs/ADR-015-amostrar-profundidade-opaca-para-oclusao-em-tela.md">ADR-015</a>.</p>
+href="evidence/decisions.md#adr-015">ADR-015</a>.</p>
 <p><strong>B9 • Material e luz.</strong> <a
 href="../../daylight.js">daylight.js</a> entrega um DataTexture à cena.
 <a href="../../scene.js#L33-L141">scene.js 33–141</a> estende
@@ -569,11 +568,11 @@ href="../../scene.js#L713-L740">init, style e light</a> usam o
 renderizador de B5, trocam mapas e parâmetros de sol, sonda, lâmpadas e
 névoa. O campo não recebe estado móvel. Alterar o número ou ordem de
 pontos sem revisar o shader afeta áreas específicas. Q2, <a
-href="../../ADRs/ADR-011-estender-materiais-fisicos-por-substituicoes-em-glsl.md">ADR-011</a>
+href="evidence/decisions.md#adr-011">ADR-011</a>
 a <a
-href="../../ADRs/ADR-014-vincular-luminarias-a-zonas-e-somar-contribuicoes-analiticas.md">ADR-014</a>
+href="evidence/decisions.md#adr-014">ADR-014</a>
 e <a
-href="../../ADRs/ADR-042-combinar-mapas-de-contato-do-piso-e-sombras-analiticas-na-mesa.md">ADR-042</a>.</p>
+href="evidence/decisions.md#adr-042">ADR-042</a>.</p>
 <p><strong>B10 • Reflexo.</strong> <a
 href="../../mirrors.js">mirrors.js</a> oferece install a B7 e
 selectMirror a B5. Mantém a lista de Reflector, atribui alvo por
@@ -581,7 +580,7 @@ superfície criada, consulta câmera e altera o sinal reflected de B8. A
 proteção de reentrada e a restauração em finally evitam reflexos
 recursivos entre os registrados. Não há promessa de continuidade em todo
 ângulo. Q2 e Q4, <a
-href="../../ADRs/ADR-017-unir-espelhos-do-spa-e-habilitar-reflexoes-elegiveis-sem-recursao.md">ADR-017</a>.</p>
+href="evidence/decisions.md#adr-017">ADR-017</a>.</p>
 <p><strong>B11 • Apresentação externa.</strong> <a
 href="../../harbor.js">harbor.js</a> recebe imagens de B8 via B7 e
 retorna a malha de fundo com uniformes. <a
@@ -589,9 +588,9 @@ href="../../pedestal.js">pedestal.js</a> extruda o perímetro para o
 suporte. light e render controlam quando aparecem. O primeiro não
 fornece edifícios exploráveis e o segundo não é piso do apartamento. Q2,
 <a
-href="../../ADRs/ADR-019-compor-baia-parque-e-torres-em-camadas-diurnas-e-noturnas.md">ADR-019</a>
+href="evidence/decisions.md#adr-019">ADR-019</a>
 e <a
-href="../../ADRs/ADR-021-expor-cortes-globais-e-teto-separado-sobre-uma-base.md">ADR-021</a>.</p>
+href="evidence/decisions.md#adr-021">ADR-021</a>.</p>
 <h2 id="v5-observação-e-controle">Observação e controle</h2>
 <p><strong>B12 • Teste e medição.</strong> <a
 href="../../gate1.cjs">gate1.cjs</a>, <a href="../../ux.cjs">ux.cjs</a>
@@ -600,11 +599,11 @@ Playwright, guardam traços, tempos e capturas. A interface de B5 expõe
 pose, relógio manual, objetos e comandos em window.api e o modelo em
 inspectModel. Um teste de pose pode contornar os controles que deveria
 avaliar. Usar também entradas reais. Q1, Q3, Q4, <a
-href="../../ADRs/ADR-031-testar-o-modelo-implantado-com-busca-sondas-e-comandos-reais.md">ADR-031</a>,
+href="evidence/decisions.md#adr-031">ADR-031</a>,
 <a
-href="../../ADRs/ADR-032-medir-percursos-de-60-s-por-estilo-com-relogios-separados.md">ADR-032</a>
+href="evidence/decisions.md#adr-032">ADR-032</a>
 e <a
-href="../../ADRs/ADR-048-expor-controle-de-quadro-e-inspecao-no-cliente-distribuido.md">ADR-048</a>.</p>
+href="evidence/decisions.md#adr-048">ADR-048</a>.</p>
 <p><strong>B13 • Mídia e relatórios.</strong> <a
 href="../../capture.mjs">capture.mjs</a>, <a
 href="../../demo.mjs">demo.mjs</a>, <a
@@ -613,7 +612,7 @@ href="../../compare.py">compare.py</a> consomem o HTML ou capturas e
 geram JPEG, fluxo para vídeo e índices. Não são parte do orçamento de
 quadro da página, embora concorrência possa afetar o hospedeiro. Q2 e
 Q7, <a
-href="../../ADRs/ADR-035-capturar-a-aplicacao-em-galeria-filme-amostrado-e-demonstracao-de-controles.md">ADR-035</a>.</p>
+href="evidence/decisions.md#adr-035">ADR-035</a>.</p>
 <h2 id="v5-dependências-que-o-desenho-de-módulos-esconde">Dependências
 que o desenho de módulos esconde</h2>
 <p>Não se identificou ciclo de importação entre os módulos locais do
@@ -647,7 +646,7 @@ percorre Walk, poses internas e Study, retorna a Residence em Model,
 remove o indicador e agenda frame. Não há desenho explícito de cada
 combinação possível. O primeiro ensaio de R4 podia iniciar trabalho
 antes da imagem assíncrona e atrasar a entrada em Walk. A versão de <a
-href="../../ADRs/ADR-029-aguardar-recursos-gerenciados-e-aquecer-poses-antes-de-liberar-a-cena.md">ADR-029</a>
+href="evidence/decisions.md#adr-029">ADR-029</a>
 põe o aquecimento atrás da carga gerenciada. Falha de decodificação da
 planta, contexto indisponível ou programa inválido não têm recuperação
 específica demonstrada. Verificar erros do navegador e o artefato em
@@ -685,11 +684,11 @@ bancada dupla compartilha uma geometria, a água perturba a amostra com
 funções fixas. O finally restaura o sinal de reflexão e os demais
 refletores. O pré-passe não oferece a mesma guarda contra exceções. Um
 erro gráfico pode deixar o quadro inválido mesmo com UI responsiva. <a
-href="../../ADRs/ADR-015-amostrar-profundidade-opaca-para-oclusao-em-tela.md">ADR-015</a>,
+href="evidence/decisions.md#adr-015">ADR-015</a>,
 <a
-href="../../ADRs/ADR-017-unir-espelhos-do-spa-e-habilitar-reflexoes-elegiveis-sem-recursao.md">ADR-017</a>
+href="evidence/decisions.md#adr-017">ADR-017</a>
 e <a
-href="../../ADRs/ADR-019-compor-baia-parque-e-torres-em-camadas-diurnas-e-noturnas.md">ADR-019</a>.</p>
+href="evidence/decisions.md#adr-019">ADR-019</a>.</p>
 <h2 id="v6-s3--trocar-controle-e-mover">S3 · Trocar controle e
 mover</h2>
 <p>Em <a href="../../app.js#L97-L109">navigation</a> a troca solta o
@@ -707,9 +706,9 @@ normal é 6,4 unidades. Testa primeiro X, depois Z com o X já aceito.
 Esse deslizamento por eixo não é varredura contínua. Walk usa disco de
 raio 8 contra caixas. Fly contorna ambos os testes. Perda de foco limpa
 teclas e arrasto. Reset volta à pose de referência ou à maquete. <a
-href="../../ADRs/ADR-022-compartilhar-camera-em-orbita-caminhada-e-voo.md">ADR-022</a>
+href="evidence/decisions.md#adr-022">ADR-022</a>
 e <a
-href="../../ADRs/ADR-023-resolver-caminhada-com-disco-e-retangulos-por-eixo.md">ADR-023</a>.</p>
+href="evidence/decisions.md#adr-023">ADR-023</a>.</p>
 <h2 id="v6-s4--selecionar-na-planta-e-manter-a-orientação">S4 ·
 Selecionar na planta e manter a orientação</h2>
 <p>O clique no retângulo do mapa é normalizado para a grade original. <a
@@ -723,9 +722,9 @@ da imagem, não a poligonal do apartamento. Se um limite ambíguo escolher
 a zona vizinha, a lista permite escolha explícita. A mistura controla
 opacidades complementares do SVG e da textura de piso. A perspectiva
 pode deslocar elementos altos. <a
-href="../../ADRs/ADR-025-sobrepor-raster-svg-e-plano-3d-no-mesmo-registro.md">ADR-025</a>
+href="evidence/decisions.md#adr-025">ADR-025</a>
 e <a
-href="../../ADRs/ADR-038-representar-zonas-por-limites-retangulares-e-poses-ordenadas.md">ADR-038</a>.</p>
+href="evidence/decisions.md#adr-038">ADR-038</a>.</p>
 <h2 id="v6-s5--acionar-a-porta-da-varanda">S5 · Acionar a porta da
 varanda</h2>
 <p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDUwIiBoZWlnaHQ9IjY0MyIgdmlld0JveD0iMCAwIDEwNTAgNjQzIiByb2xlPSJpbWciPjx0aXRsZT5PcGVyYXIgZSB0ZXN0YXIgdW1hIGZvbGhhPC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJhcnJvdyIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNiIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGZpbGw9IiMxMjZmNjMiIGQ9Ik0wIDBMNyAzLjVMMCA3WiIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB3aWR0aD0iMTA1MCIgaGVpZ2h0PSI2NDMiIHJ4PSIxNCIgZmlsbD0iI2Y1ZjdmNCIvPjx0ZXh0IHg9IjI2IiB5PSI0MiIgZmlsbD0iIzhkNDgyNSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+RjEzPC90ZXh0Pjx0ZXh0IHg9Ijk2IiB5PSI0MiIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+T3BlcmFyIGUgdGVzdGFyIHVtYSBmb2xoYTwvdGV4dD48dGV4dCB4PSIxMDIwIiB5PSI0MSIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJlbmQiPlNFUVXDik5DSUE8L3RleHQ+PHJlY3QgeD0iMjAuNSIgeT0iNjYiIHdpZHRoPSIyMjkiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjMTAzYTNhIi8+PHRleHQgeD0iMTM1IiB5PSIxMDAiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGVzc29hPC90ZXh0PjxwYXRoIGQ9Ik0xMzUgMTIwVjU5MCIgc3Ryb2tlPSIjOTBhYWE0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjUgNCIvPjxyZWN0IHg9IjI4MC41IiB5PSI2NiIgd2lkdGg9IjIyOSIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiMxMDNhM2EiLz48dGV4dCB4PSIzOTUiIHk9IjEwMCIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5CNSDCtyBhcHA8L3RleHQ+PHBhdGggZD0iTTM5NSAxMjBWNTkwIiBzdHJva2U9IiM5MGFhYTQiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNSA0Ii8+PHJlY3QgeD0iNTQwLjUiIHk9IjY2IiB3aWR0aD0iMjI5IiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iIzEwM2EzYSIvPjx0ZXh0IHg9IjY1NSIgeT0iMTAwIiBmaWxsPSJ3aGl0ZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBvcnRhPC90ZXh0PjxwYXRoIGQ9Ik02NTUgMTIwVjU5MCIgc3Ryb2tlPSIjOTBhYWE0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjUgNCIvPjxyZWN0IHg9IjgwMC41IiB5PSI2NiIgd2lkdGg9IjIyOSIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiMxMDNhM2EiLz48dGV4dCB4PSI5MTUiIHk9IjEwMCIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5CNiDCtyBjb2xpc8OjbzwvdGV4dD48cGF0aCBkPSJNOTE1IDEyMFY1OTAiIHN0cm9rZT0iIzkwYWFhNCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI1IDQiLz48cGF0aCBkPSJNMTM1IDE2NEgzOTUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHJlY3QgeD0iMTA5Ljc1IiB5PSIxMzIiIHdpZHRoPSIzMTAuNSIgaGVpZ2h0PSIyNyIgZmlsbD0iI2Y1ZjdmNCIvPjx0ZXh0IHg9IjI2NS4wIiB5PSIxNTIiIGZpbGw9IiMxMDNhM2EiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj50ZWNsYSBGIG91IGNvbWFuZG8gZGEgbGlzdGE8L3RleHQ+PHBhdGggZD0iTTM5NSAyMjFINjU1IiBzdHJva2U9IiMxMjZmNjMiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjxyZWN0IHg9IjQ0OC41IiB5PSIxODkiIHdpZHRoPSIxNTMuMCIgaGVpZ2h0PSIyNyIgZmlsbD0iI2Y1ZjdmNCIvPjx0ZXh0IHg9IjUyNS4wIiB5PSIyMDkiIGZpbGw9IiMxMDNhM2EiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5hbHRlcmFyIG9wZW48L3RleHQ+PHBhdGggZD0iTTM5NSAyNzhIOTE1IiBzdHJva2U9IiMxMjZmNjMiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjxyZWN0IHg9IjQ5NC41IiB5PSIyNDYiIHdpZHRoPSIzMjEuMCIgaGVpZ2h0PSIyNyIgZmlsbD0iI2Y1ZjdmNCIvPjx0ZXh0IHg9IjY1NS4wIiB5PSIyNjYiIGZpbGw9IiMxMDNhM2EiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5jb25zdWx0YXIgbW92aW1lbnRvIGNvcnJlbnRlPC90ZXh0PjxwYXRoIGQ9Ik0zOTUgMzM1SDkxNSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48cmVjdCB4PSI0OTQuNSIgeT0iMzAzIiB3aWR0aD0iMzIxLjAiIGhlaWdodD0iMjciIGZpbGw9IiNmNWY3ZjQiLz48dGV4dCB4PSI2NTUuMCIgeT0iMzIzIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+dmVyaWZpY2FyIG9jdXBhw6fDo28gYW8gZmVjaGFyPC90ZXh0PjxwYXRoIGQ9Ik0zOTUgMzkySDY1NSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48cmVjdCB4PSIzODUuNSIgeT0iMzYwIiB3aWR0aD0iMjc5LjAiIGhlaWdodD0iMjciIGZpbGw9IiNmNWY3ZjQiLz48dGV4dCB4PSI1MjUuMCIgeT0iMzgwIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+YXR1YWxpemFyIHZhbHVlIGUgZXNjYWxhPC90ZXh0PjxwYXRoIGQ9Ik0zOTUgNDQ5SDkxNSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48cmVjdCB4PSI1MzEuMjUiIHk9IjQxNyIgd2lkdGg9IjI0Ny41IiBoZWlnaHQ9IjI3IiBmaWxsPSIjZjVmN2Y0Ii8+PHRleHQgeD0iNjU1LjAiIHk9IjQzNyIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnByw7N4aW1vIHBhc3NvIGVtIFdhbGs8L3RleHQ+PHBhdGggZD0iTTkxNSA1MDZINjU1IiBzdHJva2U9IiMxMjZmNjMiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjxyZWN0IHg9IjY2MS4yNSIgeT0iNDc0IiB3aWR0aD0iMjQ3LjUiIGhlaWdodD0iMjciIGZpbGw9IiNmNWY3ZjQiLz48dGV4dCB4PSI3ODUuMCIgeT0iNDk0IiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjUwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+bGVyIG8gcHJvZ3Jlc3NvIGF0dWFsPC90ZXh0PjxwYXRoIGQ9Ik05MTUgNTYzSDM5NSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48cmVjdCB4PSI1NTIuMjUiIHk9IjUzMSIgd2lkdGg9IjIwNS41IiBoZWlnaHQ9IjI3IiBmaWxsPSIjZjVmN2Y0Ii8+PHRleHQgeD0iNjU1LjAiIHk9IjU1MSIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmRldm9sdmVyIGJsb3F1ZWlvPC90ZXh0Pjx0ZXh0IHg9IjI2IiB5PSI2MjMiIGZpbGw9IiM4ZDQ4MjUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNTAwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlRlbXBvIGRlIGNpbWEgcGFyYSBiYWl4byAgIOKAoiAgIHNldGEgPSBjaGFtYWRhLCBzaW5hbCBvdSByZXRvcm5vPC90ZXh0Pjwvc3ZnPg=="
@@ -750,9 +749,9 @@ pela mesma fração. Ao abrir totalmente, a folha fica oculta. A proteção
 não se aplica em Fly. Testar também meio curso, pois endpoints corretos
 não teriam detectado o defeito histórico <a
 href="../../technical-current.md#L16">T2</a> de <a
-href="../../ADRs/ADR-044-transladar-a-caixa-inteira-durante-o-fechamento-parcial-inicial.md">ADR-044</a>.
+href="evidence/decisions.md#adr-044">ADR-044</a>.
 Ver o <a href="#ch7">exemplo numérico</a> e <a
-href="../../ADRs/ADR-024-animar-folhas-e-tecidos-por-escala-e-sincronizar-o-bloqueio-da-porta.md">ADR-024</a>.</p>
+href="evidence/decisions.md#adr-024">ADR-024</a>.</p>
 <h2 id="v6-s6--estilo-hora-mobília-e-cortes">S6 · Estilo, hora, mobília
 e cortes</h2>
 <p>Com cena pronta, treatment aplica style e illuminate sem chamar
@@ -772,11 +771,11 @@ em Walk, tenta pose da zona. A marcenaria fixa permanece. Cortar paredes
 altera visibilidade ou escala vertical de malhas elegíveis, não a
 estrutura de colisão. Se uma barreira parecer invisível, restaurar
 paredes e verificar loose antes de alterar o traçado. <a
-href="../../ADRs/ADR-020-aplicar-residence-film-e-study-a-mesma-cena.md">ADR-020</a>,
+href="evidence/decisions.md#adr-020">ADR-020</a>,
 <a
-href="../../ADRs/ADR-021-expor-cortes-globais-e-teto-separado-sobre-uma-base.md">ADR-021</a>
+href="evidence/decisions.md#adr-021">ADR-021</a>
 e <a
-href="../../ADRs/ADR-041-sincronizar-mobiliario-visivel-colisoes-e-mapa-de-contato.md">ADR-041</a>.</p>
+href="evidence/decisions.md#adr-041">ADR-041</a>.</p>
 <h2 id="v6-s7--passeio-e-seções">S7 · Passeio e seções</h2>
 <p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDUwIiBoZWlnaHQ9IjQzNCIgdmlld0JveD0iMCAwIDEwNTAgNDM0IiByb2xlPSJpbWciPjx0aXRsZT5Db250cm9sZSBkbyB0b3VyPC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJhcnJvdyIgbWFya2VyV2lkdGg9IjciIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iNiIgcmVmWT0iMy41IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGZpbGw9IiMxMjZmNjMiIGQ9Ik0wIDBMNyAzLjVMMCA3WiIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB3aWR0aD0iMTA1MCIgaGVpZ2h0PSI0MzQiIHJ4PSIxNCIgZmlsbD0iI2Y1ZjdmNCIvPjx0ZXh0IHg9IjI2IiB5PSI0MiIgZmlsbD0iIzhkNDgyNSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+RjE1PC90ZXh0Pjx0ZXh0IHg9Ijk2IiB5PSI0MiIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+Q29udHJvbGUgZG8gdG91cjwvdGV4dD48dGV4dCB4PSIxMDIwIiB5PSI0MSIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJlbmQiPkVTVEFETzwvdGV4dD48cmVjdCB4PSIyMy4wIiB5PSI2OSIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSIxMzQuMCIgeT0iMTAzIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SW5hdGl2bzwvdGV4dD48cGF0aCBkPSJNMjU3LjUgMTA0SDQwMS41IiBzdHJva2U9IiMxMjZmNjMiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjx0ZXh0IHg9IjMyOS41IiB5PSI5MyIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmluaWNpYXI8L3RleHQ+PHJlY3QgeD0iNDE0LjAiIHk9IjY5IiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iIzEwM2EzYSIvPjx0ZXh0IHg9IjUyNS4wIiB5PSIxMDMiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UmVwcm9kdXppbmRvPC90ZXh0PjxwYXRoIGQ9Ik02NDguNSAxMDRINzkyLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iNzIwLjUiIHk9IjkzIiBmaWxsPSIjMTI2ZjYzIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+cGF1c2FyPC90ZXh0PjxyZWN0IHg9IjgwNS4wIiB5PSI2OSIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSI5MTYuMCIgeT0iMTAzIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGF1c2FkbzwvdGV4dD48cmVjdCB4PSIyMy4wIiB5PSIxNDUiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjZGNlYmU2Ii8+PHRleHQgeD0iMTM0LjAiIHk9IjE3OSIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBhdXNhZG88L3RleHQ+PHBhdGggZD0iTTI1Ny41IDE4MEg0MDEuNSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSIzMjkuNSIgeT0iMTY5IiBmaWxsPSIjMTI2ZjYzIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+cmV0b21hcjwvdGV4dD48cmVjdCB4PSI0MTQuMCIgeT0iMTQ1IiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iIzEwM2EzYSIvPjx0ZXh0IHg9IjUyNS4wIiB5PSIxNzkiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UmVwcm9kdXppbmRvPC90ZXh0PjxwYXRoIGQ9Ik02NDguNSAxODBINzkyLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iNzIwLjUiIHk9IjE2OSIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmZpbSBuYXR1cmFsPC90ZXh0PjxyZWN0IHg9IjgwNS4wIiB5PSIxNDUiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjZGNlYmU2Ii8+PHRleHQgeD0iOTE2LjAiIHk9IjE3OSIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkluYXRpdm88L3RleHQ+PHJlY3QgeD0iMjMuMCIgeT0iMjIxIiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iI2RjZWJlNiIvPjx0ZXh0IHg9IjEzNC4wIiB5PSIyNTUiIGZpbGw9IiMxMDNhM2EiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5QYXVzYWRvPC90ZXh0PjxwYXRoIGQ9Ik0yNTcuNSAyNTZINDAxLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iMzI5LjUiIHk9IjI0NSIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnBhcmFyPC90ZXh0PjxyZWN0IHg9IjQxNC4wIiB5PSIyMjEiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjMTAzYTNhIi8+PHRleHQgeD0iNTI1LjAiIHk9IjI1NSIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5JbmF0aXZvPC90ZXh0PjxwYXRoIGQ9Ik02NDguNSAyNTZINzkyLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iNzIwLjUiIHk9IjI0NSIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmJvdMOjbyBjaGFtYTwvdGV4dD48cmVjdCB4PSI4MDUuMCIgeT0iMjIxIiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iI2RjZWJlNiIvPjx0ZXh0IHg9IjkxNi4wIiB5PSIyNTUiIGZpbGw9IiMxMDNhM2EiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Nb2RlbDwvdGV4dD48cmVjdCB4PSIyMy4wIiB5PSIyOTciIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjZGNlYmU2Ii8+PHRleHQgeD0iMTM0LjAiIHk9IjMzMSIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJlcHJvZHV6aW5kbzwvdGV4dD48cGF0aCBkPSJNMjU3LjUgMzMySDQwMS41IiBzdHJva2U9IiMxMjZmNjMiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjx0ZXh0IHg9IjMyOS41IiB5PSIzMjEiIGZpbGw9IiMxMjZmNjMiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5wYXJhcjwvdGV4dD48cmVjdCB4PSI0MTQuMCIgeT0iMjk3IiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iIzEwM2EzYSIvPjx0ZXh0IHg9IjUyNS4wIiB5PSIzMzEiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SW5hdGl2bzwvdGV4dD48cGF0aCBkPSJNNjQ4LjUgMzMySDc5Mi41IiBzdHJva2U9IiMxMjZmNjMiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjx0ZXh0IHg9IjcyMC41IiB5PSIzMjEiIGZpbGw9IiMxMjZmNjMiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5ib3TDo28gY2hhbWE8L3RleHQ+PHJlY3QgeD0iODA1LjAiIHk9IjI5NyIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSI5MTYuMCIgeT0iMzMxIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TW9kZWw8L3RleHQ+PHRleHQgeD0iMjYiIHk9IjQxNCIgZmlsbD0iIzhkNDgyNSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+U2V0YSA9IHRyYW5zacOnw6NvIG91IGHDp8OjbyBpbmRpY2FkYSAgIOKAoiAgIGVzdGFkb3MgcmVwZXRpZG9zIHJlcHJlc2VudGFtIG8gbWVzbW8gY29udHJvbGU8L3RleHQ+PC9zdmc+"
 alt="Controle de reprodução e destinos na saída" /></p>
@@ -796,9 +795,9 @@ destino, correção observada na <a
 href="../../history/r11/ux-current.md">R11</a>. A saída restaura
 projeção. sectionShot é uma condição de apresentação dentro do percurso,
 não outro modo de navegação. <a
-href="../../ADRs/ADR-027-dirigir-27-tomadas-temporizadas-na-cena-interativa.md">ADR-027</a>
+href="evidence/decisions.md#adr-027">ADR-027</a>
 e <a
-href="../../ADRs/ADR-047-usar-secoes-dirigidas-com-recorte-e-destino-explicito.md">ADR-047</a>.</p>
+href="evidence/decisions.md#adr-047">ADR-047</a>.</p>
 <h2 id="v6-s8--medir-interromper-e-encerrar">S8 · Medir, interromper e
 encerrar</h2>
 <p>B12 habilita manual, comanda shot, animate, ui e render e coleta
@@ -810,11 +809,11 @@ descartado depois da criação da sonda. O alvo de profundidade é
 reutilizado. Não se encontrou rotina do cliente para descartar e
 reinstanciar uma sessão inteira em outra planta. Trocar estilo não
 encerra a sessão. <a
-href="../../ADRs/ADR-032-medir-percursos-de-60-s-por-estilo-com-relogios-separados.md">ADR-032</a>,
+href="evidence/decisions.md#adr-032">ADR-032</a>,
 <a
-href="../../ADRs/ADR-033-acompanhar-retencao-apos-coleta-e-contar-recursos-em-rotas-repetidas.md">ADR-033</a>
+href="evidence/decisions.md#adr-033">ADR-033</a>
 e <a
-href="../../ADRs/ADR-048-expor-controle-de-quadro-e-inspecao-no-cliente-distribuido.md">ADR-048</a>.</p>
+href="evidence/decisions.md#adr-048">ADR-048</a>.</p>
 </section><section id="ch7"><div class="label">FORMA 04 &nbsp; / &nbsp; R16 &nbsp; / &nbsp; 07</div><h1 id="v7-07--o-modelo-e-suas-representações">07 · O modelo e suas
 representações</h1>
 <p>Para quem altera medidas, circulação ou poses. O ponto de partida é a
@@ -948,13 +947,13 @@ busca prova acessibilidade amostrada, e a imagem confirma o que foi
 renderizado. Mudar a sequência de rooms mantendo os mesmos retângulos
 pode preservar todos os totais e ainda redirecionar uma luz ou a câmera.
 Conferir nomes e destinos, além das contagens. Ver <a
-href="../../ADRs/ADR-001-manter-pixels-da-imagem-e-estimar-45-px-por-metro.md">ADR-001</a>,
+href="evidence/decisions.md#adr-001">ADR-001</a>,
 <a
-href="../../ADRs/ADR-004-gerar-um-contrato-json-ortogonal-em-python.md">ADR-004</a>,
+href="evidence/decisions.md#adr-004">ADR-004</a>,
 <a
-href="../../ADRs/ADR-038-representar-zonas-por-limites-retangulares-e-poses-ordenadas.md">ADR-038</a>,
+href="evidence/decisions.md#adr-038">ADR-038</a>,
 <a
-href="../../ADRs/ADR-039-extrudar-a-casca-no-cliente-com-convencoes-verticais.md">ADR-039</a>
+href="evidence/decisions.md#adr-039">ADR-039</a>
 e <a href="#ch14">mudança M1</a>.</p>
 </section><section id="ch8"><div class="label">FORMA 04 &nbsp; / &nbsp; R16 &nbsp; / &nbsp; 08</div><h1 id="v8-08--produção-revisão-e-publicação">08 · Produção, revisão e
 publicação</h1>
@@ -977,7 +976,7 @@ de controle</h2>
 <tbody>
 <tr>
 <td>Interpretação • <a
-href="../../ADRs/ADR-001-manter-pixels-da-imagem-e-estimar-45-px-por-metro.md">ADR-001</a></td>
+href="evidence/decisions.md#adr-001">ADR-001</a></td>
 <td>Inspeção da imagem e autoria explícita de runs, poses e hipóteses em
 <a href="../../model.py">model.py</a> e <a
 href="../../assumptions.md">assumptions.md</a>. Requer julgamento, sem
@@ -987,7 +986,7 @@ calcular erro absoluto.</td>
 </tr>
 <tr>
 <td>Base de baixa fidelidade • <a
-href="../../ADRs/ADR-005-validar-em-projecoes-e-mascaras-antes-do-acabamento.md">ADR-005</a></td>
+href="evidence/decisions.md#adr-005">ADR-005</a></td>
 <td>Python e Pillow escrevem JSON, projection.png, overlay.png e
 section450.png. <a href="../../sections.py">sections.py</a> acrescenta
 cortes. <a href="../../verify.py">verify.py</a> infla obstáculos numa
@@ -998,7 +997,7 @@ etapa foi atendida por projeções e scripts.</td>
 </tr>
 <tr>
 <td>Direção • <a
-href="../../ADRs/ADR-040-organizar-interiores-modernistas-por-materiais-recorrentes-e-identidades-de-quartos.md">ADR-040</a></td>
+href="evidence/decisions.md#adr-040">ADR-040</a></td>
 <td><a href="../../design.md">Conceito</a> de madeira na ala íntima,
 mineral nas áreas sociais e metais recorrentes orienta famílias de cama,
 assento e marcenaria.</td>
@@ -1007,10 +1006,10 @@ acabamento. Alguns detalhes do design ficaram desatualizados.</td>
 </tr>
 <tr>
 <td>Ativos • <a
-href="../../ADRs/ADR-010-combinar-fotos-e-normais-locais-com-texturas-geradas.md">ADR-010</a>,
+href="evidence/decisions.md#adr-010">ADR-010</a>,
 <a
-href="../../ADRs/ADR-019-compor-baia-parque-e-torres-em-camadas-diurnas-e-noturnas.md">ADR-019</a></td>
-<td><a href="../../history/r15/fetch.py">Script histórico</a> obtém
+href="evidence/decisions.md#adr-019">ADR-019</a></td>
+<td><a href="../../assets.md">Script histórico</a> obtém
 mapas de 1K. O <a href="../../assets.md">registro</a> distingue nove
 mapas de superfície, quatro JPEGs urbanos e duas torres PNG. A planta
 entra separadamente.</td>
@@ -1020,7 +1019,7 @@ imagens de IA pixel a pixel.</td>
 </tr>
 <tr>
 <td>Geometria e materiais • <a
-href="../../ADRs/ADR-007-fundir-malhas-estaticas-por-grupo-e-material.md">ADR-007</a></td>
+href="evidence/decisions.md#adr-007">ADR-007</a></td>
 <td>Autoria JS define famílias. <a
 href="../../scene.js#L143-L161">add</a> desindexa quando necessário,
 aplica transformações, projeta UV, atribui cor e agrupa. O gerador
@@ -1031,7 +1030,7 @@ muda a sequência pseudoaleatória.</td>
 </tr>
 <tr>
 <td>Integração • <a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a></td>
+href="evidence/decisions.md#adr-030">ADR-030</a></td>
 <td><a href="../../build.mjs">build.mjs</a> lê todos os arquivos de
 materials, injeta ASSETS, planta e bundle no shell. O HTML passa a
 representar uma versão fechada de dados e código.</td>
@@ -1041,9 +1040,9 @@ não executa a GPU.</td>
 </tr>
 <tr>
 <td>Revisão • <a
-href="../../ADRs/ADR-031-testar-o-modelo-implantado-com-busca-sondas-e-comandos-reais.md">ADR-031</a>,
+href="evidence/decisions.md#adr-031">ADR-031</a>,
 <a
-href="../../ADRs/ADR-034-submeter-revisoes-a-quatro-avaliacoes-sem-herdar-aprovacao.md">ADR-034</a></td>
+href="evidence/decisions.md#adr-034">ADR-034</a></td>
 <td><a href="../../cycle.sh">cycle.sh</a> recompila, inicia medição em
 segundo plano, coordena testes, imagens e vídeos e espera processos. A
 emissão dos pareceres exige avaliação adicional.</td>
@@ -1053,7 +1052,7 @@ concorrentes.</td>
 </tr>
 <tr>
 <td>Publicação • <a
-href="../../ADRs/ADR-049-preservar-versoes-em-diretorios-e-retomar-r8-para-r10.md">ADR-049</a></td>
+href="evidence/decisions.md#adr-049">ADR-049</a></td>
 <td><a href="../../../work/publish.sh">Script de trabalho</a> usa rsync,
 cópias e ZIP. <a href="../../verify-release.py">verify-release.py</a>
 confronta identificadores quando presentes, conteúdo do arquivo, links,
@@ -1176,15 +1175,15 @@ sistemas podem abrir o produto sem conseguir rodar o mesmo instrumento.
 Os scripts de publicação também pressupõem utilitários e caminhos
 locais. Não há comprovação equivalente em outro navegador.</p>
 <p>Ver <a
-href="../../ADRs/ADR-006-usar-three-js-sobre-webgl-2-no-chrome.md">ADR-006</a>,
+href="evidence/decisions.md#adr-006">ADR-006</a>,
 <a
-href="../../ADRs/ADR-028-oferecer-resolucao-manual-1x-ou-2x-por-eixo.md">ADR-028</a>,
+href="evidence/decisions.md#adr-028">ADR-028</a>,
 <a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>,
+href="evidence/decisions.md#adr-030">ADR-030</a>,
 <a
-href="../../ADRs/ADR-032-medir-percursos-de-60-s-por-estilo-com-relogios-separados.md">ADR-032</a>
+href="evidence/decisions.md#adr-032">ADR-032</a>
 e <a
-href="../../ADRs/ADR-036-registrar-origens-e-distribuir-o-aviso-do-three-junto-ao-pacote.md">ADR-036</a>.</p>
+href="evidence/decisions.md#adr-036">ADR-036</a>.</p>
 </section><section id="ch10"><div class="label">FORMA 04 &nbsp; / &nbsp; R16 &nbsp; / &nbsp; 10</div><h1 id="v10-10--contratos-que-atravessam-os-módulos">10 · Contratos que
 atravessam os módulos</h1>
 <p>Para revisores de código e responsáveis por incidentes. A tabela
@@ -1203,7 +1202,7 @@ de autoria.</p>
 <td>Registro XZ e unidades</td>
 <td><a href="../../model.py#L72-L76">B1</a> codifica escala. B6 converte
 segmentos, B5 usa 736 × 1094 no mapa e B9 na amostragem. <a
-href="../../ADRs/ADR-001-manter-pixels-da-imagem-e-estimar-45-px-por-metro.md">ADR-001</a>.</td>
+href="evidence/decisions.md#adr-001">ADR-001</a>.</td>
 <td>A largura também aparece como constante nos testes. Trocar o raster
 sem rever dimensões pode deslocar mapa, luz e busca juntos.</td>
 </tr>
@@ -1212,9 +1211,9 @@ sem rever dimensões pode deslocar mapa, luz e busca juntos.</td>
 <td>rooms[i] atravessa tomadas e vetores de luz. things reúne portas,
 tecidos e fontes. <a href="../../app.js#L129-L146">O agrupamento</a>
 compara texto inicial. <a
-href="../../ADRs/ADR-038-representar-zonas-por-limites-retangulares-e-poses-ordenadas.md">ADR-038</a>
+href="evidence/decisions.md#adr-038">ADR-038</a>
 e <a
-href="../../ADRs/ADR-045-combinar-painel-dom-lista-por-tipo-e-acao-por-proximidade.md">ADR-045</a>.</td>
+href="evidence/decisions.md#adr-045">ADR-045</a>.</td>
 <td>Localizar rótulos pode mudar a operação em grupo. Não há validação
 central de integridade referencial por ID semântico.</td>
 </tr>
@@ -1222,9 +1221,9 @@ central de integridade referencial por ID semântico.</td>
 <td>Estado e tempo</td>
 <td>Eventos mudam intenção. A mesma instância de porta chega a B5, B6 e
 B7. A API manual reutiliza funções de produção. <a
-href="../../ADRs/ADR-024-animar-folhas-e-tecidos-por-escala-e-sincronizar-o-bloqueio-da-porta.md">ADR-024</a>
+href="evidence/decisions.md#adr-024">ADR-024</a>
 e <a
-href="../../ADRs/ADR-048-expor-controle-de-quadro-e-inspecao-no-cliente-distribuido.md">ADR-048</a>.</td>
+href="evidence/decisions.md#adr-048">ADR-048</a>.</td>
 <td>O chamador de blocked deve fornecer furnished. O <a
 href="evidence/discrepancies.md">teste da referência</a> demonstra o
 erro de omissão. O cliente não persiste preferências entre
@@ -1235,9 +1234,9 @@ recargas.</td>
 <td><a href="../../scene.js#L713-L716">shadowMap.autoUpdate</a> é falso.
 Luz, visibilidade e folhas em movimento sinalizam needsUpdate. refreshAO
 escolhe máscara. <a
-href="../../ADRs/ADR-012-combinar-sol-horario-hemisferio-pmrem-e-sombras-em-cache.md">ADR-012</a>
+href="evidence/decisions.md#adr-012">ADR-012</a>
 e <a
-href="../../ADRs/ADR-041-sincronizar-mobiliario-visivel-colisoes-e-mapa-de-contato.md">ADR-041</a>.</td>
+href="evidence/decisions.md#adr-041">ADR-041</a>.</td>
 <td>Uma mutação direta que pule essas funções pode deixar sombra antiga.
 A luz pré-calculada não é invalidada por tecido.</td>
 </tr>
@@ -1246,9 +1245,9 @@ A luz pré-calculada não é invalidada por tecido.</td>
 <td><a href="../../atmosphere.js#L16-L38">B8</a> reaproveita alvo e
 ajusta dimensões. init libera o gerador PMREM. O mapa de lotes é limpo
 após fusão. <a
-href="../../ADRs/ADR-007-fundir-malhas-estaticas-por-grupo-e-material.md">ADR-007</a>
+href="evidence/decisions.md#adr-007">ADR-007</a>
 e <a
-href="../../ADRs/ADR-033-acompanhar-retencao-apos-coleta-e-contar-recursos-em-rotas-repetidas.md">ADR-033</a>.</td>
+href="evidence/decisions.md#adr-033">ADR-033</a>.</td>
 <td>Limpar referências temporárias não libera toda a GPU. A vida de
 malhas, texturas e refletores acompanha a página. Não há descarte
 coordenado por troca de apartamento.</td>
@@ -1258,9 +1257,9 @@ coordenado por troca de apartamento.</td>
 <td><a href="../../scene.js#L143-L149">add</a> rejeita NaN em posições.
 <a href="../../mirrors.js#L21-L31">B10</a> protege sinal e visibilidade
 com finally. Os scripts recolhem erros e traços. <a
-href="../../ADRs/ADR-011-estender-materiais-fisicos-por-substituicoes-em-glsl.md">ADR-011</a>
+href="evidence/decisions.md#adr-011">ADR-011</a>
 e <a
-href="../../ADRs/ADR-031-testar-o-modelo-implantado-com-busca-sondas-e-comandos-reais.md">ADR-031</a>.</td>
+href="evidence/decisions.md#adr-031">ADR-031</a>.</td>
 <td>Não há observabilidade central do produto. Uma compilação GLSL
 inválida pode coexistir com dados de colisão válidos. Conferir console,
 programas e captura.</td>
@@ -1269,9 +1268,9 @@ programas e captura.</td>
 <td>Dependências e procedência</td>
 <td>O lock fixa versões resolvidas. <a href="../../assets.md">Registro
 de ativos</a> distingue origem e aviso. <a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>
+href="evidence/decisions.md#adr-030">ADR-030</a>
 e <a
-href="../../ADRs/ADR-036-registrar-origens-e-distribuir-o-aviso-do-three-junto-ao-pacote.md">ADR-036</a>.</td>
+href="evidence/decisions.md#adr-036">ADR-036</a>.</td>
 <td>O conteúdo em materials é ingerido pelo build. A checagem técnica
 não autoriza distribuição pública. Não há auditoria de segurança ou
 isolamento de scripts demonstrado.</td>
@@ -1281,7 +1280,7 @@ isolamento de scripts demonstrado.</td>
 <td><a href="../../shell.html">Controles</a>, seletor, arrasto, teclado,
 saída do ponteiro e reset permitem rotas alternativas. A perda de foco
 limpa entrada em app.js 179. <a
-href="../../ADRs/ADR-045-combinar-painel-dom-lista-por-tipo-e-acao-por-proximidade.md">ADR-045</a>.</td>
+href="evidence/decisions.md#adr-045">ADR-045</a>.</td>
 <td>Acesso geométrico não equivale a acessibilidade assistiva. Não há
 certificação de leitor de tela, acessibilidade física ou trackpad
 real.</td>
@@ -1290,9 +1289,9 @@ real.</td>
 <td>Medição e logs</td>
 <td><a href="../../benchmark.mjs#L6-L35">B12</a> associa hash,
 configuração, erros, eventos e séries. <a
-href="../../ADRs/ADR-032-medir-percursos-de-60-s-por-estilo-com-relogios-separados.md">ADR-032</a>
+href="evidence/decisions.md#adr-032">ADR-032</a>
 e <a
-href="../../ADRs/ADR-034-submeter-revisoes-a-quatro-avaliacoes-sem-herdar-aprovacao.md">ADR-034</a>.</td>
+href="evidence/decisions.md#adr-034">ADR-034</a>.</td>
 <td>Ensaios com controle manual não testam tempo de reação ao gesto. Na
 raiz há pareceres de fases diferentes. Preferir a identidade do HTML a
 sufixos de nome.</td>
@@ -1332,9 +1331,9 @@ da documentação.</p>
 offline</td>
 <td>B1, B2, B6 e B12 devem preservar distribuição e acesso. Exige desvio
 até 1% para dimensões explícitas. <a
-href="../../ADRs/ADR-004-gerar-um-contrato-json-ortogonal-em-python.md">ADR-004</a>
+href="evidence/decisions.md#adr-004">ADR-004</a>
 e <a
-href="../../ADRs/ADR-031-testar-o-modelo-implantado-com-busca-sondas-e-comandos-reais.md">ADR-031</a>.</td>
+href="evidence/decisions.md#adr-031">ADR-031</a>.</td>
 <td><a href="../../architecture-current.md">Aprovado na resolução da
 imagem</a>. 54 extensões internamente consistentes, zero cotas
 aplicáveis. 206 obstáculos. A fila registra 196.670 entradas, mas há <a
@@ -1347,9 +1346,9 @@ conforto.</td>
 em movimento</td>
 <td>B7–B11 devem preservar a forma e distinguir materiais, luz e
 composição. <a
-href="../../ADRs/ADR-011-estender-materiais-fisicos-por-substituicoes-em-glsl.md">ADR-011</a>
+href="evidence/decisions.md#adr-011">ADR-011</a>
 e <a
-href="../../ADRs/ADR-020-aplicar-residence-film-e-study-a-mesma-cena.md">ADR-020</a>.</td>
+href="evidence/decisions.md#adr-020">ADR-020</a>.</td>
 <td><a href="../../visual-current.md">Reprovado</a>. Exige 9 por estilo,
 cada critério ≥8, sem recinto substancialmente deficiente ou defeito
 acima de menor. Residence 7,925, Film 8,125, Study 8,975. Materiais 7,5
@@ -1359,9 +1358,9 @@ nos dois primeiros. Luz de Residence 7,5.</td>
 <td>Q3 · Visitante troca de estilo e fecha uma folha durante Walk</td>
 <td>B5 e B6 preservam câmera e sincronizam colisão. Todos os controles e
 destinos devem funcionar sem bloqueio indevido. <a
-href="../../ADRs/ADR-022-compartilhar-camera-em-orbita-caminhada-e-voo.md">ADR-022</a>
+href="evidence/decisions.md#adr-022">ADR-022</a>
 e <a
-href="../../ADRs/ADR-024-animar-folhas-e-tecidos-por-escala-e-sincronizar-o-bloqueio-da-porta.md">ADR-024</a>.</td>
+href="evidence/decisions.md#adr-024">ADR-024</a>.</td>
 <td><a href="../../ux-current.md">Aprovação desktop</a> em nove
 combinações, 14 vãos e 27 seleções. <a
 href="../../technical-current.md">T2</a> verificou 13 sondas elegíveis
@@ -1373,7 +1372,7 @@ continua incerto.</td>
 aquecimento</td>
 <td>B5, B8–B10 e B12. Em 1920 × 1080 ou mais, média ≤16,7 ms, p99 ≤25
 ms, nenhum intervalo estável &gt;50 ms. <a
-href="../../ADRs/ADR-032-medir-percursos-de-60-s-por-estilo-com-relogios-separados.md">ADR-032</a>.</td>
+href="evidence/decisions.md#adr-032">ADR-032</a>.</td>
 <td><a href="../../performance-release.md">Limites numéricos atendidos
 no Max</a>. Ver tabela abaixo. Confirmação no Pro e apresentação física
 pendentes.</td>
@@ -1381,7 +1380,7 @@ pendentes.</td>
 <tr>
 <td>Q5 · Apresentador extrai a distribuição e abre sem rede</td>
 <td>B4 deve incluir tudo e reproduzir o arquivo. <a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>.</td>
+href="evidence/decisions.md#adr-030">ADR-030</a>.</td>
 <td><a href="../../technical-current.md">Auditoria de build</a>
 reproduziu os bytes e viu só o HTML. A <a
 href="evidence/probe.json">sondagem local</a> corrobora abertura sem
@@ -1391,7 +1390,7 @@ requisições externas. Compatibilidade ampla não demonstrada.</td>
 <td>Q6 · Pessoa abre e entra em Walk pela primeira vez</td>
 <td>B5 e B8 aquecem variantes. Reduzir primeira pausa sem ocultar custo
 de início. <a
-href="../../ADRs/ADR-029-aguardar-recursos-gerenciados-e-aquecer-poses-antes-de-liberar-a-cena.md">ADR-029</a>.</td>
+href="evidence/decisions.md#adr-029">ADR-029</a>.</td>
 <td><a href="../../technical-current.md">T3</a> usa ≤50 ms como reteste
 específico. R4 tinha 216,7–233,4 ms. R16 registrou 36 intervalos de
 16,5–16,8 ms. Uma partida instrumentada mediu load 8.389,2 ms e
@@ -1401,9 +1400,9 @@ prontidão 8.454,1 ms. Sem limiar de partida no pedido.</td>
 <td>Q7 · Desenvolvedor altera traçado ou shader e recompila</td>
 <td>B1, B4, B7 e B12 devem produzir saídas rastreáveis e permitir
 detectar regressão. <a
-href="../../ADRs/ADR-031-testar-o-modelo-implantado-com-busca-sondas-e-comandos-reais.md">ADR-031</a>
+href="evidence/decisions.md#adr-031">ADR-031</a>
 e <a
-href="../../ADRs/ADR-034-submeter-revisoes-a-quatro-avaliacoes-sem-herdar-aprovacao.md">ADR-034</a>.</td>
+href="evidence/decisions.md#adr-034">ADR-034</a>.</td>
 <td><a href="../../gate1-initial/architecture.md">R16 inicial</a> falhou
 apesar da busca bem-sucedida. <a
 href="../../technical-current.md">Correção</a> registrou 30 ligações
@@ -1414,7 +1413,7 @@ Inspecionar diffs e repetir todos os gates.</td>
 <td>Q8 · Testador repete mudanças durante sessão prolongada</td>
 <td>B8 e B12 reutilizam recursos e observam heap e contadores. A missão
 veda crescimento progressivo indicativo de vazamento. <a
-href="../../ADRs/ADR-033-acompanhar-retencao-apos-coleta-e-contar-recursos-em-rotas-repetidas.md">ADR-033</a>.</td>
+href="evidence/decisions.md#adr-033">ADR-033</a>.</td>
 <td><a href="../../retention.json">Dez passagens de 243 quadros</a>.
 Heap após coleta de 6.593.300 a 7.054.016 bytes, contagens estáveis.
 Resultado limitado, sem prova de ausência de vazamento ou consumo
@@ -1423,7 +1422,7 @@ completo de VRAM.</td>
 <tr>
 <td>Q9 · Responsável prepara entrega externa</td>
 <td>B3 e B4 devem conservar proveniência e dependências locais. <a
-href="../../ADRs/ADR-036-registrar-origens-e-distribuir-o-aviso-do-three-junto-ao-pacote.md">ADR-036</a>.</td>
+href="evidence/decisions.md#adr-036">ADR-036</a>.</td>
 <td><a href="../../THREE-LICENSE">Aviso MIT</a> e <a
 href="../../assets.md">origens</a> disponíveis. Permissão pública para a
 planta não estabelecida. Não há objetivo quantitativo de segurança nem
@@ -1509,9 +1508,7 @@ mudança que alcance 9 em um único estilo precisa repetir as outras
 avaliações. <a href="../../history/r15/visual-current.md">R15</a> e R16
 mostram por quê.</p>
 </section><section id="ch12"><div class="label">FORMA 04 &nbsp; / &nbsp; R16 &nbsp; / &nbsp; 12</div><h1 id="v12-12--decisões-como-sistema">12 · Decisões como sistema</h1>
-<p>Para arquitetos que precisam antecipar o alcance de uma alteração. Os
-<a href="../../ADRs/">50 registros existentes</a> contêm argumentos e
-evidências por decisão. O <a href="evidence/decisions.md">índice
+<p>Para arquitetos que precisam antecipar o alcance de uma alteração. O <a href="evidence/decisions.md">índice
 cruzado</a> permite partir de qualquer número e ver mecanismo,
 requisito, prioridade, componente e prova.</p>
 <p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDUwIiBoZWlnaHQ9IjUxMCIgdmlld0JveD0iMCAwIDEwNTAgNTEwIiByb2xlPSJpbWciPjx0aXRsZT5Fc2NvbGhhcyBjb20gZWZlaXRvcyBlbSBjYWRlaWE8L3RpdGxlPjxkZWZzPjxtYXJrZXIgaWQ9ImFycm93IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiByZWZYPSI2IiByZWZZPSIzLjUiIG9yaWVudD0iYXV0byI+PHBhdGggZmlsbD0iIzEyNmY2MyIgZD0iTTAgMEw3IDMuNUwwIDdaIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDUwIiBoZWlnaHQ9IjUxMCIgcng9IjE0IiBmaWxsPSIjZjVmN2Y0Ii8+PHRleHQgeD0iMjYiIHk9IjQyIiBmaWxsPSIjOGQ0ODI1IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5GMTc8L3RleHQ+PHRleHQgeD0iOTYiIHk9IjQyIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNyIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Fc2NvbGhhcyBjb20gZWZlaXRvcyBlbSBjYWRlaWE8L3RleHQ+PHRleHQgeD0iMTAyMCIgeT0iNDEiIGZpbGw9IiMxMjZmNjMiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0iZW5kIj5ERVBFTkTDik5DSUE8L3RleHQ+PHJlY3QgeD0iMjMuMCIgeT0iNjkiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjZGNlYmU2Ii8+PHRleHQgeD0iMTM0LjAiIHk9IjEwMyIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAwMSBFc2NhbGE8L3RleHQ+PHBhdGggZD0iTTI1Ny41IDEwNEg0MDEuNSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSIzMjkuNSIgeT0iOTMiIGZpbGw9IiMxMjZmNjMiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5lc3RydXR1cmE8L3RleHQ+PHJlY3QgeD0iNDE0LjAiIHk9IjY5IiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iIzEwM2EzYSIvPjx0ZXh0IHg9IjUyNS4wIiB5PSIxMDMiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDA0IEpTT048L3RleHQ+PHBhdGggZD0iTTY0OC41IDEwNEg3OTIuNSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSI3MjAuNSIgeT0iOTMiIGZpbGw9IiMxMjZmNjMiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5hbGltZW50YTwvdGV4dD48cmVjdCB4PSI4MDUuMCIgeT0iNjkiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjZGNlYmU2Ii8+PHRleHQgeD0iOTE2LjAiIHk9IjEwMyIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAyNSBNYXBhPC90ZXh0PjxyZWN0IHg9IjIzLjAiIHk9IjE0NSIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSIxMzQuMCIgeT0iMTc5IiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDA0IEpTT048L3RleHQ+PHBhdGggZD0iTTI1Ny41IDE4MEg0MDEuNSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSIzMjkuNSIgeT0iMTY5IiBmaWxsPSIjMTI2ZjYzIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+YWxpbWVudGE8L3RleHQ+PHJlY3QgeD0iNDE0LjAiIHk9IjE0NSIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiMxMDNhM2EiLz48dGV4dCB4PSI1MjUuMCIgeT0iMTc5IiBmaWxsPSJ3aGl0ZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAyMyBDb2xpc8OjbzwvdGV4dD48cGF0aCBkPSJNNjQ4LjUgMTgwSDc5Mi41IiBzdHJva2U9IiMxMjZmNjMiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjx0ZXh0IHg9IjcyMC41IiB5PSIxNjkiIGZpbGw9IiMxMjZmNjMiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5saW1pdGE8L3RleHQ+PHJlY3QgeD0iODA1LjAiIHk9IjE0NSIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSI5MTYuMCIgeT0iMTc5IiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDI3IFRvdXI8L3RleHQ+PHJlY3QgeD0iMjMuMCIgeT0iMjIxIiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iI2RjZWJlNiIvPjx0ZXh0IHg9IjEzNC4wIiB5PSIyNTUiIGZpbGw9IiMxMDNhM2EiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wMDYgV2ViR0wgMjwvdGV4dD48cGF0aCBkPSJNMjU3LjUgMjU2SDQwMS41IiBzdHJva2U9IiMxMjZmNjMiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjx0ZXh0IHg9IjMyOS41IiB5PSIyNDUiIGZpbGw9IiMxMjZmNjMiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5zdXBvcnRhPC90ZXh0PjxyZWN0IHg9IjQxNC4wIiB5PSIyMjEiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjMTAzYTNhIi8+PHRleHQgeD0iNTI1LjAiIHk9IjI1NSIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wMTEgU2hhZGVyczwvdGV4dD48cGF0aCBkPSJNNjQ4LjUgMjU2SDc5Mi41IiBzdHJva2U9IiMxMjZmNjMiIHN0cm9rZS13aWR0aD0iMi40IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPjx0ZXh0IHg9IjcyMC41IiB5PSIyNDUiIGZpbGw9IiMxMjZmNjMiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5jb25kaWNpb25hPC90ZXh0PjxyZWN0IHg9IjgwNS4wIiB5PSIyMjEiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjZGNlYmU2Ii8+PHRleHQgeD0iOTE2LjAiIHk9IjI1NSIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAyMCBFc3RpbG9zPC90ZXh0PjxyZWN0IHg9IjIzLjAiIHk9IjI5NyIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSIxMzQuMCIgeT0iMzMxIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDI2IENsaWVudGU8L3RleHQ+PHBhdGggZD0iTTI1Ny41IDMzMkg0MDEuNSIgc3Ryb2tlPSIjMTI2ZjYzIiBzdHJva2Utd2lkdGg9IjIuNCIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz48dGV4dCB4PSIzMjkuNSIgeT0iMzIxIiBmaWxsPSIjMTI2ZjYzIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ZXhww7VlPC90ZXh0PjxyZWN0IHg9IjQxNC4wIiB5PSIyOTciIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjMTAzYTNhIi8+PHRleHQgeD0iNTI1LjAiIHk9IjMzMSIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wNDggQVBJPC90ZXh0PjxwYXRoIGQ9Ik02NDguNSAzMzJINzkyLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iNzIwLjUiIHk9IjMyMSIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnBlcm1pdGU8L3RleHQ+PHJlY3QgeD0iODA1LjAiIHk9IjI5NyIgd2lkdGg9IjIyMiIgaGVpZ2h0PSI1NCIgcng9IjgiIGZpbGw9IiNkY2ViZTYiLz48dGV4dCB4PSI5MTYuMCIgeT0iMzMxIiBmaWxsPSIjMTAzYTNhIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDMyIE1lZGnDp8OjbzwvdGV4dD48cmVjdCB4PSIyMy4wIiB5PSIzNzMiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjZGNlYmU2Ii8+PHRleHQgeD0iMTM0LjAiIHk9IjQwNyIgZmlsbD0iIzEwM2EzYSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAyNiBDbGllbnRlPC90ZXh0PjxwYXRoIGQ9Ik0yNTcuNSA0MDhINDAxLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iMzI5LjUiIHk9IjM5NyIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmNvb3JkZW5hPC90ZXh0PjxyZWN0IHg9IjQxNC4wIiB5PSIzNzMiIHdpZHRoPSIyMjIiIGhlaWdodD0iNTQiIHJ4PSI4IiBmaWxsPSIjMTAzYTNhIi8+PHRleHQgeD0iNTI1LjAiIHk9IjQwNyIgZmlsbD0id2hpdGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wMjQgRm9saGFzPC90ZXh0PjxwYXRoIGQ9Ik02NDguNSA0MDhINzkyLjUiIHN0cm9rZT0iIzEyNmY2MyIgc3Ryb2tlLXdpZHRoPSIyLjQiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+PHRleHQgeD0iNzIwLjUiIHk9IjM5NyIgZmlsbD0iIzEyNmY2MyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmFmZXRhbTwvdGV4dD48cmVjdCB4PSI4MDUuMCIgeT0iMzczIiB3aWR0aD0iMjIyIiBoZWlnaHQ9IjU0IiByeD0iOCIgZmlsbD0iI2RjZWJlNiIvPjx0ZXh0IHg9IjkxNi4wIiB5PSI0MDciIGZpbGw9IiMxMDNhM2EiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wMjMgQ29saXPDo288L3RleHQ+PHRleHQgeD0iMjYiIHk9IjQ5MCIgZmlsbD0iIzhkNDgyNSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI1MDAiIHRleHQtYW5jaG9yPSJzdGFydCI+TGVpYSBjYWRhIGxpbmhhIGRhIGVzcXVlcmRhIHBhcmEgYSBkaXJlaXRhICAg4oCiICAgbyB2ZXJibyBvdSBkYWRvIGluZGljYSBhIHJlbGHDp8OjbzwvdGV4dD48L3N2Zz4="
@@ -1519,38 +1516,38 @@ alt="Mapa seletivo das decisões que condicionam outras escolhas" /></p>
 <p><a href="diagrams/README.md">F17 · Fonte e interpretação</a></p>
 <h2 id="v12-a-cadeia-espacial">A cadeia espacial</h2>
 <p><a
-href="../../ADRs/ADR-001-manter-pixels-da-imagem-e-estimar-45-px-por-metro.md">ADR-001</a>
+href="evidence/decisions.md#adr-001">ADR-001</a>
 fixa um registro sem comprovar escala absoluta. <a
-href="../../ADRs/ADR-004-gerar-um-contrato-json-ortogonal-em-python.md">ADR-004</a>
+href="evidence/decisions.md#adr-004">ADR-004</a>
 permite que <a
-href="../../ADRs/ADR-005-validar-em-projecoes-e-mascaras-antes-do-acabamento.md">ADR-005</a>
+href="evidence/decisions.md#adr-005">ADR-005</a>
 teste a base antes da cena. A identidade por posição de <a
-href="../../ADRs/ADR-038-representar-zonas-por-limites-retangulares-e-poses-ordenadas.md">ADR-038</a>
+href="evidence/decisions.md#adr-038">ADR-038</a>
 chega à visita, à luz e ao percurso. A vantagem é repetir coordenadas em
 vários consumidores. O perigo é que a mesma interpretação errada apareça
 coerente em todos. A <a href="../../architecture4.md">inversão do vidro
 de Sage</a> ilustra como a inspeção de equipamentos complementou a
 visita a uma pose. A autoridade vertical permanece repartida com <a
-href="../../ADRs/ADR-039-extrudar-a-casca-no-cliente-com-convencoes-verticais.md">ADR-039</a>.</p>
+href="evidence/decisions.md#adr-039">ADR-039</a>.</p>
 <h2 id="v12-a-cadeia-gráfica">A cadeia gráfica</h2>
 <p><a
-href="../../ADRs/ADR-006-usar-three-js-sobre-webgl-2-no-chrome.md">ADR-006</a>
+href="evidence/decisions.md#adr-006">ADR-006</a>
 viabiliza a combinação de malhas de <a
-href="../../ADRs/ADR-007-fundir-malhas-estaticas-por-grupo-e-material.md">ADR-007</a>
+href="evidence/decisions.md#adr-007">ADR-007</a>
 e de extensão dos materiais de <a
-href="../../ADRs/ADR-011-estender-materiais-fisicos-por-substituicoes-em-glsl.md">ADR-011</a>.
+href="evidence/decisions.md#adr-011">ADR-011</a>.
 As soluções de <a
-href="../../ADRs/ADR-012-combinar-sol-horario-hemisferio-pmrem-e-sombras-em-cache.md">ADR-012</a>
+href="evidence/decisions.md#adr-012">ADR-012</a>
 a <a
-href="../../ADRs/ADR-015-amostrar-profundidade-opaca-para-oclusao-em-tela.md">ADR-015</a>
+href="evidence/decisions.md#adr-015">ADR-015</a>
 misturam cálculo prévio, iluminação por região e sinais dependentes da
 câmera. A vista de <a
-href="../../ADRs/ADR-019-compor-baia-parque-e-torres-em-camadas-diurnas-e-noturnas.md">ADR-019</a>
+href="evidence/decisions.md#adr-019">ADR-019</a>
 e os reflexos de <a
-href="../../ADRs/ADR-017-unir-espelhos-do-spa-e-habilitar-reflexoes-elegiveis-sem-recursao.md">ADR-017</a>
+href="evidence/decisions.md#adr-017">ADR-017</a>
 não oferecem cobertura uniforme em todas as posições. O agrupamento de
 materiais torna viável aplicar <a
-href="../../ADRs/ADR-020-aplicar-residence-film-e-study-a-mesma-cena.md">ADR-020</a>
+href="evidence/decisions.md#adr-020">ADR-020</a>
 em conjunto, mas cria uma superfície de falha ampla. Uma edição
 localizada em sombras da mesa atingiu a renderização de muitos elementos
 quando o compilador rejeitou cast. O <a
@@ -1559,25 +1556,25 @@ castDir.</p>
 <h2 id="v12-a-cadeia-de-experiência-e-prova">A cadeia de experiência e
 prova</h2>
 <p>A coordenação em <a
-href="../../ADRs/ADR-026-coordenar-modulos-mutaveis-por-um-ciclo-de-quadro-unico.md">ADR-026</a>
+href="evidence/decisions.md#adr-026">ADR-026</a>
 permite que câmera, porta e interface usem o mesmo estado. <a
-href="../../ADRs/ADR-023-resolver-caminhada-com-disco-e-retangulos-por-eixo.md">ADR-023</a>
+href="evidence/decisions.md#adr-023">ADR-023</a>
 e <a
-href="../../ADRs/ADR-024-animar-folhas-e-tecidos-por-escala-e-sincronizar-o-bloqueio-da-porta.md">ADR-024</a>
+href="evidence/decisions.md#adr-024">ADR-024</a>
 condicionam a credibilidade do movimento. A planta de <a
-href="../../ADRs/ADR-025-sobrepor-raster-svg-e-plano-3d-no-mesmo-registro.md">ADR-025</a>
+href="evidence/decisions.md#adr-025">ADR-025</a>
 dá uma segunda forma de conferir posição. O passeio <a
-href="../../ADRs/ADR-027-dirigir-27-tomadas-temporizadas-na-cena-interativa.md">ADR-027</a>
+href="evidence/decisions.md#adr-027">ADR-027</a>
 reaproveita a cena, mas corta entre poses e usa seções de <a
-href="../../ADRs/ADR-047-usar-secoes-dirigidas-com-recorte-e-destino-explicito.md">ADR-047</a>.
+href="evidence/decisions.md#adr-047">ADR-047</a>.
 Congelar o avanço em <a
-href="../../ADRs/ADR-048-expor-controle-de-quadro-e-inspecao-no-cliente-distribuido.md">ADR-048</a>
+href="evidence/decisions.md#adr-048">ADR-048</a>
 beneficia a captura <a
-href="../../ADRs/ADR-035-capturar-a-aplicacao-em-galeria-filme-amostrado-e-demonstracao-de-controles.md">ADR-035</a>
+href="evidence/decisions.md#adr-035">ADR-035</a>
 e a medição <a
-href="../../ADRs/ADR-032-medir-percursos-de-60-s-por-estilo-com-relogios-separados.md">ADR-032</a>.
+href="evidence/decisions.md#adr-032">ADR-032</a>.
 Esse caminho também pode ocultar erro de entrada. O valor de <a
-href="../../ADRs/ADR-034-submeter-revisoes-a-quatro-avaliacoes-sem-herdar-aprovacao.md">ADR-034</a>
+href="evidence/decisions.md#adr-034">ADR-034</a>
 é combinar provas que falham de maneiras diferentes.</p>
 <p><strong>Meu juízo de impacto.</strong> Se fosse preciso proteger
 primeiro cinco contratos, escolheria o registro e a escala (001), o
@@ -1664,9 +1661,9 @@ resposta</h2>
 <tr>
 <td>R1 · Alta, incerteza explícita Q1</td>
 <td><a
-href="../../ADRs/ADR-001-manter-pixels-da-imagem-e-estimar-45-px-por-metro.md">ADR-001</a>
+href="evidence/decisions.md#adr-001">ADR-001</a>
 e <a
-href="../../ADRs/ADR-039-extrudar-a-casca-no-cliente-com-convencoes-verticais.md">ADR-039</a>.
+href="evidence/decisions.md#adr-039">ADR-039</a>.
 <a href="../../assumptions.md">Hipóteses</a> em B1 e B7. Uma cota real
 diferente altera escala do visitante e luz.</td>
 <td>Exibir aproximação e comparar desenho → com nova cota ou uso
@@ -1676,9 +1673,9 @@ medidas.</td>
 <tr>
 <td>R2 · Alta, acoplamento observado Q1 Q3 Q7</td>
 <td><a
-href="../../ADRs/ADR-038-representar-zonas-por-limites-retangulares-e-poses-ordenadas.md">ADR-038</a>
+href="evidence/decisions.md#adr-038">ADR-038</a>
 e <a
-href="../../ADRs/ADR-014-vincular-luminarias-a-zonas-e-somar-contribuicoes-analiticas.md">ADR-014</a>.
+href="evidence/decisions.md#adr-014">ADR-014</a>.
 <a href="../../scene.js#L686-L703">Zonas e luminárias</a> ligam B5, B7 e
 B9. Inserir sala pode deslocar luz e percurso.</td>
 <td>Conferir 27 poses → antes de mudar ordem, criar correspondência de
@@ -1687,9 +1684,9 @@ IDs e migrar referências especiais.</td>
 <tr>
 <td>R3 · Alta, incidente corrigido Q2 Q7</td>
 <td><a
-href="../../ADRs/ADR-011-estender-materiais-fisicos-por-substituicoes-em-glsl.md">ADR-011</a>
+href="evidence/decisions.md#adr-011">ADR-011</a>
 e <a
-href="../../ADRs/ADR-042-combinar-mapas-de-contato-do-piso-e-sombras-analiticas-na-mesa.md">ADR-042</a>.
+href="evidence/decisions.md#adr-042">ADR-042</a>.
 <a href="../../gate1-initial/architecture.md">Primeira R16</a> deixou
 apenas a base. B9 usa substituições sensíveis à versão.</td>
 <td>Ligação diagnosticada e captura repetida → a cada alteração GLSL ou
@@ -1698,11 +1695,11 @@ Three, exigir programa válido e imagem com objetos reconhecíveis.</td>
 <tr>
 <td>R4 · Alta, falhas anteriores Q1 Q3</td>
 <td><a
-href="../../ADRs/ADR-023-resolver-caminhada-com-disco-e-retangulos-por-eixo.md">ADR-023</a>,
+href="evidence/decisions.md#adr-023">ADR-023</a>,
 <a
-href="../../ADRs/ADR-024-animar-folhas-e-tecidos-por-escala-e-sincronizar-o-bloqueio-da-porta.md">ADR-024</a>
+href="evidence/decisions.md#adr-024">ADR-024</a>
 e <a
-href="../../ADRs/ADR-041-sincronizar-mobiliario-visivel-colisoes-e-mapa-de-contato.md">ADR-041</a>.
+href="evidence/decisions.md#adr-041">ADR-041</a>.
 B6 pode divergir de B7, como em <a
 href="../../architecture3.md">Sage</a> e <a
 href="../../history/r8/ux-current.md">terraço</a>.</td>
@@ -1712,13 +1709,13 @@ caixa, máscara e geometria e testar estados intermediários.</td>
 <tr>
 <td>R5 · Alta, déficit observado Q2</td>
 <td><a
-href="../../ADRs/ADR-010-combinar-fotos-e-normais-locais-com-texturas-geradas.md">ADR-010</a>,
+href="evidence/decisions.md#adr-010">ADR-010</a>,
 <a
-href="../../ADRs/ADR-012-combinar-sol-horario-hemisferio-pmrem-e-sombras-em-cache.md">ADR-012</a>,
+href="evidence/decisions.md#adr-012">ADR-012</a>,
 <a
-href="../../ADRs/ADR-013-calcular-um-campo-bidimensional-de-luz-natural-na-partida.md">ADR-013</a>
+href="evidence/decisions.md#adr-013">ADR-013</a>
 e <a
-href="../../ADRs/ADR-015-amostrar-profundidade-opaca-para-oclusao-em-tela.md">ADR-015</a>.
+href="evidence/decisions.md#adr-015">ADR-015</a>.
 B8–B9 aproximam luz e material. <a
 href="../../visual-current.md">Crítica</a> detecta vidro e direção de
 luz insuficientes. Causa por efeito incerta.</td>
@@ -1729,11 +1726,11 @@ rubrica.</td>
 <tr>
 <td>R6 · Média, concessão declarada Q2 Q3</td>
 <td><a
-href="../../ADRs/ADR-017-unir-espelhos-do-spa-e-habilitar-reflexoes-elegiveis-sem-recursao.md">ADR-017</a>,
+href="evidence/decisions.md#adr-017">ADR-017</a>,
 <a
-href="../../ADRs/ADR-019-compor-baia-parque-e-torres-em-camadas-diurnas-e-noturnas.md">ADR-019</a>
+href="evidence/decisions.md#adr-019">ADR-019</a>
 e <a
-href="../../ADRs/ADR-047-usar-secoes-dirigidas-com-recorte-e-destino-explicito.md">ADR-047</a>.
+href="evidence/decisions.md#adr-047">ADR-047</a>.
 B10–B11 e S7 podem ocultar bordas ou mudar reflexo por corte. <a
 href="../../app.js#L219">Limites</a>.</td>
 <td>Seção identificada e travessia do espelho → ao permitir voo mais
@@ -1743,9 +1740,9 @@ próximos se necessário.</td>
 <tr>
 <td>R7 · Alta, alvo não verificado Q4</td>
 <td><a
-href="../../ADRs/ADR-028-oferecer-resolucao-manual-1x-ou-2x-por-eixo.md">ADR-028</a>
+href="evidence/decisions.md#adr-028">ADR-028</a>
 e <a
-href="../../ADRs/ADR-032-medir-percursos-de-60-s-por-estilo-com-relogios-separados.md">ADR-032</a>.
+href="evidence/decisions.md#adr-032">ADR-032</a>.
 B12 registra <a href="../../technical-current.md">agrupamento em
 Residence</a> e concorrência possível em cycle.sh. Transferir resultado
 para outro chip seria indevido.</td>
@@ -1755,9 +1752,9 @@ processos concorrentes controlados e confirmar buffer.</td>
 <tr>
 <td>R8 · Média, estabilidade aberta Q6 Q8</td>
 <td><a
-href="../../ADRs/ADR-029-aguardar-recursos-gerenciados-e-aquecer-poses-antes-de-liberar-a-cena.md">ADR-029</a>
+href="evidence/decisions.md#adr-029">ADR-029</a>
 e <a
-href="../../ADRs/ADR-033-acompanhar-retencao-apos-coleta-e-contar-recursos-em-rotas-repetidas.md">ADR-033</a>.
+href="evidence/decisions.md#adr-033">ADR-033</a>.
 <a href="../../retention.json">Heap após coleta</a> cresce e a liberação
 dos recursos de B8–B10 não foi demonstrada para múltiplas sessões.</td>
 <td>Dez rotas e contadores → antes de alternar apartamentos ou operar
@@ -1767,9 +1764,9 @@ descarte.</td>
 <tr>
 <td>R9 · Alta, restrição externa Q5 Q9</td>
 <td><a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>
+href="evidence/decisions.md#adr-030">ADR-030</a>
 e <a
-href="../../ADRs/ADR-036-registrar-origens-e-distribuir-o-aviso-do-three-junto-ao-pacote.md">ADR-036</a>.
+href="evidence/decisions.md#adr-036">ADR-036</a>.
 <a href="../../assets.md">Identidade e direitos</a> alcançam B3 e B4. Um
 pacote redistribuível tecnicamente pode expor material sem autorização
 comprovada.</td>
@@ -1779,11 +1776,11 @@ ou substituir a imagem e derivadas. Conferir conteúdo de materials.</td>
 <tr>
 <td>R10 · Média, fragilidade de prova Q7</td>
 <td><a
-href="../../ADRs/ADR-031-testar-o-modelo-implantado-com-busca-sondas-e-comandos-reais.md">ADR-031</a>,
+href="evidence/decisions.md#adr-031">ADR-031</a>,
 <a
-href="../../ADRs/ADR-048-expor-controle-de-quadro-e-inspecao-no-cliente-distribuido.md">ADR-048</a>
+href="evidence/decisions.md#adr-048">ADR-048</a>
 e <a
-href="../../ADRs/ADR-049-preservar-versoes-em-diretorios-e-retomar-r8-para-r10.md">ADR-049</a>.
+href="evidence/decisions.md#adr-049">ADR-049</a>.
 B12 e B13 podem confiar no mesmo erro ou sobrescrever arquivos em <a
 href="../../cycle.sh">cycle.sh</a>.</td>
 <td>Snapshots e hashes → ao publicar nova rodada, separar diretórios por
@@ -1792,9 +1789,9 @@ hash, inspecionar silhueta independente e usar teclas reais.</td>
 <tr>
 <td>R11 · Média, lacuna de uso Q3</td>
 <td><a
-href="../../ADRs/ADR-021-expor-cortes-globais-e-teto-separado-sobre-uma-base.md">ADR-021</a>
+href="evidence/decisions.md#adr-021">ADR-021</a>
 e <a
-href="../../ADRs/ADR-045-combinar-painel-dom-lista-por-tipo-e-acao-por-proximidade.md">ADR-045</a>.
+href="evidence/decisions.md#adr-045">ADR-045</a>.
 <a href="../../ux-current.md">Painel</a> cobre parte do lavabo. Seleção
 não testa visibilidade direta.</td>
 <td>Lista, reset e ocultação → ao mudar resolução ou público, testar
@@ -1803,9 +1800,9 @@ sobreposição, foco, teclado e gestos físicos.</td>
 <tr>
 <td>R12 · Alta, validade de build Q5 Q7</td>
 <td><a
-href="../../ADRs/ADR-004-gerar-um-contrato-json-ortogonal-em-python.md">ADR-004</a>
+href="evidence/decisions.md#adr-004">ADR-004</a>
 e <a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>.
+href="evidence/decisions.md#adr-030">ADR-030</a>.
 <a href="../../build.mjs">build.mjs</a> não executa B1. Um modelo antigo
 pode circular em HTML perfeitamente funcional.</td>
 <td>Comparação com JSON implantado → a cada mudança de B1 regenerar em
@@ -1873,15 +1870,15 @@ equipamentos internos, vãos abertos e fechados. Recalcule quantidade
 esperada de zonas e capturas, incluindo o literal “27 spaces”, asserções
 do benchmark e a sonda de documentação. Atualize permissões, dimensões,
 fotos e critérios da nova entrada. <a
-href="../../ADRs/ADR-001-manter-pixels-da-imagem-e-estimar-45-px-por-metro.md">ADR-001</a>,
+href="evidence/decisions.md#adr-001">ADR-001</a>,
 <a
-href="../../ADRs/ADR-004-gerar-um-contrato-json-ortogonal-em-python.md">ADR-004</a>,
+href="evidence/decisions.md#adr-004">ADR-004</a>,
 <a
-href="../../ADRs/ADR-023-resolver-caminhada-com-disco-e-retangulos-por-eixo.md">ADR-023</a>,
+href="evidence/decisions.md#adr-023">ADR-023</a>,
 <a
-href="../../ADRs/ADR-038-representar-zonas-por-limites-retangulares-e-poses-ordenadas.md">ADR-038</a>
+href="evidence/decisions.md#adr-038">ADR-038</a>
 e <a
-href="../../ADRs/ADR-039-extrudar-a-casca-no-cliente-com-convencoes-verticais.md">ADR-039</a>.</p>
+href="evidence/decisions.md#adr-039">ADR-039</a>.</p>
 <h2 id="v14-m2--acrescentar-um-tratamento-ou-alterar-o-vidro">M2 ·
 Acrescentar um tratamento ou alterar o vidro</h2>
 <p><strong>Alta.</strong> I2–I6, R3, R5 e R6. Comece em <a
@@ -1898,15 +1895,15 @@ benchmark. Teste ligações WebGL e inspecione imagem real, bancada dupla,
 todas as novas. Refaça os pareceres por estilo e os tempos. Trocar o
 motor é ainda mais amplo. O JSON pode permanecer, mas câmera, controles,
 materiais, passes, alvos, sondas e consultas GPU dependem do backend. <a
-href="../../ADRs/ADR-006-usar-three-js-sobre-webgl-2-no-chrome.md">ADR-006</a>,
+href="evidence/decisions.md#adr-006">ADR-006</a>,
 <a
-href="../../ADRs/ADR-011-estender-materiais-fisicos-por-substituicoes-em-glsl.md">ADR-011</a>,
+href="evidence/decisions.md#adr-011">ADR-011</a>,
 <a
-href="../../ADRs/ADR-015-amostrar-profundidade-opaca-para-oclusao-em-tela.md">ADR-015</a>,
+href="evidence/decisions.md#adr-015">ADR-015</a>,
 <a
-href="../../ADRs/ADR-017-unir-espelhos-do-spa-e-habilitar-reflexoes-elegiveis-sem-recursao.md">ADR-017</a>
+href="evidence/decisions.md#adr-017">ADR-017</a>
 e <a
-href="../../ADRs/ADR-020-aplicar-residence-film-e-study-a-mesma-cena.md">ADR-020</a>.</p>
+href="evidence/decisions.md#adr-020">ADR-020</a>.</p>
 <h2 id="v14-m3--mudar-a-porta-ou-criar-modo-de-navegação">M3 · Mudar a
 porta ou criar modo de navegação</h2>
 <p><strong>Alta.</strong> I1–I4, R4 e R11. Para folha articulada, o
@@ -1923,13 +1920,13 @@ nav. Um novo valor não nulo pode acionar movimento ou reflexos
 indevidos. Verifique retorno de Fly e seção, pausa, fechamentos em 0%,
 50% e 100%, as duas pontas, bloqueio com mobília e alternância de
 estilo. Repita comandos reais e busca. <a
-href="../../ADRs/ADR-022-compartilhar-camera-em-orbita-caminhada-e-voo.md">ADR-022</a>,
+href="evidence/decisions.md#adr-022">ADR-022</a>,
 <a
-href="../../ADRs/ADR-023-resolver-caminhada-com-disco-e-retangulos-por-eixo.md">ADR-023</a>,
+href="evidence/decisions.md#adr-023">ADR-023</a>,
 <a
-href="../../ADRs/ADR-024-animar-folhas-e-tecidos-por-escala-e-sincronizar-o-bloqueio-da-porta.md">ADR-024</a>
+href="evidence/decisions.md#adr-024">ADR-024</a>
 e <a
-href="../../ADRs/ADR-045-combinar-painel-dom-lista-por-tipo-e-acao-por-proximidade.md">ADR-045</a>.</p>
+href="evidence/decisions.md#adr-045">ADR-045</a>.</p>
 <h2 id="v14-m4--reduzir-custo-de-gpu-ou-prolongar-a-sessão">M4 · Reduzir
 custo de GPU ou prolongar a sessão</h2>
 <p><strong>Média para um passe, alta para mudar o ciclo.</strong> I2–I6,
@@ -1948,19 +1945,19 @@ inspeção lateral, bordas de oclusão e as três rotas principais. Se
 introduzir múltiplas sessões, inventarie materiais e alvos
 compartilhados antes de descartar, remova callbacks e teste perda de
 contexto. Não há prova de liberação completa hoje. <a
-href="../../ADRs/ADR-012-combinar-sol-horario-hemisferio-pmrem-e-sombras-em-cache.md">ADR-012</a>,
+href="evidence/decisions.md#adr-012">ADR-012</a>,
 <a
-href="../../ADRs/ADR-015-amostrar-profundidade-opaca-para-oclusao-em-tela.md">ADR-015</a>,
+href="evidence/decisions.md#adr-015">ADR-015</a>,
 <a
-href="../../ADRs/ADR-017-unir-espelhos-do-spa-e-habilitar-reflexoes-elegiveis-sem-recursao.md">ADR-017</a>,
+href="evidence/decisions.md#adr-017">ADR-017</a>,
 <a
-href="../../ADRs/ADR-028-oferecer-resolucao-manual-1x-ou-2x-por-eixo.md">ADR-028</a>,
+href="evidence/decisions.md#adr-028">ADR-028</a>,
 <a
-href="../../ADRs/ADR-029-aguardar-recursos-gerenciados-e-aquecer-poses-antes-de-liberar-a-cena.md">ADR-029</a>,
+href="evidence/decisions.md#adr-029">ADR-029</a>,
 <a
-href="../../ADRs/ADR-032-medir-percursos-de-60-s-por-estilo-com-relogios-separados.md">ADR-032</a>
+href="evidence/decisions.md#adr-032">ADR-032</a>
 e <a
-href="../../ADRs/ADR-033-acompanhar-retencao-apos-coleta-e-contar-recursos-em-rotas-repetidas.md">ADR-033</a>.</p>
+href="evidence/decisions.md#adr-033">ADR-033</a>.</p>
 <h2 id="v14-m5--adotar-novo-formato-de-textura-ou-navegador">M5 · Adotar
 novo formato de textura ou navegador</h2>
 <p><strong>Média a alta.</strong> I4–I6, R9 e R12. <a
@@ -1977,13 +1974,13 @@ Adapte os instrumentos sem atribuir falsos tempos GPU quando a extensão
 faltar. Refaça build em cópia limpa, teste ZIP extraído sem rede,
 verifique requisições, licenças e hash. Mantenha o ensaio oficial no
 alvo original. <a
-href="../../ADRs/ADR-006-usar-three-js-sobre-webgl-2-no-chrome.md">ADR-006</a>,
+href="evidence/decisions.md#adr-006">ADR-006</a>,
 <a
-href="../../ADRs/ADR-010-combinar-fotos-e-normais-locais-com-texturas-geradas.md">ADR-010</a>,
+href="evidence/decisions.md#adr-010">ADR-010</a>,
 <a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>
+href="evidence/decisions.md#adr-030">ADR-030</a>
 e <a
-href="../../ADRs/ADR-036-registrar-origens-e-distribuir-o-aviso-do-three-junto-ao-pacote.md">ADR-036</a>.</p>
+href="evidence/decisions.md#adr-036">ADR-036</a>.</p>
 <h2 id="v14-m6--persistir-preferências-ou-reforçar-a-validação">M6 ·
 Persistir preferências ou reforçar a validação</h2>
 <p><strong>Média.</strong> I1–I5, R2 e R10. Hoje restore recarrega a
@@ -1995,11 +1992,11 @@ sessão nova, defaults, armazenamento vedado e migração de índices. Para
 endurecer a validação, acrescente um oráculo que compare contorno
 renderizado e raster sem reusar blocked. Use como casos negativos a
 imagem vazia inicial e a omissão de caixa. <a
-href="../../ADRs/ADR-026-coordenar-modulos-mutaveis-por-um-ciclo-de-quadro-unico.md">ADR-026</a>,
+href="evidence/decisions.md#adr-026">ADR-026</a>,
 <a
-href="../../ADRs/ADR-031-testar-o-modelo-implantado-com-busca-sondas-e-comandos-reais.md">ADR-031</a>
+href="evidence/decisions.md#adr-031">ADR-031</a>
 e <a
-href="../../ADRs/ADR-048-expor-controle-de-quadro-e-inspecao-no-cliente-distribuido.md">ADR-048</a>.</p>
+href="evidence/decisions.md#adr-048">ADR-048</a>.</p>
 <h2 id="v14-publicação-da-mudança">Publicação da mudança</h2>
 <p>Antes de alterar, registre entrada, digest e falha reproduzível. Para
 decisão transversal nova, reserve o próximo identificador livre na
@@ -2037,11 +2034,11 @@ permitem recomendar</h2>
 <td><a href="../../architecture-current.md">Fidelidade</a>, <a
 href="../../ux-current.md">UX</a> e <a
 href="../../technical-current.md">rebuild</a> sustentam <a
-href="../../ADRs/ADR-004-gerar-um-contrato-json-ortogonal-em-python.md">ADR-004</a>,
+href="evidence/decisions.md#adr-004">ADR-004</a>,
 <a
-href="../../ADRs/ADR-020-aplicar-residence-film-e-study-a-mesma-cena.md">ADR-020</a>
+href="evidence/decisions.md#adr-020">ADR-020</a>
 e <a
-href="../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md">ADR-030</a>.</td>
+href="evidence/decisions.md#adr-030">ADR-030</a>.</td>
 <td>Manter comparação e abertura direta. Dados compartilhados ainda
 exigem um oráculo externo.</td>
 </tr>

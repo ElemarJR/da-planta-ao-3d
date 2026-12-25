@@ -1,9 +1,0 @@
-# Gate 1 · Final independent reassessment
-
-**PASS for architectural fidelity at the resolution of the supplied plan.** This decision applies to the tested build and excludes Gate 2 visual quality and Gate 3 interaction behavior.
-
-Ran `node gate1.cjs` from the application directory in offline Chrome 159. See gate1.json for individual probe coordinates and results. Runtime model matches model.json by serialized value. With furniture present, all doors open and 203 collision obstacles, four-neighbor flood fill reached all 27 destination poses from Salon, including both spa shower bays. Separate probes passed for Oak, Sage and Indigo shower interiors and the staff shower. The previous Sage failure cleared after reversing the screen. This demonstrates geometric connectivity using the application radius, without asserting comfort or keyboard usability.
-
-The revised audit-spa.jpg shows two basins, correcting the other finding in architecture3.md. The paired WCs, end showers, bath and dressing connection align with plan.png. Compared audit-overview.jpg, audit-kitchen.jpg, audit-west.jpg and audit-lifts.jpg with the plan and earlier overlay. The west suites, bath recesses, core, lift pair, kitchen cabinetry and service spaces, open living areas and terrace maintain the interpreted arrangement. scene.js generates walls, columns, glazing, doors, screens and sealed lift fronts directly from canonical records. The cutaway compresses vertical scale for inspection. Neither the section nor a perspective screenshot establishes surveyed heights.
-
-No legible explicit dimensions exist, so the 1% check has no applicable values. Previously checked 54 inferred spans still use the documented scale. Door mechanisms, exterior trim and heights remain interpretations. No unresolved architectural finding above minor severity identified. Retain architecture1–3.md and gate1-before.json for original findings.

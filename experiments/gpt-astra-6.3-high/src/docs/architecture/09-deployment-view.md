@@ -39,6 +39,6 @@ O [relatório técnico](../../technical-current.md) identifica o HTML por SHA-25
 
 O ambiente de aceitação exige MacBook Pro M3 Pro. Os resultados aqui são de Chrome 159.0.8154.113 em macOS 14.4.1, M3 Max com 128 GiB, ANGLE Metal. O script de benchmark chama sw_vers e sysctl de macOS. Outros sistemas podem abrir o produto sem conseguir rodar o mesmo instrumento. Os scripts de publicação também pressupõem utilitários e caminhos locais. Não há comprovação equivalente em outro navegador.
 
-Ver [ADR-006](../../ADRs/ADR-006-usar-three-js-sobre-webgl-2-no-chrome.md), [ADR-028](../../ADRs/ADR-028-oferecer-resolucao-manual-1x-ou-2x-por-eixo.md), [ADR-030](../../ADRs/ADR-030-incorporar-codigo-e-recursos-em-html-unico-com-esbuild.md), [ADR-032](../../ADRs/ADR-032-medir-percursos-de-60-s-por-estilo-com-relogios-separados.md) e [ADR-036](../../ADRs/ADR-036-registrar-origens-e-distribuir-o-aviso-do-three-junto-ao-pacote.md).
+Ver [ADR-006](evidence/decisions.md#adr-006), [ADR-028](evidence/decisions.md#adr-028), [ADR-030](evidence/decisions.md#adr-030), [ADR-032](evidence/decisions.md#adr-032) e [ADR-036](evidence/decisions.md#adr-036).
 
 [Guia](README.md) · [Provas](evidence/inventory.md) · [Próximo capítulo](10-crosscutting-concepts.md)

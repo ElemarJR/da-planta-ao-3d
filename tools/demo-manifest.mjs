@@ -5,6 +5,7 @@ const files={};
 // The source archive, documentation and gallery are not browser dependencies.
 const roots=['claude-opus-5.6-high/dist','gemini-neon-high/src','gpt-astra-6.3-high/dist'];
 for(const root of roots)for(const name of readdirSync('experiments/'+root,{recursive:true,withFileTypes:true})){
+ if(root.startsWith('gpt-')&&name.name!=='index.html')continue;
  if(!name.isFile()||name.name.startsWith('.'))continue;
  const path=name.parentPath+'/'+name.name;
  const data=readFileSync(path);

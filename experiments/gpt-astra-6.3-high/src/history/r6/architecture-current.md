@@ -1,0 +1,11 @@
+# Independent architectural review · R6
+
+**Gate 1 PASS.** Reviewed index.html SHA-256 `4703c44103b0c7654c14b0dc1b399a6f88012cb2a26734a64bfd9cb22ea6fbbd` and the 10:17:56 release evidence. No unresolved architectural finding above minor severity identified.
+
+I compared the original plan with the R6 overview, west wing, spa, kitchen and lift views in regression/audit-*.jpg. The primary bedroom and dressing connection, west suites and bath recesses, service wing, paired WC compartments with end showers, double vanity, kitchen recess, central core, paired lift fronts, open living areas and projecting terrace remain consistent with the documented interpretation. The spa and west bathroom refinements preserve fixture locations. The previous towel rail finding is closed. Each retained rail now has two supports extending to the corresponding solid return.
+
+The plan, canonical model and collision code match R5 byte for byte. The rendering source retains canonical wall, column, perimeter and opening placement. I recalculated the 54 zone spans from their reference coordinates and found agreement to two decimal places at the assumed scale of 45 pixels per metre. The original has no legible explicit dimensions for a 1% relative error test. The assumptions register remains applicable, including uncertainty in scale, vertical dimensions and door construction.
+
+I reviewed regression/gate1.json from the supplied offline Chrome run without repeating the browser test. Its runtime model comparison passed. With 203 collision obstacles, furnishings installed and doors open, all 27 target locations and the four additional shower probes were reachable. Two of those 27 targets are spa showers. The only numerical change in reachability from R5 was six fewer connected grid positions, all in Salon (22,617 to 22,611), consistent with the changed table footprint near the armchairs. The total changed from 200,315 to 200,309. No destination lost access.
+
+This decision covers architectural correspondence and geometric connectivity under the modeled collision rules. User control quality, clearance against individual decorative meshes, reflection quality and performance require separate evaluation.

@@ -1,0 +1,15 @@
+await p.waitForSelector('#loading',{state:'detached'})
+await p.selectOption('#rooms','26')
+await p.waitForTimeout(200)
+console.log(await p.evaluate(()=>{api.cam.rotation.y=Math.PI;return {start:api.cam.position.toArray(),near:inspectModel.obstacles.filter(o=>o.z>990&&o.x>250&&o.x<400),states:[1017,1018,1020,1025,1032].map(z=>[z,inspectModel.blocked(337,z,true),inspectModel.blocked(337,z,false)])}}))
+await p.keyboard.down('w');await p.waitForTimeout(1400);await p.keyboard.up('w');console.log(await p.evaluate(()=>api.cam.position.toArray()))
+console.log(await p.evaluate(()=>[285,391].map(x=>[x,979,inspectModel.blocked(x,979,true),inspectModel.blocked(x,979,false)])))
+await p.click('#furn');await p.keyboard.down('w');await p.waitForTimeout(800);await p.keyboard.up('w')
+console.log(await p.evaluate(()=>['unfurnished',api.cam.position.toArray()]))
+await p.click('#furn');await p.waitForTimeout(200)
+console.log(await p.evaluate(()=>['restored',api.cam.position.toArray(),inspectModel.blocked(api.cam.position.x,api.cam.position.z)]))
+for(let x of [285,391]){
+await p.evaluate(x=>{api.cam.position.set(337,72,988);api.cam.rotation.y=x<337?Math.PI/2:-Math.PI/2},x)
+await p.keyboard.down('w');await p.waitForTimeout(1200);await p.keyboard.up('w')
+console.log(await p.evaluate(()=>['table',api.cam.position.toArray()]))
+}

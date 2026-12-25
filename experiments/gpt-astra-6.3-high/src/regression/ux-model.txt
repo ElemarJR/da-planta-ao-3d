@@ -1,0 +1,72 @@
+model [
+  '04   /   27 spaces',
+  [ 688, 785, 991.9999999999999 ],
+  'Cutaway',
+  '',
+  false
+]
+isoCutaway [
+  '04   /   27 spaces · Off plan',
+  [ 919, 683, 1045 ],
+  'Cutaway',
+  '',
+  false
+]
+topviewCutaway [
+  '04   /   27 spaces',
+  [ 366, 1040, 542.010000010788 ],
+  'Cutaway',
+  '',
+  true
+]
+wallsNowalls [
+  '04   /   27 spaces',
+  [ 366, 1040, 542.010000010788 ],
+  'No walls',
+  '',
+  true
+]
+wallsWalls [
+  '04   /   27 spaces',
+  [ 366, 1040, 542.010000010788 ],
+  'Walls',
+  '',
+  true
+]
+roofWallson [
+  '04   /   27 spaces',
+  [ 366, 1040, 542.010000010788 ],
+  'Walls',
+  'on',
+  true
+]
+roofWalls [
+  '04   /   27 spaces',
+  [ 366, 1040, 542.010000010788 ],
+  'Walls',
+  '',
+  true
+]
+wallsCutaway [
+  '04   /   27 spaces',
+  [ 366, 1040, 542.010000010788 ],
+  'Cutaway',
+  '',
+  true
+]
+resetCutaway [
+  '04   /   27 spaces',
+  [ 688, 785, 991.9999999999999 ],
+  'Cutaway',
+  '',
+  false
+]
+dressing [ 'Dressing', [ 453, 72, 236 ], 'Walls', 'on', false ]
+dressing-walk [
+  'Dressing',
+  [ 380.5411496848005, 72, 231.08730881481452 ],
+  'Walls',
+  'on',
+  false
+]
+terrace [ 'Terrace', [ 337, 72, 988 ], 'Walls', 'on', false ]

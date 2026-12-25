@@ -1,0 +1,51 @@
+{
+  "id": "F06",
+  "title": "Passes e recursos gráficos",
+  "doc": "05",
+  "kind": "componentes",
+  "refs": [
+    "scene.js",
+    "atmosphere.js",
+    "daylight.js",
+    "mirrors.js",
+    "app.js"
+  ],
+  "note": "B7 e B9 coexistem em scene.js. Os arcos exprimem consumo e chamadas, não ordem temporal.",
+  "rows": [
+    [
+      "B5 · render",
+      "chama",
+      "B8 · prepass",
+      "grava",
+      "Profundidade"
+    ],
+    [
+      "B9 · shader",
+      "consulta",
+      "Profundidade",
+      "orienta",
+      "Oclusão"
+    ],
+    [
+      "B9 · shader",
+      "amostra",
+      "Campo de luz",
+      "vem de",
+      "daylight.js"
+    ],
+    [
+      "B5 · render",
+      "seleciona",
+      "B10 · reflexos",
+      "sinalizam",
+      "B8 · ambient"
+    ],
+    [
+      "B9 · light",
+      "configura",
+      "B11 · cidade",
+      "usa",
+      "B8 · texturas"
+    ]
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "F10",
+  "title": "Produção de uma revisão",
+  "doc": "08",
+  "kind": "atividade",
+  "refs": [
+    "model.py",
+    "verify.py",
+    "build.mjs",
+    "cycle.sh",
+    "REPORT.md"
+  ],
+  "note": "O ramo de reprovação retorna à autoria. A figura organiza etapas lógicas e não atribui todos os julgamentos ao script.",
+  "rows": [
+    [
+      "Planta",
+      "autoria",
+      "Trechos",
+      "gerar",
+      "JSON e cortes"
+    ],
+    [
+      "JSON e cortes",
+      "comparar",
+      "Fidelidade?",
+      "falha",
+      "Rever traço"
+    ],
+    [
+      "Fidelidade?",
+      "apta",
+      "Detalhamento",
+      "JS e mapas",
+      "Build"
+    ],
+    [
+      "Build",
+      "HTML",
+      "Quatro exames",
+      "registrar",
+      "Pareceres"
+    ],
+    [
+      "Pareceres",
+      "pendência",
+      "Nova revisão",
+      "retestar",
+      "Quatro exames"
+    ]
+  ]
+}

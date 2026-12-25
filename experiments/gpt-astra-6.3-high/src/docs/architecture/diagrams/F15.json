@@ -1,0 +1,40 @@
+{
+  "id": "F15",
+  "title": "Controle do tour",
+  "doc": "06",
+  "kind": "estado",
+  "refs": [
+    "app.js"
+  ],
+  "note": "Estados conceituais de playing e paused. Parada explícita escolhe Model. Fim natural só encerra a reprodução.",
+  "rows": [
+    [
+      "Inativo",
+      "iniciar",
+      "Reproduzindo",
+      "pausar",
+      "Pausado"
+    ],
+    [
+      "Pausado",
+      "retomar",
+      "Reproduzindo",
+      "fim natural",
+      "Inativo"
+    ],
+    [
+      "Pausado",
+      "parar",
+      "Inativo",
+      "botão chama",
+      "Model"
+    ],
+    [
+      "Reproduzindo",
+      "parar",
+      "Inativo",
+      "botão chama",
+      "Model"
+    ]
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "F03",
+  "title": "Da prioridade à tática",
+  "doc": "04",
+  "kind": "inferência",
+  "refs": [
+    "PLAN.md",
+    "model.py",
+    "scene.js",
+    "build.mjs"
+  ],
+  "note": "As relações são leitura retrospectiva de forças, não prova de que alternativas foram comparadas.",
+  "rows": [
+    [
+      "P1 Fidelidade",
+      "favorece",
+      "004 JSON",
+      "permite",
+      "Mapa e busca"
+    ],
+    [
+      "P2 Imagem",
+      "favorece",
+      "020 Estilos",
+      "coordena",
+      "Luz e material"
+    ],
+    [
+      "P3 Interação",
+      "favorece",
+      "023 Colisão",
+      "limita",
+      "Passo de Walk"
+    ],
+    [
+      "P4 Cadência",
+      "motiva",
+      "032 Medição",
+      "separa",
+      "CPU e GPU"
+    ],
+    [
+      "P5 Execução",
+      "favorece",
+      "030 Pacote",
+      "permite",
+      "Visita offline"
+    ]
+  ]
+}

@@ -3,7 +3,7 @@ document.querySelector('.original').onclick=()=>plan.showModal();
 plan.onclick=e=>{if(e.target===plan)plan.close()};
 const models={
  claude:['Claude Opus 5.6','experiments/claude-opus-5.6-high/dist/index.html'],
- gpt:['GPT Astra 6.3','experiments/gpt-astra-6.3-high/src/index.html'],
+ gpt:['GPT Astra 6.3','experiments/gpt-astra-6.3-high/dist/index.html'],
  gemini:['Gemini Neon','experiments/gemini-neon-high/src/index.html']
 };
 const viewer=document.querySelector('#viewer'),main=document.querySelector('main');

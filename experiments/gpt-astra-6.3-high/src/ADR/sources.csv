@@ -1,0 +1,95 @@
+﻿ID,Local em outputs,Tipo,Disponibilidade,Uso e limites,ADRs
+F001,../work/publish.sh,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Processo",ADR-049
+F002,../work/r10patch.py,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Processo",ADR-049
+F003,Forma-offline.zip,artefato,presente,"Identidade ou comparação local, sem garantia de cobertura · Entrega",ADR-030 ADR-036
+F004,PLAN.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Entrega, Evidência, Modelo, Motor, Navegação, Processo, Validação",ADR-001 ADR-004 ADR-005 ADR-006 ADR-007 ADR-022 ADR-030 ADR-031 ADR-032 ADR-034 ADR-035
+F005,README.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Navegação, Planta",ADR-022 ADR-025
+F006,REPORT.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Entrega, Evidência, Exterior, Interiores, Luz, Processo, Tour",ADR-012 ADR-019 ADR-030 ADR-034 ADR-035 ADR-040 ADR-046 ADR-049 ADR-050
+F007,THREE-LICENSE,artefato,presente,"Identidade ou comparação local, sem garantia de cobertura · Entrega",ADR-036
+F008,app.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Cliente, Desempenho, Estilos, Exterior, Luz, Maquete, Modelo, Motor, Navegação, Planta, Reflexos, Tour, Validação",ADR-001 ADR-004 ADR-006 ADR-012 ADR-014 ADR-015 ADR-017 ADR-019 ADR-020 ADR-021 ADR-022 ADR-023 ADR-024 ADR-025 ADR-026 ADR-027 ADR-028 ADR-029 ADR-038 ADR-041 ADR-045 ADR-047 ADR-048
+F009,architecture-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Interiores, Modelo, Navegação, Validação",ADR-001 ADR-003 ADR-004 ADR-008 ADR-023 ADR-031
+F010,architecture1.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Modelo, Validação",ADR-002 ADR-003 ADR-005
+F011,architecture2.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Modelo, Validação",ADR-002 ADR-003 ADR-005
+F012,architecture3.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Modelo, Validação",ADR-003 ADR-005 ADR-031
+F013,architecture4.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Modelo",ADR-003 ADR-039
+F014,assets.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Entrega, Exterior, Interiores, Materiais",ADR-008 ADR-010 ADR-019 ADR-036
+F015,assumptions.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Maquete, Modelo",ADR-001 ADR-003 ADR-021 ADR-038 ADR-039
+F016,atmosphere.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Exterior, Luz, Materiais",ADR-010 ADR-015 ADR-019
+F017,benchmark-release.json,dados,presente,Validar condições no script ou parecer correspondente · Validação,ADR-032
+F018,benchmark.mjs,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Motor, Validação",ADR-006 ADR-032 ADR-033 ADR-048
+F019,brief.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Cliente, Desempenho, Entrega, Estilos, Evidência, Exterior, Interiores, Luz, Maquete, Materiais, Modelo, Motor, Navegação, Planta, Processo, Reflexos, Tour, Validação",ADR-001 ADR-002 ADR-003 ADR-004 ADR-005 ADR-006 ADR-007 ADR-008 ADR-009 ADR-010 ADR-011 ADR-012 ADR-013 ADR-014 ADR-015 ADR-016 ADR-017 ADR-018 ADR-019 ADR-020 ADR-021 ADR-022 ADR-023 ADR-024 ADR-025 ADR-026 ADR-027 ADR-028 ADR-029 ADR-030 ADR-031 ADR-032 ADR-033 ADR-034 ADR-035 ADR-036 ADR-037 ADR-038 ADR-039 ADR-040 ADR-041 ADR-042 ADR-043 ADR-044 ADR-045 ADR-046 ADR-047 ADR-048 ADR-049 ADR-050
+F020,build.mjs,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Entrega",ADR-030
+F021,capture.mjs,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Evidência, Validação",ADR-035 ADR-048
+F022,check-retention.mjs,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Validação",ADR-033
+F023,cycle.sh,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Processo, Validação",ADR-031 ADR-034
+F024,daylight.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Luz",ADR-013
+F025,demo.mjs,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Evidência",ADR-035
+F026,design.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Estilos, Interiores, Luz, Maquete, Reflexos, Tour",ADR-015 ADR-017 ADR-020 ADR-021 ADR-040 ADR-042 ADR-047
+F027,embedded.json,dados,presente,Validar condições no script ou parecer correspondente · Entrega,ADR-030 ADR-036
+F028,fidelity.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Modelo",ADR-038
+F029,film.sh,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Evidência",ADR-035
+F030,gate1-initial/architecture.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Motor, Processo",ADR-011 ADR-034
+F031,gate1.cjs,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Validação",ADR-031 ADR-048
+F032,geometry.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Cliente, Modelo, Navegação",ADR-004 ADR-023 ADR-024 ADR-026 ADR-039 ADR-041
+F033,harbor.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Exterior",ADR-019
+F034,history/baseline/REPORT.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Exterior, Materiais",ADR-009 ADR-043
+F035,history/baseline/assets.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Exterior, Materiais",ADR-009 ADR-043
+F036,history/baseline/scene.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Exterior, Materiais",ADR-009 ADR-043
+F037,history/baseline/technical.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Navegação",ADR-024 ADR-044
+F038,history/r10/app.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Processo",ADR-049
+F039,history/r10/ux-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Tour",ADR-047
+F040,history/r11/ux-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Tour",ADR-047
+F041,history/r12/scene.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Luz",ADR-050
+F042,history/r12/visual-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Luz",ADR-050
+F043,history/r13/scene.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Luz",ADR-012 ADR-050
+F044,history/r15/visual-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Estilos, Processo",ADR-020 ADR-034
+F045,history/r4/app.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Desempenho",ADR-029 ADR-037
+F046,history/r4/atmosphere.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Exterior, Materiais",ADR-010 ADR-018
+F047,history/r4/switch-release.json,dados,presente,Validar condições no script ou parecer correspondente · Desempenho,ADR-037
+F048,history/r4/technical-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Desempenho",ADR-029 ADR-037
+F049,history/r6/mirrors.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Reflexos",ADR-016
+F050,history/r6/technical-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Reflexos",ADR-016 ADR-017
+F051,history/r7/technical-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Reflexos",ADR-017
+F052,history/r8/app.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Processo, Tour",ADR-046 ADR-049
+F053,history/r8/atmosphere.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Exterior",ADR-018
+F054,history/r8/scene.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Exterior",ADR-018
+F055,history/r8/ux-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Navegação, Tour",ADR-023 ADR-046
+F056,history/r8/visual-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Interiores, Tour",ADR-040 ADR-046
+F057,history/r9/app.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Processo",ADR-049
+F058,history/r9/atmosphere.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Exterior",ADR-018
+F059,index.html,artefato,presente,"Identidade ou comparação local, sem garantia de cobertura · Entrega",ADR-030
+F060,junction.html,artefato,presente,"Identidade ou comparação local, sem garantia de cobertura · Exterior",ADR-019
+F061,lateral.json,dados,presente,Validar condições no script ou parecer correspondente · Exterior,ADR-019
+F062,mirror-check.json,dados,presente,Validar condições no script ou parecer correspondente · Reflexos,ADR-017
+F063,mirrors.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Reflexos",ADR-017
+F064,model.json,dados,presente,Validar condições no script ou parecer correspondente · Modelo,ADR-004
+F065,model.py,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Modelo, Validação",ADR-001 ADR-003 ADR-004 ADR-005 ADR-038 ADR-039
+F066,motion-water.json,dados,presente,Validar condições no script ou parecer correspondente · Motor,ADR-011
+F067,overlay.png,artefato,presente,"Identidade ou comparação local, sem garantia de cobertura · Validação",ADR-005
+F068,package-lock.json,dados,presente,"Validar condições no script ou parecer correspondente · Entrega, Motor",ADR-006 ADR-030 ADR-036
+F069,package.json,dados,presente,Validar condições no script ou parecer correspondente · Motor,ADR-006
+F070,pedestal.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Maquete",ADR-021
+F071,performance-release.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Desempenho, Motor, Validação",ADR-007 ADR-028 ADR-029 ADR-032 ADR-033
+F072,plan.png,artefato,presente,"Identidade ou comparação local, sem garantia de cobertura · Modelo",ADR-001
+F073,regression/final.json,dados,presente,Validar condições no script ou parecer correspondente · Cliente,ADR-026
+F074,regression/gate1.json,dados,presente,Validar condições no script ou parecer correspondente · Validação,ADR-031
+F075,regression/initial-shader-error.txt,dados,presente,Validar condições no script ou parecer correspondente · Motor,ADR-011
+F076,regression/quality.txt,dados,presente,Validar condições no script ou parecer correspondente · Desempenho,ADR-028
+F077,retention.json,dados,presente,Validar condições no script ou parecer correspondente · Validação,ADR-033
+F078,route.mjs,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Validação",ADR-005
+F079,scene.js,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Cliente, Estilos, Exterior, Interiores, Luz, Maquete, Materiais, Modelo, Motor, Navegação",ADR-004 ADR-007 ADR-008 ADR-010 ADR-011 ADR-012 ADR-013 ADR-014 ADR-015 ADR-019 ADR-020 ADR-021 ADR-023 ADR-024 ADR-026 ADR-039 ADR-040 ADR-041 ADR-042
+F080,sections.py,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Validação",ADR-005
+F081,shell.html,artefato,presente,"Identidade ou comparação local, sem garantia de cobertura · Cliente, Planta",ADR-025 ADR-045
+F082,summary.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Exterior, Processo",ADR-018 ADR-019 ADR-049
+F083,switch-release.json,dados,presente,Validar condições no script ou parecer correspondente · Desempenho,ADR-029
+F084,technical-check-initial.json,dados,presente,Validar condições no script ou parecer correspondente · Navegação,ADR-044
+F085,technical-check-release.json,dados,presente,Validar condições no script ou parecer correspondente · Luz,ADR-014
+F086,technical-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Cliente, Desempenho, Entrega, Evidência, Luz, Materiais, Motor, Navegação, Processo, Reflexos, Tour, Validação",ADR-006 ADR-010 ADR-011 ADR-012 ADR-013 ADR-015 ADR-017 ADR-024 ADR-027 ADR-028 ADR-029 ADR-030 ADR-032 ADR-033 ADR-034 ADR-035 ADR-041 ADR-042 ADR-048
+F087,timing-audit.json,dados,presente,Validar condições no script ou parecer correspondente · Validação,ADR-032
+F088,ux-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Cliente, Estilos, Luz, Maquete, Modelo, Navegação, Planta, Tour, Validação",ADR-014 ADR-020 ADR-021 ADR-022 ADR-023 ADR-024 ADR-025 ADR-026 ADR-027 ADR-031 ADR-038 ADR-041 ADR-045 ADR-047
+F089,ux.cjs,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Validação",ADR-031
+F090,ux1.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Cliente, Navegação",ADR-024 ADR-044 ADR-045
+F091,verify-release.py,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Processo",ADR-049
+F092,verify.py,implementação,presente,"Evidencia mecanismo, não motivo ou execução · Validação",ADR-005
+F093,video-check.txt,dados,presente,Validar condições no script ou parecer correspondente · Evidência,ADR-035
+F094,visual-current.md,relato ou especificação,presente,"Verificar escopo e versão, preferir código para comportamento · Estilos, Evidência, Exterior, Interiores, Luz, Materiais, Processo, Tour",ADR-008 ADR-010 ADR-012 ADR-013 ADR-019 ADR-020 ADR-027 ADR-034 ADR-035 ADR-040

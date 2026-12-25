@@ -1,0 +1,19 @@
+<!doctype html><meta charset=utf-8><title>Forma • Residence 04</title>
+<style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;font:13px system-ui;color:#292b26;background:#e1ded5}canvas{display:block}header,footer,aside,#tip,#tag{position:fixed;display:flex;align-items:center;gap:5px;padding:6px;background:#faf9f3f5;border-radius:14px;box-shadow:0 5px 26px #2019071a}
+header{left:22px;top:21px}strong{letter-spacing:4px;padding:0 14px}i{height:19px;width:1px;background:#d7d5cd;margin:0 5px}button,select{font:inherit;border:0;border-radius:9px;background:transparent;color:inherit;padding:9px 12px;cursor:pointer}button:hover,select:hover{background:#dfded4}.on{background:#273d36!important;color:white}footer{bottom:23px;left:50%;transform:translateX(-50%);white-space:nowrap}aside{right:20px;top:21px;width:213px;display:block;padding:12px;max-height:94vh;overflow:auto}select{width:100%;background:#eeede6}#map{position:relative;width:100%;cursor:crosshair}#map img{width:100%;display:block}svg{position:absolute;inset:0;width:100%;height:100%}input{accent-color:#385249;width:100%;margin:5px 0}summary{cursor:pointer;padding:9px 2px}#tip{bottom:87px;left:50%;transform:translateX(-50%);padding:9px 17px;white-space:nowrap}#tag{bottom:28px;left:22px;padding:11px 15px}#fade{background:#171710;position:fixed;inset:0;opacity:0;pointer-events:none}.clean main,[hidden]{display:none!important}.large{width:min(49vw,46vh);max-height:calc(100vh - 125px);top:75px}.row{display:flex;align-items:center;justify-content:space-between}.row button{padding:8px}small{color:#6d7066;display:block;line-height:1.6;padding:6px 2px}#dot{position:fixed;left:50%;top:50%;width:6px;height:6px;background:white;box-shadow:0 0 3px black;border-radius:50%;pointer-events:none}
+@media(max-width:1250px){button{padding:7px}header{left:8px}#tag{bottom:130px}body{font-size:12px}}
+</style><main>
+<header><strong>FORMA</strong><i></i><span id="styles"></span><i></i><span id="nav"></span><i></i><button id="reset">Reset view</button><button id="full">⛶</button><button id="hide">Hide · H</button></header>
+<aside id="panel"><div class="row"><b>Residence 04</b><button id="compare">Compare ↗</button></div>
+<div id="map"><img id="src" src="data:image/png;base64,SOURCE"><svg viewBox="0 0 736 1094" id="lines"></svg></div>
+<div class="row"><small>Original</small><small>Geometry</small></div><input id="mix" type="range" value="12">
+<select id="rooms"></select><small id="size"></small>
+<details id="controls"><summary>Scene controls</summary>
+<label>Sun · <span id="hour"></span><input type="range" min="0" max="24" id="time" value="14"></label>
+<select id="objects"></select><div class="row"><button id="toggle">Operate</button><button id="all">Toggle group</button></div>
+<button id="quality">Maximum quality</button><button id="restore">Restore defaults</button></details>
+<small id="help"></small></aside>
+<div id="tag"></div><div id="dot" hidden></div><div id="tip" hidden></div>
+<footer><button id="tour">▶ Tour</button><button id="stop" hidden>■</button><i></i><button id="topview">Plan</button><button id="iso">Axon</button><button id="walls">Walls</button><button id="roof">Ceiling</button><button id="furn">Furniture</button><button id="measure">Dimensions</button><button id="overlay">Overlay</button><i></i><button id="sun">☀ Day</button><button id="scene">Controls</button></footer>
+</main><div id="fade"></div><div id="loading" style="position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:#e9e6dc;letter-spacing:5px">FORMA<br><small style="letter-spacing:1px">Preparing the residence…</small></div><script>BUNDLE</script>

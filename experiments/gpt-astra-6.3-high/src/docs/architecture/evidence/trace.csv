@@ -1,0 +1,51 @@
+﻿ADR,Estado,Motivação,Linhas brief,Prioridade,Qualidades,Blocos,Capítulo,Cenário,Risco,Mudança,Prova,Local,Mecanismo,Verificação
+ADR-001,Accepted,Documentada à época,53-74,P1,Q1,B1 B6,07,S3,R1,M1,E01,assumptions.md,escala,architecture-current.md
+ADR-002,Rejected,Desconhecida,103-119,P1,Q1,B1,12,S3,R1,M1,E03,architecture1.md,rejeição,REPORT.md
+ADR-003,Accepted,Corroborada pela execução,103-119,P1,Q1,B1 B6,07,S3,R4,M1,E03,architecture4.md,limites,architecture-current.md
+ADR-004,Accepted,Documentada à época,429-447,P1,Q1 Q7,B1 B6 B7,07,S3,R12,M1,E02,model.py:72-77,contrato,architecture-current.md
+ADR-005,Accepted,Documentada à época,448-472,P1,Q1,B2,08,S3,R10,M6,E03,verify.py,máscara,architecture-current.md
+ADR-006,Accepted,Documentada à época,37-38,P5,Q4 Q5,B5 B7,09,S1,R3,M2,E07,PLAN.md:1,backend,performance-release.md
+ADR-007,Accepted,Inferida retrospectivamente,494-519,P4,Q2 Q4,B7,05,S2,R3,M2,E05,scene.js:704-708,fusão,visual-current.md
+ADR-008,Accepted,Inferida retrospectivamente,127-157,P2,Q1 Q2,B7,05,S6,R4,M1,E05,scene.js:363-435,mobiliário,architecture-current.md
+ADR-009,Superseded,Desconhecida,127-157,P2,Q2,B7,12,S6,R5,M5,E10,history/baseline/assets.md,padrões,REPORT.md
+ADR-010,Accepted,Inferida retrospectivamente,494-519,P2,Q2 Q5,B3 B8,08,S1,R9,M5,E06,atmosphere.js:1-15,mapas,visual-current.md
+ADR-011,Accepted,Inferida retrospectivamente,162-182,P2,Q2 Q7,B9,05,S2,R3,M2,E05,scene.js:35-58,shader,visual-current.md
+ADR-012,Accepted,Corroborada pela execução,162-199,P2,Q2 Q4,B9,06,S6,R5,M4,E05,scene.js:704-740,sombras,visual-current.md
+ADR-013,Accepted,Inferida retrospectivamente,162-182,P2,Q2 Q4,B9,05,S1,R5,M1,E05,daylight.js,luz-natural,visual-current.md
+ADR-014,Accepted,Inferida retrospectivamente,305-328,P3,Q2 Q3,B5 B9,06,S6,R2,M2,E05,scene.js:686-703,luminárias,visual-current.md
+ADR-015,Accepted,Inferida retrospectivamente,162-182,P2,Q2 Q4,B8,06,S2,R5,M4,E05,atmosphere.js:16-61,profundidade,visual-current.md
+ADR-016,Superseded,Desconhecida,162-182,P2,Q2,B10,12,S2,R6,M2,E10,history/r6/mirrors.js,exclusividade,REPORT.md
+ADR-017,Accepted,Corroborada pela execução,162-182,P2,Q2 Q4,B10,06,S2,R6,M4,E05,mirrors.js,reflexos,visual-current.md
+ADR-018,Superseded,Desconhecida,127-157,P2,Q2,B11,12,S2,R6,M2,E10,history/r8/atmosphere.js:13-14,panorama,REPORT.md
+ADR-019,Accepted,Corroborada pela execução,43-48,P2,Q2,B11,05,S2,R6,M2,E05,harbor.js,paralaxe,visual-current.md
+ADR-020,Accepted,Documentada à época,216-227,P2,Q2 Q3,B5 B9,06,S6,R3,M2,E05,scene.js:717-740,tratamentos,visual-current.md
+ADR-021,Accepted,Documentada à época,268-283,P3,Q1 Q3,B5 B11,06,S6,R11,M3,E04,app.js:28-35,cortes,architecture-current.md
+ADR-022,Accepted,Inferida retrospectivamente,229-283,P3,Q3,B5,06,S3,R11,M3,E04,app.js:97-109,câmera,ux-current.md
+ADR-023,Accepted,Inferida retrospectivamente,233-254,P3,Q1 Q3,B5 B6,06,S3,R4,M3,E02,geometry.js:14-19,colisão,architecture-current.md
+ADR-024,Accepted,Corroborada pela execução,305-328,P3,Q3,B5 B6,06,S5,R4,M3,E04,app.js:137-146,folha,ux-current.md
+ADR-025,Accepted,Inferida retrospectivamente,284-304,P1,Q1 Q3,B5 B6,06,S4,R2,M1,E04,app.js:110-128,registro,architecture-current.md
+ADR-026,Accepted,Inferida retrospectivamente,520-542,P3,Q3 Q7,B5,05,S2,R10,M6,E04,app.js:218-227,ciclo,ux-current.md
+ADR-027,Accepted,Inferida retrospectivamente,351-366,P3,Q2 Q3,B5,06,S7,R6,M3,E04,app.js:147-161,tomadas,visual-current.md
+ADR-028,Accepted,Desconhecida,367-387,P4,Q4,B5 B8,11,S2,R7,M4,E08,regression/quality.txt,resolução,performance-release.md
+ADR-029,Accepted,Corroborada pela execução,367-387,P6,Q6,B5 B8,06,S1,R8,M4,E04,app.js:211-217,aquecimento,switch-release.json
+ADR-030,Accepted,Documentada à época,30-48,P5,Q5 Q6,B4,09,S1,R12,M5,E07,build.mjs,incorporação,technical-current.md
+ADR-031,Accepted,Documentada à época,601-646,P1,Q1 Q7,B12,08,S8,R10,M6,E08,gate1.cjs,implantação,architecture-current.md
+ADR-032,Accepted,Documentada à época,773-834,P4,Q4,B12,11,S8,R7,M4,E09,benchmark.mjs,relógios,performance-release.md
+ADR-033,Accepted,Inferida retrospectivamente,773-834,P4,Q8,B12,11,S8,R8,M4,E09,check-retention.mjs,retenção,retention.json
+ADR-034,Accepted,Documentada à época,543-575,P1,Q1 Q2 Q3 Q4 Q7,B12 B13,08,S8,R10,M6,E08,cycle.sh,rodadas,architecture-current.md
+ADR-035,Accepted,Documentada à época,966-994,P2,Q2 Q7,B13,08,S7,R10,M2,E12,capture.mjs,mídia,visual-current.md
+ADR-036,Accepted,Inferida retrospectivamente,42-46,P5,Q5 Q9,B3 B4,09,S1,R9,M5,E06,assets.md,procedência,technical-current.md
+ADR-037,Superseded,Desconhecida,367-387,P6,Q6,B5,12,S1,R8,M4,E10,history/r4/app.js:166-178,ordem,REPORT.md
+ADR-038,Accepted,Desconhecida,429-447,P1,Q1 Q3,B1 B5,07,S4,R2,M1,E02,model.py:44-76,identidade,architecture-current.md
+ADR-039,Accepted,Inferida retrospectivamente,103-125,P1,Q1,B7,07,S1,R1,M1,E05,scene.js:162-209,elevações,architecture-current.md
+ADR-040,Accepted,Documentada à época,127-157,P2,Q2,B7,08,S6,R5,M2,E06,design.md,interiores,visual-current.md
+ADR-041,Accepted,Corroborada pela execução,305-328,P3,Q3,B5 B6 B7,06,S6,R4,M3,E04,app.js:167,visibilidade,ux-current.md
+ADR-042,Accepted,Inferida retrospectivamente,162-182,P2,Q2,B7 B9,05,S6,R3,M2,E05,scene.js:104-131,contato,visual-current.md
+ADR-043,Superseded,Desconhecida,127-157,P2,Q2,B11,12,S2,R6,M2,E10,history/baseline/scene.js:287-296,volumes,REPORT.md
+ADR-044,Superseded,Desconhecida,305-328,P3,Q3,B6,12,S5,R4,M3,E10,history/baseline/technical.md,pivô,REPORT.md
+ADR-045,Accepted,Inferida retrospectivamente,330-349,P3,Q3,B5,06,S5,R11,M3,E04,app.js:129-136,comandos,ux-current.md
+ADR-046,Superseded,Desconhecida,351-366,P3,Q2 Q3,B5,12,S7,R6,M3,E10,history/r8/app.js:36-65,tomada-alta,REPORT.md
+ADR-047,Accepted,Corroborada pela execução,351-366,P3,Q2 Q3,B5,06,S7,R6,M3,E04,app.js:36-78,seção,visual-current.md
+ADR-048,Accepted,Inferida retrospectivamente,835-853,P4,Q7,B5 B12,05,S8,R10,M6,E04,app.js:227,controle,REPORT.md
+ADR-049,Accepted,Corroborada pela execução,553-575,P5,Q7,B4 B13,08,S8,R10,M5,E10,REPORT.md,linhagem,REPORT.md
+ADR-050,Superseded,Desconhecida,162-182,P2,Q2,B9,12,S2,R5,M2,E10,history/r12/scene.js:588,teto,REPORT.md

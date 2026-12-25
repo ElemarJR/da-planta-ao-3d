@@ -1,0 +1,29 @@
+# Gate 3 · Parecer independente inicial
+
+**APROVADO · 9,25/10.** Um achado menor de localização de informação, sem falha obrigatória. Zero críticos, graves ou moderados. O juízo é sobre a documentação. A aceitação visual e a certificação técnica da aplicação continuam sem aprovação.
+
+## Método e alcance
+
+Apliquei as [âncoras prévias](anchors.md). Fechei [minha avaliação de impacto](independent-five.md) antes de ler o catálogo ou o ranking autoral. Considerei o pedido original em ../brief.md, a descoberta, reconciliação e relatórios dos Gates 1 e 2 com suas reavaliações, registros e índices, fontes, lacunas, grafo, matriz, riscos e retrospectiva. Examinei transversalmente estrutura, reversibilidade e juízos retrospectivos dos 50 ADRs, com leitura aprofundada seletiva. Verifiquei os textos literais das 694 linhas contra a numeração do pedido e a presença dos IDs relacionados nas duas pontas das 86 relações. Esses testes não certificam o sentido de toda associação. Conferi casos materiais no código e pareceres preservados. Não executei novamente o navegador, a produção ou os ensaios. A atuação dos avaliadores originais só pode ser apreciada pelos registros disponíveis.
+
+| Critério | Nota | Peso | Parcela | Fundamentação |
+|---|---:|---:|---:|---|
+| Significância e cobertura | 10 | 20% | 2,00 | As 40 entradas da descoberta encontram representação na reconciliação. O recorte distingue contrato, zonas e extrusão (004, 038, 039) e recupera versões malsucedidas, inclusive 002, 044 e 050. Concordo com o Gate 1 quanto a 33/33 de alto impacto e 50/50 no conjunto. |
+| Contexto e forças | 9 | 15% | 1,35 | As prioridades de brief.md 13–28 aparecem nos conflitos de precisão em 001, imagem e carga em 010 e interação e prontidão em 029. O ambiente de 006 e 032 é delimitado. Frequentemente o leitor precisa reunir contexto, referências dos critérios e avaliação final para entender qual força prevaleceu. |
+| Fundamentação | 9 | 15% | 1,35 | PLAN.md 1 sustenta a opção em 006 sem generalizar a ausência de GPU na página. Em 022 a motivação específica é inferida. 017 e 024 preservam propostas rastreáveis. Algumas alternativas retrospectivas são breves, com o ônus de migração detalhado em outra seção. |
+| Concessões e consequências | 9 | 15% | 1,35 | 011, 020, 029 e 034 distinguem erro de programa, notas por versão, primeira troca e aprovação. O texto preserva a regressão de Study de 9 para 8,975 e a ausência de medição causal por efeito. Ganhos sintéticos às vezes repetem a significância, como em 006. |
+| Evidência e rastreabilidade | 9 | 20% | 1,80 | Os quatro eixos de confiança e as correções do Gate 2 distinguem implementação de motivo. A matriz permite retorno ao pedido original e explicita lacunas como L0194 e L0310. G3-1 limita a precisão local. |
+| Coerência transversal | 9,5 | 10% | 0,95 | O mapa explicita a inversão de sentido nas sucessões e o grafo discrimina relações inferidas. Verifiquei 023 → 027 em app.js 55–89 e 150–156, além da base compartilhada em geometry.js 1–19. A pressão de 039 sobre 004 aparece também na retrospectiva. O diagrama é seletivo e exige o JSON para seguir, por exemplo, 038 → 014. |
+| Risco e reversibilidade | 9 | 5% | 0,45 | Os 50 riscos têm origem e gatilho. gaps.md agrupa as origens conjuntas e preserva a distinção entre dívida inferida e concessão declarada. Migrar 004 ou 023 afeta leitores e testes, ao contrário da intervenção localizada em 028. Estimativas são qualitativas. A fiscalização de um risco por teste nem sempre o remove, ressalva explícita no guia. |
+
+Soma ponderada de 2,00 + 1,35 + 1,35 + 1,35 + 1,80 + 0,95 + 0,45 = **9,25**. Mínimo individual de 9.
+
+## Condições independentes da nota
+
+- Inconsistências e conflitos identificados estão expostos. A precisão física continua desconhecida, os complementos verticais escapam ao contrato, as seções não provam acesso livre, a iluminação por zona limita o comando individual e a seleção de parede é global. Ver 001, 039, 047, 014, 021 e gaps.md. O diagnóstico visual em visual-current.md e os limites de hardware e agendamento em technical-current.md 3 e 94–96 permanecem explícitos. Nenhum conflito significativo adicional identificado.
+- A falha da primeira R16 em gate1-initial/architecture.md justifica a preocupação com oráculos compartilhados. O grupo de exposição gráfica e o de independência das provas em gaps.md ligam a falha e os riscos correlatos a decisões concretas. Não encontrei dívida significativa sem origem.
+- **Comparação das cinco decisões aprovada.** O ranking autoral compara consequências, dependências, custo de mudança e cenários hipotéticos, com fontes por linha. Concordo com ranking.md quanto às quatro correspondências por ID dominante. Eu integrei a escala ao traçado e incluí 034 em segundo, pelo caso de Sage em architecture3.md e pelo falso conforto da conectividade inicial na R16. O autor destacou 001 separadamente. Dei precedência a 006 sobre 020 pela dependência de execução. O autor valorizou mais a equivalência dos estilos. Mantenho a ordem original. A nota editorial sobre geometry.js corrige o limite da minha referência. Não há comparação controlada de motores nem ganho causal de FPS demonstrado.
+
+## G3-1 · Menor · trace.csv L0070, L0425 e L0861
+
+A coluna de situação repete a conferência das 54 extensões. Esse dado está correto e o guia avisa sobre resultados agregados, mas a pergunta em L0070 trata de orientação e as demais tratam do registro de premissas. O leitor consegue localizar a resposta por assumptions.md e pelas referências dos ADRs, sem alegação incorreta de aprovação. Para encerrar, registrar em L0070 a falta de bússola e o limite das direções de página, com exposição inferida. Em L0425 e L0861 indicar o registro de assumptions.md 1–4 e a ausência de garantia de exaustividade. Preservar a transcrição literal e os estados legados.

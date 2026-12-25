@@ -1,0 +1,42 @@
+{
+  "id": "F09",
+  "title": "Construção e computador de visita",
+  "doc": "09",
+  "kind": "implantação",
+  "refs": [
+    "build.mjs",
+    "package.json",
+    "technical-current.md"
+  ],
+  "note": "O arquivo é a ponte entre máquinas lógicas. Não há conexão obrigatória com a estação do produtor.",
+  "rows": [
+    [
+      "Estação de build",
+      "Node",
+      "HTML local",
+      "ZIP",
+      "Distribuição"
+    ],
+    [
+      "Computador local",
+      "extrai",
+      "HTML local",
+      "file",
+      "Chrome"
+    ],
+    [
+      "Chrome",
+      "executa",
+      "JS e Three",
+      "WebGL 2",
+      "Driver e GPU"
+    ],
+    [
+      "Chrome",
+      "apresenta",
+      "Canvas e DOM",
+      "retorno",
+      "Visitante"
+    ]
+  ]
+}

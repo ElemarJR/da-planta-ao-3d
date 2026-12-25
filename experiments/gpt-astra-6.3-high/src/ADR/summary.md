@@ -1,0 +1,11 @@
+# Forma • síntese arquitetural
+
+Uma imagem de 736 × 1094 pixels se tornou o sistema de referência de uma aplicação WebGL 2. O gerador Python descreve as paredes e aberturas em JSON. Three.js produz a casca e o mobiliário. O mesmo cliente controla a planta, a câmera, as interações e as três apresentações. O arquivo final inclui os recursos necessários para abrir em disco. Veja [004](records/ADR-004.md), [006](records/ADR-006.md), [020](records/ADR-020.md) e [030](records/ADR-030.md).
+
+**A decisão mais robusta** foi compartilhar o traçado. A [auditoria de fidelidade](../architecture-current.md) confirmou que os dados da aplicação coincidiam com o modelo e que a circulação alcançava as 27 poses. Esse resultado vale na resolução da planta. Nenhuma cota explícita permite validar 1% de desvio. A altura nominal e os peitoris são interpretações. Parte dessas regras permanece em [scene.js](../scene.js#L162-L209), o que limita a portabilidade do JSON.
+
+**O principal custo de evolução** está na repetição de informações. Alterar a mesa, por exemplo, exige verificar malha, caixa de colisão, centro de iluminação e sombras analíticas. [008](records/ADR-008.md), [014](records/ADR-014.md), [023](records/ADR-023.md) e [042](records/ADR-042.md) mostram onde essas representações se encontram. O erro de shader da primeira R16 ilustra o alcance de uma mudança local.
+
+**O resultado do produto continua incompleto.** A [revisão de uso](../ux-current.md) aprovou o desktop testado. As [notas visuais](../visual-current.md) de 7,925, 8,125 e 8,975 ficaram abaixo de 9. O [benchmark](../performance-release.md) registrou p99 de 16,8 ms nos três estilos no M3 Max. A aceitação requer M3 Pro. O HTML de 19.782.278 bytes abriu sem rede e o custo de prontidão medido em uma abertura foi de cerca de 8,45 s. Essa ordem de prioridades favoreceu demonstração e acabamento sobre carga, sem comprovar que mais bytes produziram melhor imagem.
+
+**Limite documental.** O arquivo de projeto preserva revisões, relatórios e testes, sem histórico Git recuperável. Os ADRs distinguem escolhas observáveis de motivos históricos demonstráveis. O [registro de incertezas](unknown.md) separa as hipóteses sem prova. As [duas classificações de impacto](ranking.md) diferem sobretudo no peso dado à calibração e à avaliação independente.

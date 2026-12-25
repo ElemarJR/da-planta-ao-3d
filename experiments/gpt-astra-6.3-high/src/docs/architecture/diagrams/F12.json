@@ -1,0 +1,48 @@
+{
+  "id": "F12",
+  "title": "Um quadro com reflexão elegível",
+  "doc": "06",
+  "kind": "sequência",
+  "refs": [
+    "app.js",
+    "atmosphere.js",
+    "mirrors.js",
+    "scene.js"
+  ],
+  "note": "Recorte do caminho normal. A sequência aninhada só ocorre com superfície elegível visível. O desenho principal engloba a reflexão.",
+  "rows": [
+    [
+      "B5 · app",
+      "B8 · pré-passe",
+      "B10 · reflexo",
+      "Renderer"
+    ],
+    [
+      "02 desativar superfícies"
+    ],
+    [
+      "01 preparar profundidade"
+    ],
+    [
+      "13 desenhar no alvo"
+    ],
+    [
+      "10 restaurar estado"
+    ],
+    [
+      "02 filtrar câmera e corte"
+    ],
+    [
+      "03 iniciar desenho principal"
+    ],
+    [
+      "32 onBeforeRender elegível"
+    ],
+    [
+      "23 desenho refletido protegido"
+    ],
+    [
+      "30 concluir desenho principal"
+    ]
+  ]
+}

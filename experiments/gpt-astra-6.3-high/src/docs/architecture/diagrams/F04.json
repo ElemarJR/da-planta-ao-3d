@@ -1,0 +1,45 @@
+{
+  "id": "F04",
+  "title": "Unidades executáveis",
+  "doc": "05",
+  "kind": "estrutura",
+  "refs": [
+    "model.py",
+    "build.mjs",
+    "app.js",
+    "benchmark.mjs",
+    "film.sh",
+    "capture.mjs"
+  ],
+  "note": "Python e Node têm papéis de produção. O navegador do visitante contém toda a execução interativa. Chrome devolve os dados a Node para gravar os arquivos.",
+  "rows": [
+    [
+      "Python e Pillow",
+      "JSON",
+      "Node e esbuild",
+      "HTML",
+      "Chrome"
+    ],
+    [
+      "Node e testes",
+      "Playwright",
+      "Chrome",
+      "séries",
+      "Node · JSON"
+    ],
+    [
+      "Node e captura",
+      "comanda",
+      "Chrome",
+      "quadros",
+      "Node · JPEG"
+    ],
+    [
+      "Node · JPEG",
+      "entrada",
+      "FFmpeg",
+      "codifica",
+      "Filme H.264"
+    ]
+  ]
+}

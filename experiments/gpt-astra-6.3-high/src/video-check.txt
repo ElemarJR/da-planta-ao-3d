@@ -1,0 +1,10 @@
+stream|width=1920|height=1080|duration=60.000000|nb_frames=1800|
+frame= 1214 fps=597 q=-0.0 size=N/A time=00:00:40.46 bitrate=N/A speed=19.9x elapsed=0:00:02.03    
+frame= 1453 fps=572 q=-0.0 size=N/A time=00:00:48.43 bitrate=N/A speed=19.1x elapsed=0:00:02.53    
+frame= 1651 fps=540 q=-0.0 size=N/A time=00:00:55.06 bitrate=N/A speed=  18x elapsed=0:00:03.05    
+frame= 1800 fps=546 q=-0.0 Lsize=N/A time=00:01:00.00 bitrate=N/A speed=18.2x elapsed=0:00:03.29    
+stream|width=1920|height=1080|duration=49.833333|nb_frames=1495
+frame=  889 fps=436 q=-0.0 size=N/A time=00:00:29.63 bitrate=N/A speed=14.5x elapsed=0:00:02.03    
+frame= 1188 fps=466 q=-0.0 size=N/A time=00:00:39.60 bitrate=N/A speed=15.5x elapsed=0:00:02.54    
+frame= 1356 fps=444 q=-0.0 size=N/A time=00:00:45.20 bitrate=N/A speed=14.8x elapsed=0:00:03.05    
+frame= 1495 fps=445 q=-0.0 Lsize=N/A time=00:00:49.83 bitrate=N/A speed=14.8x elapsed=0:00:03.35    

@@ -1,0 +1,88 @@
+3 [
+  'North WC · Section',
+  '3',
+  0.6,
+  1.42,
+  [ 513, 39, 201 ],
+  false,
+  false
+]
+4 [
+  'South WC · Section',
+  '4',
+  0.6,
+  1.01,
+  [ 542, 39, 239 ],
+  false,
+  false
+]
+5 [
+  'Rain shower · Section',
+  '5',
+  0.6,
+  1.05,
+  [ 505, 55, 203 ],
+  false,
+  false
+]
+6 [
+  'Hand shower · Section',
+  '6',
+  0.6,
+  0.69,
+  [ 536, 55, 245 ],
+  false,
+  false
+]
+8 [ 'Oak bath · Section', '8', 22, 0.77, [ 114, 49, 394 ], false, false ]
+10 [
+  'Sage bath · Section',
+  '10',
+  21,
+  0.78,
+  [ 113, 50, 359 ],
+  false,
+  false
+]
+12 [
+  'Indigo bath · Section',
+  '12',
+  30,
+  0.855,
+  [ 111, 53, 655 ],
+  false,
+  false
+]
+17 [
+  'Staff bath · Section',
+  '17',
+  0.6,
+  0.72,
+  [ 641, 42, 425 ],
+  false,
+  false
+]
+23 [ 'Powder · Section', '23', 0.6, 0.62, [ 247, 43, 739 ], false, false ]
+next shot [ 'Salon', '24', 0.6, 1, [ 391, 68, 930 ], false, false ]
+nav1 [ 'Sage bath', '10', 0.6, 1, [ 125, 72, 393 ], false, true ]
+nav2 [ 'Sage bath', '10', 0.6, 1, [ 125, 72, 393 ], false, true ]
+stop [
+  '04   /   27 spaces',
+  '24',
+  0.6,
+  1,
+  [ 688, 785, 991.9999999999999 ],
+  false,
+  true
+]
+reset [ 'Salon', '24', 0.6, 1, [ 387, 72, 934 ], false, true ]
+rooms [ 'Terrace', '26', 0.6, 1, [ 337, 72, 988 ], false, true ]
+W [
+  'Terrace',
+  '26',
+  0.6,
+  1,
+  [ 364.0221207015708, 72, 996.6114450587427 ],
+  false,
+  true
+]

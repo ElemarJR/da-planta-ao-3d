@@ -1,0 +1,6 @@
+stream|codec_name=h264|width=1920|height=1080|r_frame_rate=30/1|duration=2.000000|nb_frames=60|
+format|filename=gallery/motion0.mp4
+stream|codec_name=h264|width=1920|height=1080|r_frame_rate=30/1|duration=2.000000|nb_frames=60|
+format|filename=gallery/motion1.mp4
+stream|codec_name=h264|width=1920|height=1080|r_frame_rate=30/1|duration=2.000000|nb_frames=60|
+format|filename=gallery/motion2.mp4

@@ -1,0 +1,44 @@
+{
+  "id": "F13",
+  "title": "Operar e testar uma folha",
+  "doc": "06",
+  "kind": "sequência",
+  "refs": [
+    "app.js",
+    "geometry.js",
+    "scene.js"
+  ],
+  "note": "No passo normal move precede animate. Uma nova posição passa a ser consultada com o comprimento atualizado no movimento seguinte.",
+  "rows": [
+    [
+      "Pessoa",
+      "B5 · app",
+      "Porta",
+      "B6 · colisão"
+    ],
+    [
+      "01 tecla F ou comando da lista"
+    ],
+    [
+      "12 alterar open"
+    ],
+    [
+      "13 consultar movimento corrente"
+    ],
+    [
+      "13 verificar ocupação ao fechar"
+    ],
+    [
+      "12 atualizar value e escala"
+    ],
+    [
+      "13 próximo passo em Walk"
+    ],
+    [
+      "32 ler o progresso atual"
+    ],
+    [
+      "31 devolver bloqueio"
+    ]
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "gallery": "ad42634e156898525adff008473f8820788e27bfbc17c8e00f2040d368670b66",
+  "app": "5a7dc309f5248e3a55e628f99d50057a76cd1fccf31d8b85e1888c637ef3df41",
+  "errors": [],
+  "external": [],
+  "checked": [
+    {
+      "mode": 0,
+      "pose": 0,
+      "paths": 27,
+      "sample": [
+        [
+          "gallery/0-0-0.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/0-0-8.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/0-0-18.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/0-0-26.jpg",
+          2560,
+          1440
+        ]
+      ]
+    },
+    {
+      "mode": 0,
+      "pose": 1,
+      "paths": 27,
+      "sample": [
+        [
+          "gallery/0-1-0.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/0-1-8.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/0-1-18.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/0-1-26.jpg",
+          2560,
+          1440
+        ]
+      ]
+    },
+    {
+      "mode": 0,
+      "pose": 2,
+      "paths": 27,
+      "sample": [
+        [
+          "gallery/0-2-0.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/0-2-8.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/0-2-18.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/0-2-26.jpg",
+          2560,
+          1440
+        ]
+      ]
+    },
+    {
+      "mode": 1,
+      "pose": 0,
+      "paths": 27,
+      "sample": [
+        [
+          "gallery/1-0-0.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/1-0-8.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/1-0-18.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/1-0-26.jpg",
+          2560,
+          1440
+        ]
+      ]
+    },
+    {
+      "mode": 1,
+      "pose": 1,
+      "paths": 27,
+      "sample": [
+        [
+          "gallery/1-1-0.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/1-1-8.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/1-1-18.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/1-1-26.jpg",
+          2560,
+          1440
+        ]
+      ]
+    },
+    {
+      "mode": 1,
+      "pose": 2,
+      "paths": 27,
+      "sample": [
+        [
+          "gallery/1-2-0.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/1-2-8.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/1-2-18.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/1-2-26.jpg",
+          2560,
+          1440
+        ]
+      ]
+    },
+    {
+      "mode": 2,
+      "pose": 0,
+      "paths": 27,
+      "sample": [
+        [
+          "gallery/2-0-0.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/2-0-8.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/2-0-18.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/2-0-26.jpg",
+          2560,
+          1440
+        ]
+      ]
+    },
+    {
+      "mode": 2,
+      "pose": 1,
+      "paths": 27,
+      "sample": [
+        [
+          "gallery/2-1-0.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/2-1-8.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/2-1-18.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/2-1-26.jpg",
+          2560,
+          1440
+        ]
+      ]
+    },
+    {
+      "mode": 2,
+      "pose": 2,
+      "paths": 27,
+      "sample": [
+        [
+          "gallery/2-2-0.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/2-2-8.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/2-2-18.jpg",
+          2560,
+          1440
+        ],
+        [
+          "gallery/2-2-26.jpg",
+          2560,
+          1440
+        ]
+      ]
+    }
+  ]
+}

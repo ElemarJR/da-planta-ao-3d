@@ -1,0 +1,42 @@
+{
+  "id": "F01",
+  "title": "Visita e prova no mesmo artefato",
+  "doc": "01",
+  "kind": "fluxo",
+  "refs": [
+    "build.mjs",
+    "app.js",
+    "gate1.cjs"
+  ],
+  "note": "A produção congela os dados. A página constrói o volume e a automação observa o que foi entregue.",
+  "rows": [
+    [
+      "Planta",
+      "traçar",
+      "Modelo JSON",
+      "incorporar",
+      "HTML local"
+    ],
+    [
+      "Materiais",
+      "empacotar",
+      "HTML local",
+      "abrir",
+      "Cena 3D"
+    ],
+    [
+      "Visitante",
+      "comandar",
+      "Cena 3D",
+      "desenhar",
+      "Tela e mapa"
+    ],
+    [
+      "Automação",
+      "exercitar",
+      "HTML local",
+      "observar",
+      "Evidências"
+    ]
+  ]
+}

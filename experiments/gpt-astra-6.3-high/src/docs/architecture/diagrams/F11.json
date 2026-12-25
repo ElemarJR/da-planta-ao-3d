@@ -1,0 +1,41 @@
+{
+  "id": "F11",
+  "title": "Abertura e aquecimento",
+  "doc": "06",
+  "kind": "sequência",
+  "refs": [
+    "app.js",
+    "atmosphere.js",
+    "scene.js"
+  ],
+  "note": "A decodificação da planta é separada. A figura ordena chamadas e a notificação do gerenciador, não a conclusão de cada download.",
+  "rows": [
+    [
+      "Chrome",
+      "Módulos",
+      "Three",
+      "Cliente"
+    ],
+    [
+      "01 arquivo local e script"
+    ],
+    [
+      "12 iniciar texturas e criar malhas"
+    ],
+    [
+      "13 iniciar controlador"
+    ],
+    [
+      "32 ligar renderer e callback"
+    ],
+    [
+      "23 onLoad dos itens gerenciados"
+    ],
+    [
+      "32 desenhar poses e estilos"
+    ],
+    [
+      "30 liberar tela e pedir quadro"
+    ]
+  ]
+}

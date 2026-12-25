@@ -1,0 +1,51 @@
+{
+  "id": "F17",
+  "title": "Escolhas com efeitos em cadeia",
+  "doc": "12",
+  "kind": "dependência",
+  "refs": [
+    "model.py",
+    "app.js",
+    "scene.js",
+    "geometry.js",
+    "benchmark.mjs"
+  ],
+  "note": "IDs referem-se aos ADRs. A direção indica habilitação ou condicionamento técnico, sem pressupor cronologia de deliberação.",
+  "rows": [
+    [
+      "001 Escala",
+      "estrutura",
+      "004 JSON",
+      "alimenta",
+      "025 Mapa"
+    ],
+    [
+      "004 JSON",
+      "alimenta",
+      "023 Colisão",
+      "limita",
+      "027 Tour"
+    ],
+    [
+      "006 WebGL 2",
+      "suporta",
+      "011 Shaders",
+      "condiciona",
+      "020 Estilos"
+    ],
+    [
+      "026 Cliente",
+      "expõe",
+      "048 API",
+      "permite",
+      "032 Medição"
+    ],
+    [
+      "026 Cliente",
+      "coordena",
+      "024 Folhas",
+      "afetam",
+      "023 Colisão"
+    ]
+  ]
+}

@@ -1,0 +1,9 @@
+FORMA   /   Residence 04
+
+Open index.html in Chrome with hardware acceleration enabled. Everything loads from this file. Retain THREE-LICENSE when copying the app. The original plan is user supplied. Verify permissions before redistributing.
+
+Drag to orbit. Right drag pans. Scroll zooms. Click the small plan to walk, or select a room. WASD or arrows move. Shift speeds up. Drag to look or click to lock the pointer. Escape releases. F operates the indicated nearby item. Fly uses Q and E to descend and rise.
+
+Scene controls lists individual objects and time of day. Choose Plan, Overlay and Compare for a plan audit. Dimensions are inferred from a 45 pixel per metre scale. Tour runs a series of moving shots. H hides and restores the interface.
+
+Review build. Independent visual quality below requested threshold. M3 Pro performance pending. See the complete project report for test conditions and limitations.

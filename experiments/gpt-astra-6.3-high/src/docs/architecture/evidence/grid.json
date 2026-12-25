@@ -1,0 +1,19 @@
+{
+  "hash": "5a7dc309f5248e3a55e628f99d50057a76cd1fccf31d8b85e1888c637ef3df41",
+  "runs": [
+    {
+      "guard": false,
+      "queue": 196670,
+      "distinct": 196669,
+      "originOccurrences": 2,
+      "rooms": 27
+    },
+    {
+      "guard": true,
+      "queue": 196669,
+      "distinct": 196669,
+      "originOccurrences": 1,
+      "rooms": 27
+    }
+  ]
+}

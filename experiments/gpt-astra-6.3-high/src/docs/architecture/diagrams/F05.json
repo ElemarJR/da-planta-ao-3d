@@ -1,0 +1,42 @@
+{
+  "id": "F05",
+  "title": "Quem consulta e quem modifica",
+  "doc": "05",
+  "kind": "componentes",
+  "refs": [
+    "app.js",
+    "geometry.js",
+    "scene.js"
+  ],
+  "note": "B6 reúne caixas e portas. A cena também escreve nesse registro durante a construção, antes dos movimentos.",
+  "rows": [
+    [
+      "B5 · app",
+      "lê",
+      "Modelo JSON",
+      "define",
+      "Zonas e poses"
+    ],
+    [
+      "B5 · app",
+      "consulta",
+      "B6 · geometry",
+      "lê",
+      "Modelo JSON"
+    ],
+    [
+      "B5 · app",
+      "comanda",
+      "B7 · scene",
+      "registra em",
+      "B6 · geometry"
+    ],
+    [
+      "B5 · app",
+      "orienta",
+      "Câmera",
+      "alimenta",
+      "Mapa e painel"
+    ]
+  ]
+}

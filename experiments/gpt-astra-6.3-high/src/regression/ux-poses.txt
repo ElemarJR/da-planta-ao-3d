@@ -1,0 +1,60 @@
+[
+  [ 0, 'Primary', 0, 247, 68, 145, false ],
+  [ 1, 'Dressing', 1, 456, 68, 244, false ],
+  [
+    2,     'Spa', 2,
+    515,   68,    241,
+    false
+  ],
+  [ 3, 'North WC · Section', 3, 513, 39, 201, false ],
+  [ 4, 'South WC · Section', 4, 542, 39, 239, false ],
+  [ 5, 'Rain shower · Section', 5, 505, 55, 203, false ],
+  [ 6, 'Hand shower · Section', 6, 536, 55, 245, false ],
+  [ 7, 'Oak suite', 7, 164, 68, 286, false ],
+  [ 8, 'Oak bath · Section', 8, 114, 49, 394, false ],
+  [ 9, 'Sage suite', 9, 157, 68, 462, false ],
+  [ 10, 'Sage bath · Section', 10, 113, 50, 359, false ],
+  [ 11, 'Indigo suite', 11, 163, 68, 656, false ],
+  [ 12, 'Indigo bath · Section', 12, 111, 53, 655, false ],
+  [ 13, 'Gallery', 13, 226, 68, 705, false ],
+  [ 14, 'Laundry', 14, 277, 68, 339, false ],
+  [ 15, 'Scullery', 15, 590, 68, 334, false ],
+  [ 16, 'Staff', 16, 634, 55, 438, false ],
+  [ 17, 'Staff bath · Section', 17, 641, 42, 425, false ],
+  [ 18, 'Service hall', 18, 541, 68, 462, false ],
+  [ 19, 'Kitchen', 19, 543, 68, 514, false ],
+  [ 20, 'Breakfast', 20, 513, 68, 720, false ],
+  [ 21, 'Dining', 21, 510, 68, 884, false ],
+  [ 22, 'Entry', 22, 255, 68, 622, false ],
+  [ 23, 'Powder · Section', 23, 247, 43, 739, false ],
+  [ 24, 'Salon', 24, 391, 68, 930, false ],
+  [ 25, 'Lounge', 25, 237, 68, 797, false ],
+  [ 26, 'Terrace', 26, 331, 68, 985, false ]
+]
+[ 'walk', 'North WC', [ 577, 72, 191 ], 0.6, 1 ]
+[ 'walk', 'South WC', [ 577, 72, 233 ], 0.6, 1 ]
+[ 'walk', 'Rain shower', [ 579, 72, 154 ], 0.6, 1 ]
+[ 'walk', 'Hand shower', [ 579, 72, 271 ], 0.6, 1 ]
+[ 'walk', 'Oak bath', [ 126, 72, 359 ], 0.6, 1 ]
+[ 'walk', 'Sage bath', [ 125, 72, 393 ], 0.6, 1 ]
+[ 'walk', 'Indigo bath', [ 123, 72, 613 ], 0.6, 1 ]
+[ 'walk', 'Staff', [ 634, 72, 438 ], 0.6, 1 ]
+[ 'walk', 'Staff bath', [ 663, 72, 423 ], 0.6, 1 ]
+[ 'walk', 'Entry', [ 255, 72, 622 ], 0.6, 1 ]
+[ 'walk', 'Powder', [ 271, 72, 740 ], 0.6, 1 ]
+{
+  count: 8,
+  changes: [
+    [ 0, true ],
+    [ 0.03333333333333333, false ],
+    [ 30.633333333333333, true ],
+    [ 30.65, false ],
+    [ 52.6, true ],
+    [ 52.63333333333333, false ],
+    [ 74.58333333333333, true ],
+    [ 74.6, false ],
+    [ 81.08333333333333, true ],
+    [ 81.1, false ],
+    [ 107.98333333333333, true ]
+  ]
+}

@@ -1,0 +1,383 @@
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2191:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2192:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2193:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2194:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2195:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2189:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2190:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2191:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2192:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2193:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2189:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2190:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2191:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2192:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2193:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2190:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2191:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2192:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2193:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2194:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2188:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2189:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2190:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2191:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2192:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2187:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2188:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2189:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2190:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2191:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2091:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2092:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2093:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2094:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2095:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2089:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2090:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2091:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2092:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2093:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2089:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2090:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2091:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2092:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2093:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2090:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2091:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2092:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2093:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2094:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2088:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2089:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2090:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2091:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2092:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2087:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2088:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2089:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2090:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2091:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2187:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2188:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2189:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2190:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2191:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2188:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2189:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2190:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2191:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2192:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+w=1.-smoothstep(5.4,7.32,length(g-cast*.91));
+  2186:  shadow+=.81*(1.-smoothstep(.9,2.58,length(glassPos)));
+  2187:  shadow+=.61*(1.-smoothstep(.6,3.45,length(glassPos-cast*7.)));
+  2188:  shadow+=.32*(1.-smoothstep(.08,.81,length(glassPos-cast*clamp(dot(glassPos,cast),0.,6.))));
+  2189:  vec2 planter=d-cast*clamp(dot(d,cast),0.,11.);
+  2190:  shadow+=.82*(1.-smoothstep(2.9,7.,length(planter)));
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: INVALID_OPERATION: useProgram: program not valid
+WebGL: too many errors, no more errors will be reported to the console for this context.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Target page, context or browser has been closed
+    at save (/project/work/r16/capture.mjs:10:19)
+    at /project/work/r16/capture.mjs:44:58 {
+  log: []
+}
+
+Node.js v25.2.1
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Target page, context or browser has been closed
+    at /project/work/r16/benchmark.mjs:39:27 {
+  log: []
+}
+
+Node.js v25.2.1
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.goto: Target page, context or browser has been closed
+Call log:
+[2m  - navigating to "file:///project/work/r16/index.html", waiting until "load"[22m
+
+    at /project/work/r16/check-switch.mjs:9:14 {
+  log: [
+    '  - navigating to "file:///project/work/r16/index.html", waiting until "load"'
+  ]
+}
+
+Node.js v25.2.1

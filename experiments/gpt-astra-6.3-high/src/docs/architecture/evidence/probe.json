@@ -1,0 +1,68 @@
+{
+  "build": "5a7dc309f5248e3a55e628f99d50057a76cd1fccf31d8b85e1888c637ef3df41",
+  "browser": "159.0.8154.113",
+  "errors": [],
+  "requests": [
+    "index.html"
+  ],
+  "checks": {
+    "obstacles": 206,
+    "rooms": 27,
+    "lights": 27,
+    "doors": 14,
+    "states": [
+      [
+        true,
+        1,
+        false,
+        false
+      ],
+      [
+        false,
+        0.5,
+        true,
+        false
+      ],
+      [
+        false,
+        0,
+        true,
+        true
+      ],
+      [
+        true,
+        1,
+        false,
+        false
+      ]
+    ],
+    "positions": [
+      [
+        0,
+        387,
+        72,
+        934,
+        0.5
+      ],
+      [
+        1,
+        387,
+        72,
+        934,
+        0.5
+      ],
+      [
+        2,
+        387,
+        72,
+        934,
+        0.5
+      ]
+    ],
+    "materialStates": [
+      true,
+      false,
+      true
+    ]
+  }
+}

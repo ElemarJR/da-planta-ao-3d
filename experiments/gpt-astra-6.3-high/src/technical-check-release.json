@@ -1,0 +1,19 @@
+{
+  "sha256": "5a7dc309f5248e3a55e628f99d50057a76cd1fccf31d8b85e1888c637ef3df41",
+  "result": {
+    "furnished": {
+      "sum": 933512944,
+      "t": 27
+    },
+    "bare": {
+      "sum": 981953337,
+      "t": 28
+    },
+    "restored": {
+      "sum": 933512944,
+      "t": 28
+    },
+    "tests": 13,
+    "errors": []
+  }
+}

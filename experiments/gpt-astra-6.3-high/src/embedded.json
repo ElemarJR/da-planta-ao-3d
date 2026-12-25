@@ -1,0 +1,137 @@
+{
+  "sha256": "5a7dc309f5248e3a55e628f99d50057a76cd1fccf31d8b85e1888c637ef3df41",
+  "images": [
+    {
+      "f": "plan.png",
+      "bytes": 775163,
+      "embedded": true,
+      "decoded": true,
+      "width": 736,
+      "height": 1094
+    },
+    {
+      "f": "materials/bay-day.jpg",
+      "bytes": 872182,
+      "embedded": true,
+      "decoded": true,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "f": "materials/bay-night.jpg",
+      "bytes": 874651,
+      "embedded": true,
+      "decoded": true,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "f": "materials/herringbone_parquetDiffuse.jpg",
+      "bytes": 829046,
+      "embedded": true,
+      "decoded": true,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "f": "materials/herringbone_parquetnor_gl.jpg",
+      "bytes": 373438,
+      "embedded": true,
+      "decoded": true,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "f": "materials/marble_01Diffuse.jpg",
+      "bytes": 305029,
+      "embedded": true,
+      "decoded": true,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "f": "materials/marble_01nor_gl.jpg",
+      "bytes": 110230,
+      "embedded": true,
+      "decoded": true,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "f": "materials/park-day.jpg",
+      "bytes": 969163,
+      "embedded": true,
+      "decoded": true,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "f": "materials/park-night.jpg",
+      "bytes": 979802,
+      "embedded": true,
+      "decoded": true,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "f": "materials/rough_linenDiffuse.jpg",
+      "bytes": 835801,
+      "embedded": true,
+      "decoded": true,
+      "width": 1024,
+      "height": 1026
+    },
+    {
+      "f": "materials/rough_linennor_gl.jpg",
+      "bytes": 916843,
+      "embedded": true,
+      "decoded": true,
+      "width": 1024,
+      "height": 1026
+    },
+    {
+      "f": "materials/towers-day.png",
+      "bytes": 2347271,
+      "embedded": true,
+      "decoded": true,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "f": "materials/towers-night.png",
+      "bytes": 2251004,
+      "embedded": true,
+      "decoded": true,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "f": "materials/white_oak_veneerDiffuse.jpg",
+      "bytes": 595257,
+      "embedded": true,
+      "decoded": true,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "f": "materials/white_oak_veneernor_gl.jpg",
+      "bytes": 623607,
+      "embedded": true,
+      "decoded": true,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "f": "materials/white_plaster_02nor_gl.jpg",
+      "bytes": 652310,
+      "embedded": true,
+      "decoded": true,
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "requests": [
+    "file:///Users/el"
+  ],
+  "errors": []
+}

@@ -1,0 +1,440 @@
+{
+  "sha256": "5a7dc309f5248e3a55e628f99d50057a76cd1fccf31d8b85e1888c637ef3df41",
+  "errors": [],
+  "result": {
+    "links": [
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      },
+      {
+        "linked": true,
+        "log": ""
+      }
+    ],
+    "tableSources": 15,
+    "waterShaders": [
+      {
+        "distortion": true,
+        "opacity": true
+      }
+    ],
+    "harborShaders": [
+      {
+        "taps": 5,
+        "calls": 6
+      },
+      {
+        "taps": 5,
+        "calls": 6
+      }
+    ],
+    "proof": [
+      {
+        "mode": 0,
+        "draws": 1,
+        "visible": true,
+        "changed": 14574,
+        "unrestored": 0
+      },
+      {
+        "mode": 1,
+        "draws": 1,
+        "visible": true,
+        "changed": 14573,
+        "unrestored": 0
+      },
+      {
+        "mode": 2,
+        "draws": 0,
+        "visible": false,
+        "changed": 0,
+        "unrestored": 0
+      }
+    ],
+    "shots": [
+      {
+        "id": 24,
+        "n": 381,
+        "blocked": 0,
+        "maxStep": 0.015748031496116255,
+        "fade": [
+          0.984252,
+          0
+        ]
+      },
+      {
+        "id": 25,
+        "n": 381,
+        "blocked": 0,
+        "maxStep": 0.015748031496087833,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 26,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.025751072961384125,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 21,
+        "n": 381,
+        "blocked": 0,
+        "maxStep": 0.0157480314961731,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 20,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.02575107296144097,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 19,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.025751072961384125,
+        "fade": [
+          0,
+          0.974249
+        ]
+      },
+      {
+        "id": 18,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.025751072961497812,
+        "fade": [
+          0.974249,
+          0
+        ]
+      },
+      {
+        "id": 16,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.012875536480699168,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 17,
+        "n": 158,
+        "blocked": 0,
+        "maxStep": 0.03164556962027376,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 15,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.025751072961384125,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 14,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.02575107296144097,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 13,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.025751072961412547,
+        "fade": [
+          0,
+          0.974249
+        ]
+      },
+      {
+        "id": 7,
+        "n": 381,
+        "blocked": 0,
+        "maxStep": 0.015748031496087833,
+        "fade": [
+          0.984252,
+          0
+        ]
+      },
+      {
+        "id": 8,
+        "n": 158,
+        "blocked": 0,
+        "maxStep": 0.03164556962028087,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 9,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.025751072961412547,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 10,
+        "n": 158,
+        "blocked": 0,
+        "maxStep": 0.03164556962029508,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 11,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.025751072961412547,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 12,
+        "n": 158,
+        "blocked": 0,
+        "maxStep": 0.03164556962029508,
+        "fade": [
+          0,
+          0.962025
+        ]
+      },
+      {
+        "id": 22,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.02575107296144097,
+        "fade": [
+          0.974249,
+          0
+        ]
+      },
+      {
+        "id": 23,
+        "n": 158,
+        "blocked": 0,
+        "maxStep": 0.03164556962029508,
+        "fade": [
+          0,
+          0.962025
+        ]
+      },
+      {
+        "id": 1,
+        "n": 233,
+        "blocked": 0,
+        "maxStep": 0.02575107296144097,
+        "fade": [
+          0.974249,
+          0
+        ]
+      },
+      {
+        "id": 5,
+        "n": 158,
+        "blocked": 0,
+        "maxStep": 0.03164556962029508,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 3,
+        "n": 158,
+        "blocked": 0,
+        "maxStep": 0.03164556962029508,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 2,
+        "n": 372,
+        "blocked": 0,
+        "maxStep": 0.016129032258163534,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 4,
+        "n": 158,
+        "blocked": 0,
+        "maxStep": 0.03164556962029508,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 6,
+        "n": 158,
+        "blocked": 0,
+        "maxStep": 0.03164556962029508,
+        "fade": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": 0,
+        "n": 381,
+        "blocked": 0,
+        "maxStep": 0.015748031496087833,
+        "fade": [
+          0,
+          0.984252
+        ]
+      }
+    ]
+  }
+}

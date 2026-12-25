@@ -1,0 +1,17 @@
+[3,["North WC · Section","3","≈ 1.2 × 0.67 m",true],["North WC","3",0.6,1,[577,72,191],false]]
+[4,["South WC · Section","4","≈ 1.2 × 0.69 m",true],["South WC","4",0.6,1,[577,72,233],false]]
+[5,["Rain shower · Section","5","≈ 1.2 × 0.82 m",true],["Rain shower","5",0.6,1,[579,72,154],false]]
+[6,["Hand shower · Section","6","≈ 1.2 × 0.82 m",true],["Hand shower","6",0.6,1,[579,72,271],false]]
+[8,["Oak bath · Section","8","≈ 1.71 × 1.16 m",true],["Oak bath","8",0.6,1,[126,72,359],false]]
+[10,["Sage bath · Section","10","≈ 1.71 × 1.11 m",true],["Sage bath","10",0.6,1,[125,72,393],false]]
+[12,["Indigo bath · Section","12","≈ 1.71 × 1.13 m",true],["Indigo bath","12",0.6,1,[123,72,613],false]]
+[17,["Staff bath · Section","17","≈ 0.96 × 1.64 m",true],["Staff bath","17",0.6,1,[663,72,423],false]]
+[23,["Powder · Section","23","≈ 0.91 × 1.62 m",true],["Powder","23",0.6,1,[271,72,740],false]]
+[
+  [ 0, false, 0, undefined ],
+  [ 0, true, 0, undefined ],
+  [ 1, false, 0, undefined ],
+  [ 1, true, 0, undefined ],
+  [ 2, false, 0, undefined ],
+  [ 2, true, 0, undefined ]
+]

@@ -1,0 +1,3 @@
+[ 'Dining', 'Residence', 0 ]
+[ 'Dining', 'Film', 0 ]
+[ 'Dining', 'Study', 0 ]

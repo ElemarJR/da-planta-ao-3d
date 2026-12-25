@@ -1,0 +1,49 @@
+{
+  "id": "F07",
+  "title": "O que a planta identifica",
+  "doc": "07",
+  "kind": "domínio",
+  "refs": [
+    "model.json",
+    "geometry.js",
+    "scene.js"
+  ],
+  "note": "A associação da pose à zona é explícita. Adjacência é inferida dos vãos. O grupo gráfico existe só na sessão.",
+  "rows": [
+    [
+      "Apartamento",
+      "contém",
+      "27 zonas",
+      "cada uma",
+      "Limites e pose"
+    ],
+    [
+      "Apartamento",
+      "contém",
+      "93 trechos (walls)",
+      "geram",
+      "Barreiras"
+    ],
+    [
+      "Apartamento",
+      "contém",
+      "42 aberturas",
+      "incluem",
+      "14 portas"
+    ],
+    [
+      "Folha móvel",
+      "referencia",
+      "Trecho axial",
+      "define",
+      "Pivô e vão"
+    ],
+    [
+      "Folha móvel",
+      "recebe",
+      "Grupo 3D",
+      "muda por",
+      "Progresso"
+    ]
+  ]
+}

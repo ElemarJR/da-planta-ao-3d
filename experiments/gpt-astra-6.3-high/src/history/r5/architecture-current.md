@@ -1,0 +1,11 @@
+# Gate 1 · Independent architectural review of R5
+
+**PASS for architectural fidelity.** Reviewed index.html SHA-256 `f2263642a26ae7cbd06e93763d386028b6e25d33bf16d78611958346dd18c7ff` and the 10:14:27 regression evidence. No architectural defect above minor severity identified.
+
+I compared plan.png, model.json, geometry.js and regression/gate1.json against the previous reviewed build. All four files match byte for byte. The application still derives its perimeter, slab, columns, partitions, openings and lift fronts from the canonical records. I recomputed each zone's width and depth from its bounds and the assumed 45 pixels per metre. All 54 spans agree to two decimals. The source has no legible explicit dimensions, so no relative dimensional errors can be computed. Scale, height, door mechanisms and exterior details remain interpretations documented in assumptions.md.
+
+The supplied offline Chrome regression records a matching runtime model and 203 collision obstacles. With furniture installed and doors open, 200,315 grid points connect to Salon. All 27 navigation targets remain connected, including both spa showers. The separate three west and one staff shower probes also pass. This is a review of the release traces. I did not repeat the browser run. The result covers modeled collision volumes and does not establish clearance around every accessory.
+
+I inspected the overview, west, spa, kitchen and lifts images in regression/audit-*.jpg against the original plan. The bedroom wing, open vanity recesses, paired WCs and end showers, double basin, service bedroom and bath, kitchen recess and counters, two lift fronts, living and dining areas and terrace maintain the earlier interpretation. The new kitchen equipment detailing has not changed room boundaries or circulation.
+
+The previous towel rails no longer intrude into the Oak and Indigo door openings. The remaining rails at z387 and z584 align with solid wall returns. **Minor visual detail** — scene.js places the bars at x133 with their back edges at x134, about three plan pixels from the wall face at x137. No brackets are apparent in the assembly. Small mounting posts would close the gap. This does not change the gate decision.

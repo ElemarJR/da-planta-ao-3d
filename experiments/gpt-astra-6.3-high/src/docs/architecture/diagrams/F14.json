@@ -1,0 +1,41 @@
+{
+  "id": "F14",
+  "title": "Folha em movimento",
+  "doc": "06",
+  "kind": "estado",
+  "refs": [
+    "geometry.js",
+    "app.js"
+  ],
+  "note": "Modelo de estados derivado de open e value. É possível inverter a intenção durante o percurso. A proteção de ocupação vale em Walk.",
+  "rows": [
+    [
+      "Aberta",
+      "fechar",
+      "Fechando",
+      "valor 0",
+      "Fechada"
+    ],
+    [
+      "Fechada",
+      "abrir",
+      "Abrindo",
+      "valor 1",
+      "Aberta"
+    ],
+    [
+      "Fechando",
+      "ocupação",
+      "Reabrir",
+      "próximo passo",
+      "Abrindo"
+    ],
+    [
+      "Abrindo",
+      "fechar",
+      "Fechando",
+      "abrir",
+      "Abrindo"
+    ]
+  ]
+}

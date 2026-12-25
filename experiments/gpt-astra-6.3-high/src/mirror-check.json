@@ -1,0 +1,53 @@
+{
+  "sha256": "5a7dc309f5248e3a55e628f99d50057a76cd1fccf31d8b85e1888c637ef3df41",
+  "trials": [
+    {
+      "x": 521.4,
+      "blocked": false,
+      "log": [
+        {
+          "buffer": 960,
+          "mirrors": []
+        },
+        {
+          "buffer": 960,
+          "mirrors": [
+            [
+              521.5,
+              61,
+              288.4
+            ]
+          ]
+        },
+        {
+          "buffer": 768,
+          "mirrors": []
+        }
+      ]
+    },
+    {
+      "x": 521.6,
+      "blocked": false,
+      "log": [
+        {
+          "buffer": 960,
+          "mirrors": []
+        },
+        {
+          "buffer": 960,
+          "mirrors": [
+            [
+              521.5,
+              61,
+              288.4
+            ]
+          ]
+        },
+        {
+          "buffer": 768,
+          "mirrors": []
+        }
+      ]
+    }
+  ]
+}

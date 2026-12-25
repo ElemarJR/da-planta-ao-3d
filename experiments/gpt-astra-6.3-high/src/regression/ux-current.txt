@@ -1,0 +1,93 @@
+[
+  'Salon',
+  '24',
+  [ 387, 72, 934 ],
+  false,
+  'F   /   Door · Terrace · Open',
+  1
+]
+[
+  'Salon',
+  '24',
+  [ 387, 72, 934 ],
+  false,
+  'F   /   Door · Terrace · Open',
+  1
+]
+[
+  'Salon',
+  '24',
+  [ 387, 72, 934 ],
+  false,
+  'F   /   Door · Terrace · Open',
+  1
+]
+[
+  'Entry',
+  '22',
+  [ 276, 72, 621 ],
+  false,
+  'F   /   Light · Entry · Turn off',
+  0
+]
+[
+  'Terrace',
+  '26',
+  [ 337, 72, 988 ],
+  false,
+  'F   /   Door · Terrace · Close',
+  0
+]
+[
+  'South WC',
+  '4',
+  [ 577, 72, 233 ],
+  false,
+  'F   /   Light · South WC · Turn off',
+  0
+]
+[
+  'Staff bath',
+  '17',
+  [ 663, 72, 423 ],
+  false,
+  'F   /   Door · Staff · Close',
+  0
+]
+[ 'Fly', 151.99999999999994, true ]
+[
+  'Staff bath',
+  '17',
+  [ 663, 72, 423 ],
+  false,
+  'F   /   Door · Staff · Close',
+  0
+]
+0
+1
+[
+  'Salon',
+  '24',
+  [ 388.56747967479674, 68, 930 ],
+  false,
+  'F   /   Door · Staff · Close',
+  0
+]
+[
+  'Salon',
+  '24',
+  [ 388.56747967479674, 68, 930 ],
+  false,
+  'F   /   Door · Staff · Close',
+  0
+]
+[
+  'Salon',
+  '24',
+  [ 388.94579945799455, 68, 930 ],
+  false,
+  'F   /   Door · Staff · Close',
+  0
+]
+[ 0, [] ]
+[ 'closed', 0, [] ]

@@ -1,0 +1,9 @@
+# Gate 1 · R7 independent architectural review
+
+**PASS for architectural fidelity.** The reviewed index.html SHA-256 is `acb02aa08cbf991d520299eec0f4ad57d88adf32893324c6bb73db64f9f66a40`. I found no unresolved architectural defect above minor severity.
+
+I compared the 10:21:09 overview, west, kitchen, spa and lift views in regression/audit-*.jpg with the original plan. The stepped exterior, four principal sleeping rooms, dressing room, service bedroom, wet rooms, core, two lift fronts and open social spaces retain the earlier arrangement. In particular, the revised toilet meshes preserve the two central spa compartments between showers and the three west bathroom layouts. The double vanity, service wing and recessed kitchen counters remain aligned. The low planted box along the terrace edge corresponds to the elongated object in the original.
+
+I checked that plan.png, model.json, geometry.js and regression/gate1.json are byte-identical to the R6 equivalents. The rendering changes retain the canonical wall and opening positions, with small frame depth adjustments. All 54 reference spans recompute correctly from the 27 bounds at the assumed 45 pixels per metre. No explicit dimensions are legible in the source, so relative deviation against the 1% limit is inapplicable. Vertical dimensions, door mechanisms and scale remain subject to the assumptions register.
+
+The regenerated offline Chrome trace reports a matching runtime model, 203 obstacles and 200,309 reachable grid positions with furniture installed and doors open. All 27 destinations, including two spa showers, and four additional shower probes remain connected. I reviewed this trace without rerunning Chrome. It establishes access within the collision model. The new low planter is drawn without a dedicated collision volume, so the trace does not establish physical clearance against its mesh. That detail concerns navigation and leaves the architectural decision unchanged.

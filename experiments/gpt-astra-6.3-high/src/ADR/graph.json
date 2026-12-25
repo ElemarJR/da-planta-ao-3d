@@ -1,0 +1,2083 @@
+{
+  "nodes": [
+    {
+      "id": "ADR-001",
+      "title": "Manter pixels da imagem e estimar 45 px por metro"
+    },
+    {
+      "id": "ADR-002",
+      "title": "Representar o primeiro traçado com 25 zonas e 30 aberturas"
+    },
+    {
+      "id": "ADR-003",
+      "title": "Delimitar núcleo fechado, terraço aberto e acessos revisados"
+    },
+    {
+      "id": "ADR-004",
+      "title": "Gerar um contrato JSON ortogonal em Python"
+    },
+    {
+      "id": "ADR-005",
+      "title": "Validar em projeções e máscaras antes do acabamento"
+    },
+    {
+      "id": "ADR-006",
+      "title": "Usar Three.js sobre WebGL 2 no Chrome"
+    },
+    {
+      "id": "ADR-007",
+      "title": "Fundir malhas estáticas por grupo e material"
+    },
+    {
+      "id": "ADR-008",
+      "title": "Construir móveis e equipamentos por famílias de malhas em JavaScript"
+    },
+    {
+      "id": "ADR-009",
+      "title": "Gerar os padrões da baseline exclusivamente em Canvas"
+    },
+    {
+      "id": "ADR-010",
+      "title": "Combinar fotos e normais locais com texturas geradas"
+    },
+    {
+      "id": "ADR-011",
+      "title": "Estender materiais físicos por substituições em GLSL"
+    },
+    {
+      "id": "ADR-012",
+      "title": "Combinar sol horário, hemisfério, PMREM e sombras em cache"
+    },
+    {
+      "id": "ADR-013",
+      "title": "Calcular um campo bidimensional de luz natural na partida"
+    },
+    {
+      "id": "ADR-014",
+      "title": "Vincular luminárias a zonas e somar contribuições analíticas"
+    },
+    {
+      "id": "ADR-015",
+      "title": "Amostrar profundidade opaca para oclusão em tela"
+    },
+    {
+      "id": "ADR-016",
+      "title": "Eleger apenas o refletor mais próximo na R6"
+    },
+    {
+      "id": "ADR-017",
+      "title": "Unir espelhos do spa e habilitar reflexões elegíveis sem recursão"
+    },
+    {
+      "id": "ADR-018",
+      "title": "Usar um panorama equiretangular na linha R4–R8"
+    },
+    {
+      "id": "ADR-019",
+      "title": "Compor baía, parque e torres em camadas diurnas e noturnas"
+    },
+    {
+      "id": "ADR-020",
+      "title": "Aplicar Residence, Film e Study à mesma cena"
+    },
+    {
+      "id": "ADR-021",
+      "title": "Expor cortes globais e teto separado sobre uma base"
+    },
+    {
+      "id": "ADR-022",
+      "title": "Compartilhar câmera em órbita, caminhada e voo"
+    },
+    {
+      "id": "ADR-023",
+      "title": "Resolver caminhada com disco e retângulos por eixo"
+    },
+    {
+      "id": "ADR-024",
+      "title": "Animar folhas e tecidos por escala e sincronizar o bloqueio da porta"
+    },
+    {
+      "id": "ADR-025",
+      "title": "Sobrepor raster, SVG e plano 3D no mesmo registro"
+    },
+    {
+      "id": "ADR-026",
+      "title": "Coordenar módulos mutáveis por um ciclo de quadro único"
+    },
+    {
+      "id": "ADR-027",
+      "title": "Dirigir 27 tomadas temporizadas na cena interativa"
+    },
+    {
+      "id": "ADR-028",
+      "title": "Oferecer resolução manual 1× ou 2× por eixo"
+    },
+    {
+      "id": "ADR-029",
+      "title": "Aguardar recursos gerenciados e aquecer poses antes de liberar a cena"
+    },
+    {
+      "id": "ADR-030",
+      "title": "Incorporar código e recursos em HTML único com esbuild"
+    },
+    {
+      "id": "ADR-031",
+      "title": "Testar o modelo implantado com busca, sondas e comandos reais"
+    },
+    {
+      "id": "ADR-032",
+      "title": "Medir percursos de 60 s por estilo com relógios separados"
+    },
+    {
+      "id": "ADR-033",
+      "title": "Acompanhar retenção após coleta e contar recursos em rotas repetidas"
+    },
+    {
+      "id": "ADR-034",
+      "title": "Submeter revisões a quatro avaliações sem herdar aprovação"
+    },
+    {
+      "id": "ADR-035",
+      "title": "Capturar a aplicação em galeria, filme amostrado e demonstração de controles"
+    },
+    {
+      "id": "ADR-036",
+      "title": "Registrar origens e distribuir o aviso do Three junto ao pacote"
+    },
+    {
+      "id": "ADR-037",
+      "title": "Disparar o aquecimento da R4 sem esperar a imagem assíncrona"
+    },
+    {
+      "id": "ADR-038",
+      "title": "Representar zonas por limites retangulares e poses ordenadas"
+    },
+    {
+      "id": "ADR-039",
+      "title": "Extrudar a casca no cliente com convenções verticais"
+    },
+    {
+      "id": "ADR-040",
+      "title": "Organizar interiores modernistas por materiais recorrentes e identidades de quartos"
+    },
+    {
+      "id": "ADR-041",
+      "title": "Sincronizar mobiliário visível, colisões e mapa de contato"
+    },
+    {
+      "id": "ADR-042",
+      "title": "Combinar mapas de contato do piso e sombras analíticas na mesa"
+    },
+    {
+      "id": "ADR-043",
+      "title": "Construir prédios procedurais ao redor da baseline"
+    },
+    {
+      "id": "ADR-044",
+      "title": "Transladar a caixa inteira durante o fechamento parcial inicial"
+    },
+    {
+      "id": "ADR-045",
+      "title": "Combinar painel DOM, lista por tipo e ação por proximidade"
+    },
+    {
+      "id": "ADR-046",
+      "title": "Elevar a câmera e retirar teto nas tomadas compactas de R8"
+    },
+    {
+      "id": "ADR-047",
+      "title": "Usar seções dirigidas com recorte e destino explícito"
+    },
+    {
+      "id": "ADR-048",
+      "title": "Expor controle de quadro e inspeção no cliente distribuído"
+    },
+    {
+      "id": "ADR-049",
+      "title": "Preservar versões em diretórios e retomar R8 para R10"
+    },
+    {
+      "id": "ADR-050",
+      "title": "Excluir a cobertura do grupo que projeta sombras na R12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "ADR-003",
+      "target": "ADR-002",
+      "type": "substitui",
+      "evidence": "documental",
+      "reason": "sucessão de política, sem inferir ensaio comparativo",
+      "anchors": [
+        "assumptions.md",
+        "architecture2.md",
+        "architecture3.md",
+        "architecture4.md",
+        "architecture-current.md",
+        "model.py:16-43",
+        "architecture1.md",
+        "architecture2.md"
+      ]
+    },
+    {
+      "source": "ADR-010",
+      "target": "ADR-009",
+      "type": "substitui",
+      "evidence": "documental",
+      "reason": "sucessão de política, sem inferir ensaio comparativo",
+      "anchors": [
+        "history/r4/atmosphere.js:1-14",
+        "atmosphere.js:1-15",
+        "scene.js:15-26",
+        "scene.js:148-154",
+        "assets.md",
+        "technical-current.md",
+        "visual-current.md",
+        "history/baseline/assets.md",
+        "history/baseline/scene.js:10-30",
+        "history/baseline/REPORT.md"
+      ]
+    },
+    {
+      "source": "ADR-017",
+      "target": "ADR-016",
+      "type": "substitui",
+      "evidence": "documental",
+      "reason": "sucessão de política, sem inferir ensaio comparativo",
+      "anchors": [
+        "mirrors.js:7-50",
+        "app.js:219",
+        "history/r7/technical-current.md",
+        "mirror-check.json",
+        "design.md",
+        "technical-current.md",
+        "history/r6/mirrors.js",
+        "history/r6/technical-current.md:40-44"
+      ]
+    },
+    {
+      "source": "ADR-019",
+      "target": "ADR-018",
+      "type": "substitui",
+      "evidence": "documental",
+      "reason": "sucessão de política, sem inferir ensaio comparativo",
+      "anchors": [
+        "assets.md",
+        "harbor.js:1-67",
+        "atmosphere.js:13-15",
+        "scene.js:731-735",
+        "app.js:219",
+        "REPORT.md",
+        "summary.md:178-190",
+        "visual-current.md",
+        "junction.html",
+        "lateral.json",
+        "history/r4/atmosphere.js:13-14",
+        "history/r8/scene.js:558-562",
+        "history/r8/atmosphere.js:13-14",
+        "history/r9/atmosphere.js:13-14",
+        "summary.md:178-182"
+      ]
+    },
+    {
+      "source": "ADR-029",
+      "target": "ADR-037",
+      "type": "substitui",
+      "evidence": "documental",
+      "reason": "sucessão de política, sem inferir ensaio comparativo",
+      "anchors": [
+        "app.js:211-217",
+        "history/r4/technical-current.md:16",
+        "switch-release.json",
+        "technical-current.md",
+        "performance-release.md",
+        "history/r4/app.js:166-178",
+        "history/r4/technical-current.md:16",
+        "history/r4/switch-release.json"
+      ]
+    },
+    {
+      "source": "ADR-018",
+      "target": "ADR-043",
+      "type": "substitui",
+      "evidence": "documental",
+      "reason": "sucessão de política, sem inferir ensaio comparativo",
+      "anchors": [
+        "history/r4/atmosphere.js:13-14",
+        "history/r8/scene.js:558-562",
+        "history/r8/atmosphere.js:13-14",
+        "history/r9/atmosphere.js:13-14",
+        "summary.md:178-182",
+        "history/baseline/scene.js:287-296",
+        "history/baseline/assets.md",
+        "history/baseline/REPORT.md"
+      ]
+    },
+    {
+      "source": "ADR-024",
+      "target": "ADR-044",
+      "type": "substitui",
+      "evidence": "documental",
+      "reason": "sucessão de política, sem inferir ensaio comparativo",
+      "anchors": [
+        "scene.js:192-209",
+        "app.js:137-146",
+        "geometry.js:14-19",
+        "ux1.md",
+        "technical-current.md",
+        "ux-current.md",
+        "ux1.md",
+        "history/baseline/technical.md",
+        "technical-check-initial.json"
+      ]
+    },
+    {
+      "source": "ADR-047",
+      "target": "ADR-046",
+      "type": "substitui",
+      "evidence": "documental",
+      "reason": "sucessão de política, sem inferir ensaio comparativo",
+      "anchors": [
+        "app.js:36-78",
+        "app.js:97-108",
+        "app.js:195-200",
+        "app.js:219",
+        "history/r10/ux-current.md",
+        "history/r11/ux-current.md",
+        "ux-current.md",
+        "design.md",
+        "history/r8/app.js:36-42",
+        "history/r8/app.js:59-65",
+        "history/r8/ux-current.md",
+        "history/r8/visual-current.md",
+        "REPORT.md"
+      ]
+    },
+    {
+      "source": "ADR-012",
+      "target": "ADR-050",
+      "type": "substitui",
+      "evidence": "documental",
+      "reason": "sucessão de política, sem inferir ensaio comparativo",
+      "anchors": [
+        "scene.js:704-740",
+        "app.js:28-35",
+        "app.js:137-146",
+        "history/r13/scene.js:628",
+        "REPORT.md",
+        "visual-current.md",
+        "technical-current.md",
+        "history/r12/scene.js:588",
+        "history/r12/visual-current.md",
+        "history/r13/scene.js:628",
+        "REPORT.md"
+      ]
+    },
+    {
+      "source": "ADR-001",
+      "target": "ADR-004",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "escala e eixos",
+      "anchors": [
+        "assumptions.md:1",
+        "PLAN.md:3",
+        "app.js:105",
+        "model.py:72-76",
+        "plan.png",
+        "architecture-current.md",
+        "PLAN.md:2-4",
+        "model.py:1-15",
+        "model.py:72-77",
+        "model.json",
+        "geometry.js:1-13",
+        "scene.js:162-181",
+        "app.js:110-125",
+        "architecture-current.md"
+      ]
+    },
+    {
+      "source": "ADR-001",
+      "target": "ADR-022",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "escala e eixos",
+      "anchors": [
+        "assumptions.md:1",
+        "PLAN.md:3",
+        "app.js:105",
+        "model.py:72-76",
+        "plan.png",
+        "architecture-current.md",
+        "PLAN.md:5",
+        "app.js:12-14",
+        "app.js:94-109",
+        "app.js:174-193",
+        "app.js:220-225",
+        "README.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-001",
+      "target": "ADR-025",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "escala e eixos",
+      "anchors": [
+        "assumptions.md:1",
+        "PLAN.md:3",
+        "app.js:105",
+        "model.py:72-76",
+        "plan.png",
+        "architecture-current.md",
+        "app.js:110-128",
+        "app.js:195-202",
+        "shell.html",
+        "README.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-003",
+      "target": "ADR-004",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "limites e segmentos",
+      "anchors": [
+        "assumptions.md",
+        "architecture2.md",
+        "architecture3.md",
+        "architecture4.md",
+        "architecture-current.md",
+        "model.py:16-43",
+        "PLAN.md:2-4",
+        "model.py:1-15",
+        "model.py:72-77",
+        "model.json",
+        "geometry.js:1-13",
+        "scene.js:162-181",
+        "app.js:110-125",
+        "architecture-current.md"
+      ]
+    },
+    {
+      "source": "ADR-004",
+      "target": "ADR-005",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "dados do modelo",
+      "anchors": [
+        "PLAN.md:2-4",
+        "model.py:1-15",
+        "model.py:72-77",
+        "model.json",
+        "geometry.js:1-13",
+        "scene.js:162-181",
+        "app.js:110-125",
+        "architecture-current.md",
+        "PLAN.md:3",
+        "model.py:77-87",
+        "sections.py",
+        "verify.py",
+        "route.mjs",
+        "architecture1.md",
+        "architecture2.md",
+        "architecture3.md",
+        "overlay.png"
+      ]
+    },
+    {
+      "source": "ADR-004",
+      "target": "ADR-013",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "dados do modelo",
+      "anchors": [
+        "PLAN.md:2-4",
+        "model.py:1-15",
+        "model.py:72-77",
+        "model.json",
+        "geometry.js:1-13",
+        "scene.js:162-181",
+        "app.js:110-125",
+        "architecture-current.md",
+        "daylight.js:1-37",
+        "scene.js:33-57",
+        "technical-current.md:7-9",
+        "visual-current.md"
+      ]
+    },
+    {
+      "source": "ADR-004",
+      "target": "ADR-023",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "dados do modelo",
+      "anchors": [
+        "PLAN.md:2-4",
+        "model.py:1-15",
+        "model.py:72-77",
+        "model.json",
+        "geometry.js:1-13",
+        "scene.js:162-181",
+        "app.js:110-125",
+        "architecture-current.md",
+        "geometry.js:6-19",
+        "scene.js:161",
+        "scene.js:437-440",
+        "app.js:187-193",
+        "architecture-current.md",
+        "history/r8/ux-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-004",
+      "target": "ADR-025",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "dados do modelo",
+      "anchors": [
+        "PLAN.md:2-4",
+        "model.py:1-15",
+        "model.py:72-77",
+        "model.json",
+        "geometry.js:1-13",
+        "scene.js:162-181",
+        "app.js:110-125",
+        "architecture-current.md",
+        "app.js:110-128",
+        "app.js:195-202",
+        "shell.html",
+        "README.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-004",
+      "target": "ADR-038",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "dados do modelo",
+      "anchors": [
+        "PLAN.md:2-4",
+        "model.py:1-15",
+        "model.py:72-77",
+        "model.json",
+        "geometry.js:1-13",
+        "scene.js:162-181",
+        "app.js:110-125",
+        "architecture-current.md",
+        "model.py:44-76",
+        "assumptions.md",
+        "app.js:112-119",
+        "app.js:148-154",
+        "fidelity.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-004",
+      "target": "ADR-039",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "dados do modelo",
+      "anchors": [
+        "PLAN.md:2-4",
+        "model.py:1-15",
+        "model.py:72-77",
+        "model.json",
+        "geometry.js:1-13",
+        "scene.js:162-181",
+        "app.js:110-125",
+        "architecture-current.md",
+        "assumptions.md",
+        "model.py:75",
+        "geometry.js:1-3",
+        "scene.js:162-209",
+        "architecture4.md"
+      ]
+    },
+    {
+      "source": "ADR-006",
+      "target": "ADR-007",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "interfaces gráficas ou contexto WebGL",
+      "anchors": [
+        "PLAN.md:1",
+        "package.json",
+        "package-lock.json",
+        "app.js:4-12",
+        "technical-current.md:1-9",
+        "benchmark.mjs:36-44",
+        "scene.js:143-161",
+        "scene.js:192-209",
+        "scene.js:704-708",
+        "PLAN.md:1",
+        "performance-release.md"
+      ]
+    },
+    {
+      "source": "ADR-006",
+      "target": "ADR-011",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "interfaces gráficas ou contexto WebGL",
+      "anchors": [
+        "PLAN.md:1",
+        "package.json",
+        "package-lock.json",
+        "app.js:4-12",
+        "technical-current.md:1-9",
+        "benchmark.mjs:36-44",
+        "scene.js:35-58",
+        "scene.js:119-141",
+        "scene.js:717-727",
+        "regression/initial-shader-error.txt",
+        "gate1-initial/architecture.md",
+        "technical-current.md",
+        "motion-water.json"
+      ]
+    },
+    {
+      "source": "ADR-006",
+      "target": "ADR-012",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "interfaces gráficas ou contexto WebGL",
+      "anchors": [
+        "PLAN.md:1",
+        "package.json",
+        "package-lock.json",
+        "app.js:4-12",
+        "technical-current.md:1-9",
+        "benchmark.mjs:36-44",
+        "scene.js:704-740",
+        "app.js:28-35",
+        "app.js:137-146",
+        "history/r13/scene.js:628",
+        "REPORT.md",
+        "visual-current.md",
+        "technical-current.md"
+      ]
+    },
+    {
+      "source": "ADR-006",
+      "target": "ADR-015",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "interfaces gráficas ou contexto WebGL",
+      "anchors": [
+        "PLAN.md:1",
+        "package.json",
+        "package-lock.json",
+        "app.js:4-12",
+        "technical-current.md:1-9",
+        "benchmark.mjs:36-44",
+        "atmosphere.js:16-61",
+        "app.js:219",
+        "scene.js:110",
+        "technical-current.md",
+        "design.md"
+      ]
+    },
+    {
+      "source": "ADR-006",
+      "target": "ADR-017",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "interfaces gráficas ou contexto WebGL",
+      "anchors": [
+        "PLAN.md:1",
+        "package.json",
+        "package-lock.json",
+        "app.js:4-12",
+        "technical-current.md:1-9",
+        "benchmark.mjs:36-44",
+        "mirrors.js:7-50",
+        "app.js:219",
+        "history/r7/technical-current.md",
+        "mirror-check.json",
+        "design.md",
+        "technical-current.md"
+      ]
+    },
+    {
+      "source": "ADR-006",
+      "target": "ADR-022",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "interfaces gráficas ou contexto WebGL",
+      "anchors": [
+        "PLAN.md:1",
+        "package.json",
+        "package-lock.json",
+        "app.js:4-12",
+        "technical-current.md:1-9",
+        "benchmark.mjs:36-44",
+        "PLAN.md:5",
+        "app.js:12-14",
+        "app.js:94-109",
+        "app.js:174-193",
+        "app.js:220-225",
+        "README.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-006",
+      "target": "ADR-032",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "interfaces gráficas ou contexto WebGL",
+      "anchors": [
+        "PLAN.md:1",
+        "package.json",
+        "package-lock.json",
+        "app.js:4-12",
+        "technical-current.md:1-9",
+        "benchmark.mjs:36-44",
+        "PLAN.md:6",
+        "benchmark.mjs:36-92",
+        "performance-release.md",
+        "timing-audit.json",
+        "technical-current.md",
+        "benchmark-release.json"
+      ]
+    },
+    {
+      "source": "ADR-007",
+      "target": "ADR-021",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "grupos de malhas",
+      "anchors": [
+        "scene.js:143-161",
+        "scene.js:192-209",
+        "scene.js:704-708",
+        "PLAN.md:1",
+        "performance-release.md",
+        "app.js:28-35",
+        "app.js:94-108",
+        "app.js:165-166",
+        "pedestal.js",
+        "scene.js:735",
+        "design.md",
+        "assumptions.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-007",
+      "target": "ADR-041",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "grupos de malhas",
+      "anchors": [
+        "scene.js:143-161",
+        "scene.js:192-209",
+        "scene.js:704-708",
+        "PLAN.md:1",
+        "performance-release.md",
+        "app.js:28-35",
+        "app.js:167",
+        "scene.js:161",
+        "scene.js:360-362",
+        "geometry.js:15-18",
+        "technical-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-008",
+      "target": "ADR-023",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "cadastro por solid",
+      "anchors": [
+        "assets.md",
+        "scene.js:211-255",
+        "scene.js:363-435",
+        "scene.js:517-556",
+        "visual-current.md",
+        "architecture-current.md",
+        "geometry.js:6-19",
+        "scene.js:161",
+        "scene.js:437-440",
+        "app.js:187-193",
+        "architecture-current.md",
+        "history/r8/ux-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-008",
+      "target": "ADR-042",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "cadastro por solid",
+      "anchors": [
+        "assets.md",
+        "scene.js:211-255",
+        "scene.js:363-435",
+        "scene.js:517-556",
+        "visual-current.md",
+        "architecture-current.md",
+        "scene.js:27-31",
+        "scene.js:104-131",
+        "scene.js:161",
+        "scene.js:360-362",
+        "design.md",
+        "technical-current.md"
+      ]
+    },
+    {
+      "source": "ADR-010",
+      "target": "ADR-011",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "texturas de superfície",
+      "anchors": [
+        "history/r4/atmosphere.js:1-14",
+        "atmosphere.js:1-15",
+        "scene.js:15-26",
+        "scene.js:148-154",
+        "assets.md",
+        "technical-current.md",
+        "visual-current.md",
+        "scene.js:35-58",
+        "scene.js:119-141",
+        "scene.js:717-727",
+        "regression/initial-shader-error.txt",
+        "gate1-initial/architecture.md",
+        "technical-current.md",
+        "motion-water.json"
+      ]
+    },
+    {
+      "source": "ADR-010",
+      "target": "ADR-020",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "texturas de superfície",
+      "anchors": [
+        "history/r4/atmosphere.js:1-14",
+        "atmosphere.js:1-15",
+        "scene.js:15-26",
+        "scene.js:148-154",
+        "assets.md",
+        "technical-current.md",
+        "visual-current.md",
+        "design.md",
+        "app.js:20-28",
+        "scene.js:717-740",
+        "ux-current.md",
+        "visual-current.md",
+        "history/r15/visual-current.md"
+      ]
+    },
+    {
+      "source": "ADR-011",
+      "target": "ADR-013",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "integração dos cálculos no material",
+      "anchors": [
+        "scene.js:35-58",
+        "scene.js:119-141",
+        "scene.js:717-727",
+        "regression/initial-shader-error.txt",
+        "gate1-initial/architecture.md",
+        "technical-current.md",
+        "motion-water.json",
+        "daylight.js:1-37",
+        "scene.js:33-57",
+        "technical-current.md:7-9",
+        "visual-current.md"
+      ]
+    },
+    {
+      "source": "ADR-011",
+      "target": "ADR-014",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "integração dos cálculos no material",
+      "anchors": [
+        "scene.js:35-58",
+        "scene.js:119-141",
+        "scene.js:717-727",
+        "regression/initial-shader-error.txt",
+        "gate1-initial/architecture.md",
+        "technical-current.md",
+        "motion-water.json",
+        "scene.js:58-103",
+        "scene.js:686-703",
+        "scene.js:738-740",
+        "app.js:129-136",
+        "technical-check-release.json",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-011",
+      "target": "ADR-015",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "integração dos cálculos no material",
+      "anchors": [
+        "scene.js:35-58",
+        "scene.js:119-141",
+        "scene.js:717-727",
+        "regression/initial-shader-error.txt",
+        "gate1-initial/architecture.md",
+        "technical-current.md",
+        "motion-water.json",
+        "atmosphere.js:16-61",
+        "app.js:219",
+        "scene.js:110",
+        "technical-current.md",
+        "design.md"
+      ]
+    },
+    {
+      "source": "ADR-011",
+      "target": "ADR-042",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "integração dos cálculos no material",
+      "anchors": [
+        "scene.js:35-58",
+        "scene.js:119-141",
+        "scene.js:717-727",
+        "regression/initial-shader-error.txt",
+        "gate1-initial/architecture.md",
+        "technical-current.md",
+        "motion-water.json",
+        "scene.js:27-31",
+        "scene.js:104-131",
+        "scene.js:161",
+        "scene.js:360-362",
+        "design.md",
+        "technical-current.md"
+      ]
+    },
+    {
+      "source": "ADR-012",
+      "target": "ADR-020",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "parâmetros de luz e atmosfera",
+      "anchors": [
+        "scene.js:704-740",
+        "app.js:28-35",
+        "app.js:137-146",
+        "history/r13/scene.js:628",
+        "REPORT.md",
+        "visual-current.md",
+        "technical-current.md",
+        "design.md",
+        "app.js:20-28",
+        "scene.js:717-740",
+        "ux-current.md",
+        "visual-current.md",
+        "history/r15/visual-current.md"
+      ]
+    },
+    {
+      "source": "ADR-015",
+      "target": "ADR-017",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "sinalizador de passagem refletida",
+      "anchors": [
+        "atmosphere.js:16-61",
+        "app.js:219",
+        "scene.js:110",
+        "technical-current.md",
+        "design.md",
+        "mirrors.js:7-50",
+        "app.js:219",
+        "history/r7/technical-current.md",
+        "mirror-check.json",
+        "design.md",
+        "technical-current.md"
+      ]
+    },
+    {
+      "source": "ADR-019",
+      "target": "ADR-020",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "visibilidade e tratamento da cidade",
+      "anchors": [
+        "assets.md",
+        "harbor.js:1-67",
+        "atmosphere.js:13-15",
+        "scene.js:731-735",
+        "app.js:219",
+        "REPORT.md",
+        "summary.md:178-190",
+        "visual-current.md",
+        "junction.html",
+        "lateral.json",
+        "design.md",
+        "app.js:20-28",
+        "scene.js:717-740",
+        "ux-current.md",
+        "visual-current.md",
+        "history/r15/visual-current.md"
+      ]
+    },
+    {
+      "source": "ADR-020",
+      "target": "ADR-029",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "ativação antecipada dos estilos",
+      "anchors": [
+        "design.md",
+        "app.js:20-28",
+        "scene.js:717-740",
+        "ux-current.md",
+        "visual-current.md",
+        "history/r15/visual-current.md",
+        "app.js:211-217",
+        "history/r4/technical-current.md:16",
+        "switch-release.json",
+        "technical-current.md",
+        "performance-release.md"
+      ]
+    },
+    {
+      "source": "ADR-022",
+      "target": "ADR-027",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "câmera e projeção",
+      "anchors": [
+        "PLAN.md:5",
+        "app.js:12-14",
+        "app.js:94-109",
+        "app.js:174-193",
+        "app.js:220-225",
+        "README.md",
+        "ux-current.md",
+        "app.js:37-93",
+        "app.js:147-161",
+        "app.js:220-225",
+        "technical-current.md",
+        "visual-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-022",
+      "target": "ADR-047",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "câmera e projeção",
+      "anchors": [
+        "PLAN.md:5",
+        "app.js:12-14",
+        "app.js:94-109",
+        "app.js:174-193",
+        "app.js:220-225",
+        "README.md",
+        "ux-current.md",
+        "app.js:36-78",
+        "app.js:97-108",
+        "app.js:195-200",
+        "app.js:219",
+        "history/r10/ux-current.md",
+        "history/r11/ux-current.md",
+        "ux-current.md",
+        "design.md"
+      ]
+    },
+    {
+      "source": "ADR-023",
+      "target": "ADR-024",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "predicado e estado de colisão",
+      "anchors": [
+        "geometry.js:6-19",
+        "scene.js:161",
+        "scene.js:437-440",
+        "app.js:187-193",
+        "architecture-current.md",
+        "history/r8/ux-current.md",
+        "ux-current.md",
+        "scene.js:192-209",
+        "app.js:137-146",
+        "geometry.js:14-19",
+        "ux1.md",
+        "technical-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-023",
+      "target": "ADR-027",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "predicado e estado de colisão",
+      "anchors": [
+        "geometry.js:6-19",
+        "scene.js:161",
+        "scene.js:437-440",
+        "app.js:187-193",
+        "architecture-current.md",
+        "history/r8/ux-current.md",
+        "ux-current.md",
+        "app.js:37-93",
+        "app.js:147-161",
+        "app.js:220-225",
+        "technical-current.md",
+        "visual-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-023",
+      "target": "ADR-031",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "predicado e estado de colisão",
+      "anchors": [
+        "geometry.js:6-19",
+        "scene.js:161",
+        "scene.js:437-440",
+        "app.js:187-193",
+        "architecture-current.md",
+        "history/r8/ux-current.md",
+        "ux-current.md",
+        "PLAN.md:3-6",
+        "cycle.sh",
+        "gate1.cjs",
+        "ux.cjs",
+        "architecture3.md",
+        "architecture-current.md",
+        "ux-current.md",
+        "regression/gate1.json"
+      ]
+    },
+    {
+      "source": "ADR-023",
+      "target": "ADR-041",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "predicado e estado de colisão",
+      "anchors": [
+        "geometry.js:6-19",
+        "scene.js:161",
+        "scene.js:437-440",
+        "app.js:187-193",
+        "architecture-current.md",
+        "history/r8/ux-current.md",
+        "ux-current.md",
+        "app.js:28-35",
+        "app.js:167",
+        "scene.js:161",
+        "scene.js:360-362",
+        "geometry.js:15-18",
+        "technical-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-024",
+      "target": "ADR-031",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "testes de porta",
+      "anchors": [
+        "scene.js:192-209",
+        "app.js:137-146",
+        "geometry.js:14-19",
+        "ux1.md",
+        "technical-current.md",
+        "ux-current.md",
+        "PLAN.md:3-6",
+        "cycle.sh",
+        "gate1.cjs",
+        "ux.cjs",
+        "architecture3.md",
+        "architecture-current.md",
+        "ux-current.md",
+        "regression/gate1.json"
+      ]
+    },
+    {
+      "source": "ADR-026",
+      "target": "ADR-020",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "coordenação pelo cliente",
+      "anchors": [
+        "app.js:1-27",
+        "app.js:218-227",
+        "scene.js:12-15",
+        "scene.js:143-161",
+        "scene.js:704-708",
+        "geometry.js:1-13",
+        "regression/final.json",
+        "ux-current.md",
+        "design.md",
+        "app.js:20-28",
+        "scene.js:717-740",
+        "ux-current.md",
+        "visual-current.md",
+        "history/r15/visual-current.md"
+      ]
+    },
+    {
+      "source": "ADR-026",
+      "target": "ADR-022",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "coordenação pelo cliente",
+      "anchors": [
+        "app.js:1-27",
+        "app.js:218-227",
+        "scene.js:12-15",
+        "scene.js:143-161",
+        "scene.js:704-708",
+        "geometry.js:1-13",
+        "regression/final.json",
+        "ux-current.md",
+        "PLAN.md:5",
+        "app.js:12-14",
+        "app.js:94-109",
+        "app.js:174-193",
+        "app.js:220-225",
+        "README.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-026",
+      "target": "ADR-024",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "coordenação pelo cliente",
+      "anchors": [
+        "app.js:1-27",
+        "app.js:218-227",
+        "scene.js:12-15",
+        "scene.js:143-161",
+        "scene.js:704-708",
+        "geometry.js:1-13",
+        "regression/final.json",
+        "ux-current.md",
+        "scene.js:192-209",
+        "app.js:137-146",
+        "geometry.js:14-19",
+        "ux1.md",
+        "technical-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-026",
+      "target": "ADR-027",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "coordenação pelo cliente",
+      "anchors": [
+        "app.js:1-27",
+        "app.js:218-227",
+        "scene.js:12-15",
+        "scene.js:143-161",
+        "scene.js:704-708",
+        "geometry.js:1-13",
+        "regression/final.json",
+        "ux-current.md",
+        "app.js:37-93",
+        "app.js:147-161",
+        "app.js:220-225",
+        "technical-current.md",
+        "visual-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-026",
+      "target": "ADR-028",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "coordenação pelo cliente",
+      "anchors": [
+        "app.js:1-27",
+        "app.js:218-227",
+        "scene.js:12-15",
+        "scene.js:143-161",
+        "scene.js:704-708",
+        "geometry.js:1-13",
+        "regression/final.json",
+        "ux-current.md",
+        "app.js:9-19",
+        "app.js:168",
+        "regression/quality.txt",
+        "technical-current.md",
+        "performance-release.md"
+      ]
+    },
+    {
+      "source": "ADR-026",
+      "target": "ADR-045",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "coordenação pelo cliente",
+      "anchors": [
+        "app.js:1-27",
+        "app.js:218-227",
+        "scene.js:12-15",
+        "scene.js:143-161",
+        "scene.js:704-708",
+        "geometry.js:1-13",
+        "regression/final.json",
+        "ux-current.md",
+        "shell.html",
+        "app.js:129-136",
+        "app.js:162-181",
+        "app.js:203-210",
+        "ux1.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-026",
+      "target": "ADR-048",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "coordenação pelo cliente",
+      "anchors": [
+        "app.js:1-27",
+        "app.js:218-227",
+        "scene.js:12-15",
+        "scene.js:143-161",
+        "scene.js:704-708",
+        "geometry.js:1-13",
+        "regression/final.json",
+        "ux-current.md",
+        "app.js:11",
+        "app.js:218-227",
+        "gate1.cjs:7-10",
+        "capture.mjs",
+        "benchmark.mjs:36-45",
+        "technical-current.md"
+      ]
+    },
+    {
+      "source": "ADR-027",
+      "target": "ADR-032",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "função de tomada",
+      "anchors": [
+        "app.js:37-93",
+        "app.js:147-161",
+        "app.js:220-225",
+        "technical-current.md",
+        "visual-current.md",
+        "ux-current.md",
+        "PLAN.md:6",
+        "benchmark.mjs:36-92",
+        "performance-release.md",
+        "timing-audit.json",
+        "technical-current.md",
+        "benchmark-release.json"
+      ]
+    },
+    {
+      "source": "ADR-027",
+      "target": "ADR-035",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "função de tomada",
+      "anchors": [
+        "app.js:37-93",
+        "app.js:147-161",
+        "app.js:220-225",
+        "technical-current.md",
+        "visual-current.md",
+        "ux-current.md",
+        "PLAN.md:1",
+        "capture.mjs",
+        "film.sh",
+        "demo.mjs",
+        "video-check.txt",
+        "REPORT.md:79-81",
+        "technical-current.md",
+        "visual-current.md"
+      ]
+    },
+    {
+      "source": "ADR-027",
+      "target": "ADR-047",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "função de tomada",
+      "anchors": [
+        "app.js:37-93",
+        "app.js:147-161",
+        "app.js:220-225",
+        "technical-current.md",
+        "visual-current.md",
+        "ux-current.md",
+        "app.js:36-78",
+        "app.js:97-108",
+        "app.js:195-200",
+        "app.js:219",
+        "history/r10/ux-current.md",
+        "history/r11/ux-current.md",
+        "ux-current.md",
+        "design.md"
+      ]
+    },
+    {
+      "source": "ADR-028",
+      "target": "ADR-015",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "dimensões do alvo",
+      "anchors": [
+        "app.js:9-19",
+        "app.js:168",
+        "regression/quality.txt",
+        "technical-current.md",
+        "performance-release.md",
+        "atmosphere.js:16-61",
+        "app.js:219",
+        "scene.js:110",
+        "technical-current.md",
+        "design.md"
+      ]
+    },
+    {
+      "source": "ADR-030",
+      "target": "ADR-031",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "artefato local testado ou inventariado",
+      "anchors": [
+        "PLAN.md:1",
+        "build.mjs:1-4",
+        "package-lock.json",
+        "index.html",
+        "Forma-offline.zip",
+        "technical-current.md",
+        "embedded.json",
+        "REPORT.md",
+        "PLAN.md:3-6",
+        "cycle.sh",
+        "gate1.cjs",
+        "ux.cjs",
+        "architecture3.md",
+        "architecture-current.md",
+        "ux-current.md",
+        "regression/gate1.json"
+      ]
+    },
+    {
+      "source": "ADR-030",
+      "target": "ADR-032",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "artefato local testado ou inventariado",
+      "anchors": [
+        "PLAN.md:1",
+        "build.mjs:1-4",
+        "package-lock.json",
+        "index.html",
+        "Forma-offline.zip",
+        "technical-current.md",
+        "embedded.json",
+        "REPORT.md",
+        "PLAN.md:6",
+        "benchmark.mjs:36-92",
+        "performance-release.md",
+        "timing-audit.json",
+        "technical-current.md",
+        "benchmark-release.json"
+      ]
+    },
+    {
+      "source": "ADR-030",
+      "target": "ADR-035",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "artefato local testado ou inventariado",
+      "anchors": [
+        "PLAN.md:1",
+        "build.mjs:1-4",
+        "package-lock.json",
+        "index.html",
+        "Forma-offline.zip",
+        "technical-current.md",
+        "embedded.json",
+        "REPORT.md",
+        "PLAN.md:1",
+        "capture.mjs",
+        "film.sh",
+        "demo.mjs",
+        "video-check.txt",
+        "REPORT.md:79-81",
+        "technical-current.md",
+        "visual-current.md"
+      ]
+    },
+    {
+      "source": "ADR-030",
+      "target": "ADR-036",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "artefato local testado ou inventariado",
+      "anchors": [
+        "PLAN.md:1",
+        "build.mjs:1-4",
+        "package-lock.json",
+        "index.html",
+        "Forma-offline.zip",
+        "technical-current.md",
+        "embedded.json",
+        "REPORT.md",
+        "assets.md",
+        "THREE-LICENSE",
+        "package-lock.json",
+        "Forma-offline.zip",
+        "embedded.json"
+      ]
+    },
+    {
+      "source": "ADR-031",
+      "target": "ADR-034",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "evidência de regressão",
+      "anchors": [
+        "PLAN.md:3-6",
+        "cycle.sh",
+        "gate1.cjs",
+        "ux.cjs",
+        "architecture3.md",
+        "architecture-current.md",
+        "ux-current.md",
+        "regression/gate1.json",
+        "PLAN.md:2-7",
+        "REPORT.md",
+        "cycle.sh",
+        "history/r15/visual-current.md",
+        "visual-current.md",
+        "technical-current.md",
+        "gate1-initial/architecture.md"
+      ]
+    },
+    {
+      "source": "ADR-032",
+      "target": "ADR-033",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "séries de memória",
+      "anchors": [
+        "PLAN.md:6",
+        "benchmark.mjs:36-92",
+        "performance-release.md",
+        "timing-audit.json",
+        "technical-current.md",
+        "benchmark-release.json",
+        "benchmark.mjs:70-92",
+        "check-retention.mjs",
+        "retention.json",
+        "technical-current.md",
+        "performance-release.md"
+      ]
+    },
+    {
+      "source": "ADR-035",
+      "target": "ADR-034",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "revisão visual por amostras",
+      "anchors": [
+        "PLAN.md:1",
+        "capture.mjs",
+        "film.sh",
+        "demo.mjs",
+        "video-check.txt",
+        "REPORT.md:79-81",
+        "technical-current.md",
+        "visual-current.md",
+        "PLAN.md:2-7",
+        "REPORT.md",
+        "cycle.sh",
+        "history/r15/visual-current.md",
+        "visual-current.md",
+        "technical-current.md",
+        "gate1-initial/architecture.md"
+      ]
+    },
+    {
+      "source": "ADR-038",
+      "target": "ADR-014",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "índices e limites",
+      "anchors": [
+        "model.py:44-76",
+        "assumptions.md",
+        "app.js:112-119",
+        "app.js:148-154",
+        "fidelity.md",
+        "ux-current.md",
+        "scene.js:58-103",
+        "scene.js:686-703",
+        "scene.js:738-740",
+        "app.js:129-136",
+        "technical-check-release.json",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-038",
+      "target": "ADR-025",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "índices e limites",
+      "anchors": [
+        "model.py:44-76",
+        "assumptions.md",
+        "app.js:112-119",
+        "app.js:148-154",
+        "fidelity.md",
+        "ux-current.md",
+        "app.js:110-128",
+        "app.js:195-202",
+        "shell.html",
+        "README.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-038",
+      "target": "ADR-027",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "índices e limites",
+      "anchors": [
+        "model.py:44-76",
+        "assumptions.md",
+        "app.js:112-119",
+        "app.js:148-154",
+        "fidelity.md",
+        "ux-current.md",
+        "app.js:37-93",
+        "app.js:147-161",
+        "app.js:220-225",
+        "technical-current.md",
+        "visual-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-039",
+      "target": "ADR-007",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "formação da casca e grupos",
+      "anchors": [
+        "assumptions.md",
+        "model.py:75",
+        "geometry.js:1-3",
+        "scene.js:162-209",
+        "architecture4.md",
+        "scene.js:143-161",
+        "scene.js:192-209",
+        "scene.js:704-708",
+        "PLAN.md:1",
+        "performance-release.md"
+      ]
+    },
+    {
+      "source": "ADR-039",
+      "target": "ADR-024",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "formação da casca e grupos",
+      "anchors": [
+        "assumptions.md",
+        "model.py:75",
+        "geometry.js:1-3",
+        "scene.js:162-209",
+        "architecture4.md",
+        "scene.js:192-209",
+        "app.js:137-146",
+        "geometry.js:14-19",
+        "ux1.md",
+        "technical-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-041",
+      "target": "ADR-042",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "máscara dependente da configuração",
+      "anchors": [
+        "app.js:28-35",
+        "app.js:167",
+        "scene.js:161",
+        "scene.js:360-362",
+        "geometry.js:15-18",
+        "technical-current.md",
+        "ux-current.md",
+        "scene.js:27-31",
+        "scene.js:104-131",
+        "scene.js:161",
+        "scene.js:360-362",
+        "design.md",
+        "technical-current.md"
+      ]
+    },
+    {
+      "source": "ADR-048",
+      "target": "ADR-031",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "controle e inspeção no navegador",
+      "anchors": [
+        "app.js:11",
+        "app.js:218-227",
+        "gate1.cjs:7-10",
+        "capture.mjs",
+        "benchmark.mjs:36-45",
+        "technical-current.md",
+        "PLAN.md:3-6",
+        "cycle.sh",
+        "gate1.cjs",
+        "ux.cjs",
+        "architecture3.md",
+        "architecture-current.md",
+        "ux-current.md",
+        "regression/gate1.json"
+      ]
+    },
+    {
+      "source": "ADR-048",
+      "target": "ADR-032",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "controle e inspeção no navegador",
+      "anchors": [
+        "app.js:11",
+        "app.js:218-227",
+        "gate1.cjs:7-10",
+        "capture.mjs",
+        "benchmark.mjs:36-45",
+        "technical-current.md",
+        "PLAN.md:6",
+        "benchmark.mjs:36-92",
+        "performance-release.md",
+        "timing-audit.json",
+        "technical-current.md",
+        "benchmark-release.json"
+      ]
+    },
+    {
+      "source": "ADR-048",
+      "target": "ADR-033",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "controle e inspeção no navegador",
+      "anchors": [
+        "app.js:11",
+        "app.js:218-227",
+        "gate1.cjs:7-10",
+        "capture.mjs",
+        "benchmark.mjs:36-45",
+        "technical-current.md",
+        "benchmark.mjs:70-92",
+        "check-retention.mjs",
+        "retention.json",
+        "technical-current.md",
+        "performance-release.md"
+      ]
+    },
+    {
+      "source": "ADR-048",
+      "target": "ADR-035",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "controle e inspeção no navegador",
+      "anchors": [
+        "app.js:11",
+        "app.js:218-227",
+        "gate1.cjs:7-10",
+        "capture.mjs",
+        "benchmark.mjs:36-45",
+        "technical-current.md",
+        "PLAN.md:1",
+        "capture.mjs",
+        "film.sh",
+        "demo.mjs",
+        "video-check.txt",
+        "REPORT.md:79-81",
+        "technical-current.md",
+        "visual-current.md"
+      ]
+    },
+    {
+      "source": "ADR-049",
+      "target": "ADR-034",
+      "type": "viabiliza",
+      "evidence": "direta",
+      "reason": "arquivos das rodadas",
+      "anchors": [
+        "REPORT.md",
+        "summary.md:178-182",
+        "../work/r10patch.py:1-10",
+        "../work/publish.sh:1-10",
+        "verify-release.py",
+        "history/r8/app.js",
+        "history/r9/app.js",
+        "history/r10/app.js",
+        "PLAN.md:2-7",
+        "REPORT.md",
+        "cycle.sh",
+        "history/r15/visual-current.md",
+        "visual-current.md",
+        "technical-current.md",
+        "gate1-initial/architecture.md"
+      ]
+    },
+    {
+      "source": "ADR-040",
+      "target": "ADR-008",
+      "type": "condiciona",
+      "evidence": "inferida",
+      "reason": "linguagem orienta famílias",
+      "anchors": [
+        "design.md",
+        "history/r8/visual-current.md",
+        "REPORT.md",
+        "scene.js:400-435",
+        "visual-current.md",
+        "assets.md",
+        "scene.js:211-255",
+        "scene.js:363-435",
+        "scene.js:517-556",
+        "visual-current.md",
+        "architecture-current.md"
+      ]
+    },
+    {
+      "source": "ADR-036",
+      "target": "ADR-030",
+      "type": "condiciona",
+      "evidence": "inferida",
+      "reason": "procedência limita redistribuição",
+      "anchors": [
+        "assets.md",
+        "THREE-LICENSE",
+        "package-lock.json",
+        "Forma-offline.zip",
+        "embedded.json",
+        "PLAN.md:1",
+        "build.mjs:1-4",
+        "package-lock.json",
+        "index.html",
+        "Forma-offline.zip",
+        "technical-current.md",
+        "embedded.json",
+        "REPORT.md"
+      ]
+    },
+    {
+      "source": "ADR-001",
+      "target": "ADR-023",
+      "type": "condiciona",
+      "evidence": "inferida",
+      "reason": "escala altera raio físico",
+      "anchors": [
+        "assumptions.md:1",
+        "PLAN.md:3",
+        "app.js:105",
+        "model.py:72-76",
+        "plan.png",
+        "architecture-current.md",
+        "geometry.js:6-19",
+        "scene.js:161",
+        "scene.js:437-440",
+        "app.js:187-193",
+        "architecture-current.md",
+        "history/r8/ux-current.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-039",
+      "target": "ADR-004",
+      "type": "entra em tensão com",
+      "evidence": "inferida",
+      "reason": "regras verticais fora do JSON",
+      "anchors": [
+        "assumptions.md",
+        "model.py:75",
+        "geometry.js:1-3",
+        "scene.js:162-209",
+        "architecture4.md",
+        "PLAN.md:2-4",
+        "model.py:1-15",
+        "model.py:72-77",
+        "model.json",
+        "geometry.js:1-13",
+        "scene.js:162-181",
+        "app.js:110-125",
+        "architecture-current.md"
+      ]
+    },
+    {
+      "source": "ADR-014",
+      "target": "ADR-045",
+      "type": "entra em tensão com",
+      "evidence": "inferida",
+      "reason": "controle por zona limita individualização",
+      "anchors": [
+        "scene.js:58-103",
+        "scene.js:686-703",
+        "scene.js:738-740",
+        "app.js:129-136",
+        "technical-check-release.json",
+        "ux-current.md",
+        "shell.html",
+        "app.js:129-136",
+        "app.js:162-181",
+        "app.js:203-210",
+        "ux1.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-047",
+      "target": "ADR-022",
+      "type": "entra em tensão com",
+      "evidence": "inferida",
+      "reason": "recorte dirigido não corresponde ao passeio comum",
+      "anchors": [
+        "app.js:36-78",
+        "app.js:97-108",
+        "app.js:195-200",
+        "app.js:219",
+        "history/r10/ux-current.md",
+        "history/r11/ux-current.md",
+        "ux-current.md",
+        "design.md",
+        "PLAN.md:5",
+        "app.js:12-14",
+        "app.js:94-109",
+        "app.js:174-193",
+        "app.js:220-225",
+        "README.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-019",
+      "target": "ADR-022",
+      "type": "entra em tensão com",
+      "evidence": "inferida",
+      "reason": "paralaxe limitada em voo",
+      "anchors": [
+        "assets.md",
+        "harbor.js:1-67",
+        "atmosphere.js:13-15",
+        "scene.js:731-735",
+        "app.js:219",
+        "REPORT.md",
+        "summary.md:178-190",
+        "visual-current.md",
+        "junction.html",
+        "lateral.json",
+        "PLAN.md:5",
+        "app.js:12-14",
+        "app.js:94-109",
+        "app.js:174-193",
+        "app.js:220-225",
+        "README.md",
+        "ux-current.md"
+      ]
+    },
+    {
+      "source": "ADR-029",
+      "target": "ADR-030",
+      "type": "entra em tensão com",
+      "evidence": "inferida",
+      "reason": "prontidão após decodificação",
+      "anchors": [
+        "app.js:211-217",
+        "history/r4/technical-current.md:16",
+        "switch-release.json",
+        "technical-current.md",
+        "performance-release.md",
+        "PLAN.md:1",
+        "build.mjs:1-4",
+        "package-lock.json",
+        "index.html",
+        "Forma-offline.zip",
+        "technical-current.md",
+        "embedded.json",
+        "REPORT.md"
+      ]
+    },
+    {
+      "source": "ADR-028",
+      "target": "ADR-032",
+      "type": "entra em tensão com",
+      "evidence": "inferida",
+      "reason": "medição padrão não cobre 2×",
+      "anchors": [
+        "app.js:9-19",
+        "app.js:168",
+        "regression/quality.txt",
+        "technical-current.md",
+        "performance-release.md",
+        "PLAN.md:6",
+        "benchmark.mjs:36-92",
+        "performance-release.md",
+        "timing-audit.json",
+        "technical-current.md",
+        "benchmark-release.json"
+      ]
+    },
+    {
+      "source": "ADR-005",
+      "target": "ADR-031",
+      "type": "condiciona",
+      "evidence": "inferida",
+      "reason": "duas etapas de alcance",
+      "anchors": [
+        "PLAN.md:3",
+        "model.py:77-87",
+        "sections.py",
+        "verify.py",
+        "route.mjs",
+        "architecture1.md",
+        "architecture2.md",
+        "architecture3.md",
+        "overlay.png",
+        "PLAN.md:3-6",
+        "cycle.sh",
+        "gate1.cjs",
+        "ux.cjs",
+        "architecture3.md",
+        "architecture-current.md",
+        "ux-current.md",
+        "regression/gate1.json"
+      ]
+    }
+  ]
+}

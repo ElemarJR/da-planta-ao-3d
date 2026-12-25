@@ -1,0 +1,2 @@
+1440 passed all 6 views in day, night and comparison
+390 passed all 6 views in day, night and comparison

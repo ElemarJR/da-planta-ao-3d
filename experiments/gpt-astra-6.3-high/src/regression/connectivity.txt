@@ -1,0 +1,98 @@
+{
+  staffShower: true,
+  modelMatches: true,
+  showers: [ true, true, true ],
+  chrome: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36',
+  open: true,
+  obstacles: 206,
+  reached: 196670,
+  rooms: [
+    { name: 'Primary', x: 247, z: 145, reachable: true, pixels: 13660 },
+    { name: 'Dressing', x: 453, z: 236, reachable: true, pixels: 8235 },
+    { name: 'Spa', x: 534, z: 228, reachable: true, pixels: 4463 },
+    { name: 'North WC', x: 577, z: 191, reachable: true, pixels: 336 },
+    { name: 'South WC', x: 577, z: 233, reachable: true, pixels: 357 },
+    {
+      name: 'Rain shower',
+      x: 579,
+      z: 154,
+      reachable: true,
+      pixels: 941
+    },
+    {
+      name: 'Hand shower',
+      x: 579,
+      z: 271,
+      reachable: true,
+      pixels: 933
+    },
+    {
+      name: 'Oak suite',
+      x: 164,
+      z: 286,
+      reachable: true,
+      pixels: 7523
+    },
+    { name: 'Oak bath', x: 126, z: 359, reachable: true, pixels: 1643 },
+    {
+      name: 'Sage suite',
+      x: 157,
+      z: 462,
+      reachable: true,
+      pixels: 6046
+    },
+    {
+      name: 'Sage bath',
+      x: 125,
+      z: 393,
+      reachable: true,
+      pixels: 1414
+    },
+    {
+      name: 'Indigo suite',
+      x: 163,
+      z: 656,
+      reachable: true,
+      pixels: 5398
+    },
+    {
+      name: 'Indigo bath',
+      x: 123,
+      z: 613,
+      reachable: true,
+      pixels: 1519
+    },
+    { name: 'Gallery', x: 226, z: 705, reachable: true, pixels: 12442 },
+    { name: 'Laundry', x: 277, z: 338, reachable: true, pixels: 3482 },
+    { name: 'Scullery', x: 589, z: 339, reachable: true, pixels: 7416 },
+    { name: 'Staff', x: 630, z: 431, reachable: true, pixels: 2158 },
+    {
+      name: 'Staff bath',
+      x: 663,
+      z: 423,
+      reachable: true,
+      pixels: 856
+    },
+    {
+      name: 'Service hall',
+      x: 544,
+      z: 448,
+      reachable: true,
+      pixels: 3761
+    },
+    { name: 'Kitchen', x: 543, z: 514, reachable: true, pixels: 14143 },
+    {
+      name: 'Breakfast',
+      x: 513,
+      z: 720,
+      reachable: true,
+      pixels: 16892
+    },
+    { name: 'Dining', x: 510, z: 884, reachable: true, pixels: 13902 },
+    { name: 'Entry', x: 276, z: 621, reachable: true, pixels: 4935 },
+    { name: 'Powder', x: 271, z: 740, reachable: true, pixels: 815 },
+    { name: 'Salon', x: 387, z: 934, reachable: true, pixels: 22611 },
+    { name: 'Lounge', x: 242, z: 925, reachable: true, pixels: 12453 },
+    { name: 'Terrace', x: 337, z: 988, reachable: true, pixels: 5917 }
+  ]
+}

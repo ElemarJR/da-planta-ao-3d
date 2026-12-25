@@ -1,0 +1,50 @@
+{
+  "id": "F08",
+  "title": "Projeções de uma mesma coordenada",
+  "doc": "07",
+  "kind": "dados",
+  "refs": [
+    "model.py",
+    "geometry.js",
+    "app.js",
+    "scene.js"
+  ],
+  "note": "As caixas perdem a forma detalhada. O plano mantém o vão nominal mesmo quando a folha se move.",
+  "rows": [
+    [
+      "Pixels XZ",
+      "registro",
+      "Intervalos",
+      "serializar",
+      "model.json"
+    ],
+    [
+      "model.json",
+      "segment",
+      "Retângulo",
+      "desenhar",
+      "SVG"
+    ],
+    [
+      "model.json",
+      "segment",
+      "Retângulo",
+      "testar",
+      "Disco de Walk"
+    ],
+    [
+      "model.json",
+      "altura",
+      "Casca 3D",
+      "projetar",
+      "Imagem"
+    ],
+    [
+      "model.json",
+      "bounds",
+      "Extensões",
+      "dividir por 45",
+      "Metros nominais"
+    ]
+  ]
+}

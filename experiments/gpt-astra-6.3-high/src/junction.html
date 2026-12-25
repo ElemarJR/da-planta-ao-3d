@@ -1,0 +1,11 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forma · Contorno da torre</title><style>
+body{background:#172727;color:#f7f3e9;font:16px/1.5 system-ui;max-width:1100px;margin:4vh auto;padding:0 4vw}h1{font:normal clamp(30px,4vw,56px) Georgia;margin:26px 0 12px}a{color:inherit}p{color:#c8d4cd}main{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}figure{margin:0}div{aspect-ratio:460/375;overflow:hidden;position:relative}img{width:556.522%;position:absolute;left:-286.957%;top:-34.667%}figcaption{padding:16px 0 6px}header{display:flex;justify-content:space-between;letter-spacing:.1em}
+</style><header>FORMA <a href="vistas.html">Ver a cidade inteira ↗</a></header>
+<h1>Contorno da torre</h1><p>Na R15, uma segunda varanda aparecia no céu, à esquerda da torre. Na R16, a junção entre os dois panoramas acompanha o edifício. Clique em cada detalhe para abrir a captura completa.</p>
+<main></main><script>
+for(const t of [14,21])for(const r of [15,16]){
+const url=(r===15?'history/r15/':'')+'views/bridge-'+t+'.jpg'
+document.querySelector('main').insertAdjacentHTML('beforeend',`<figure><figcaption>R${r} · ${t}h</figcaption><a href="${url}"><div><img alt="Torre na R${r}, às ${t} horas" src="${url}"></div></a></figure>`)
+}
+</script></html>

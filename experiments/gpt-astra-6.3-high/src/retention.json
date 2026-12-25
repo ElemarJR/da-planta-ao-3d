@@ -1,0 +1,126 @@
+{
+  "sha256": "5a7dc309f5248e3a55e628f99d50057a76cd1fccf31d8b85e1888c637ef3df41",
+  "runs": [
+    {
+      "geometries": 107,
+      "textures": 28,
+      "programs": 27,
+      "usedSize": 6593300,
+      "totalSize": 9158656,
+      "embedderHeapUsedSize": 1762904,
+      "backingStorageSize": 237343805,
+      "documents": 1,
+      "nodes": 880,
+      "jsEventListeners": 44
+    },
+    {
+      "geometries": 107,
+      "textures": 28,
+      "programs": 27,
+      "usedSize": 6894408,
+      "totalSize": 7585792,
+      "embedderHeapUsedSize": 1447408,
+      "backingStorageSize": 237343805,
+      "documents": 1,
+      "nodes": 880,
+      "jsEventListeners": 44
+    },
+    {
+      "geometries": 107,
+      "textures": 28,
+      "programs": 27,
+      "usedSize": 6958404,
+      "totalSize": 7847936,
+      "embedderHeapUsedSize": 1413344,
+      "backingStorageSize": 237343805,
+      "documents": 1,
+      "nodes": 880,
+      "jsEventListeners": 44
+    },
+    {
+      "geometries": 107,
+      "textures": 28,
+      "programs": 27,
+      "usedSize": 6995844,
+      "totalSize": 7847936,
+      "embedderHeapUsedSize": 1415192,
+      "backingStorageSize": 237343805,
+      "documents": 1,
+      "nodes": 880,
+      "jsEventListeners": 44
+    },
+    {
+      "geometries": 107,
+      "textures": 28,
+      "programs": 27,
+      "usedSize": 7001056,
+      "totalSize": 7847936,
+      "embedderHeapUsedSize": 1417048,
+      "backingStorageSize": 237343805,
+      "documents": 1,
+      "nodes": 880,
+      "jsEventListeners": 44
+    },
+    {
+      "geometries": 107,
+      "textures": 28,
+      "programs": 27,
+      "usedSize": 7011528,
+      "totalSize": 7847936,
+      "embedderHeapUsedSize": 1418912,
+      "backingStorageSize": 237343805,
+      "documents": 1,
+      "nodes": 880,
+      "jsEventListeners": 44
+    },
+    {
+      "geometries": 107,
+      "textures": 28,
+      "programs": 27,
+      "usedSize": 7030988,
+      "totalSize": 7847936,
+      "embedderHeapUsedSize": 1420736,
+      "backingStorageSize": 237343805,
+      "documents": 1,
+      "nodes": 880,
+      "jsEventListeners": 44
+    },
+    {
+      "geometries": 107,
+      "textures": 28,
+      "programs": 27,
+      "usedSize": 7045572,
+      "totalSize": 8110080,
+      "embedderHeapUsedSize": 1422608,
+      "backingStorageSize": 237343805,
+      "documents": 1,
+      "nodes": 880,
+      "jsEventListeners": 44
+    },
+    {
+      "geometries": 107,
+      "textures": 28,
+      "programs": 27,
+      "usedSize": 7049588,
+      "totalSize": 7847936,
+      "embedderHeapUsedSize": 1424432,
+      "backingStorageSize": 237343805,
+      "documents": 1,
+      "nodes": 880,
+      "jsEventListeners": 44
+    },
+    {
+      "geometries": 107,
+      "textures": 28,
+      "programs": 27,
+      "usedSize": 7054016,
+      "totalSize": 8110080,
+      "embedderHeapUsedSize": 1426320,
+      "backingStorageSize": 237343805,
+      "documents": 1,
+      "nodes": 880,
+      "jsEventListeners": 44
+    }
+  ],
+  "errors": []
+}

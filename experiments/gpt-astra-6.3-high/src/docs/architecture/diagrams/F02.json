@@ -1,0 +1,43 @@
+{
+  "id": "F02",
+  "title": "O que cruza a fronteira do produto",
+  "doc": "02",
+  "kind": "contexto",
+  "refs": [
+    "brief.md",
+    "assets.md",
+    "shell.html",
+    "benchmark.mjs"
+  ],
+  "note": "O visitante depende do navegador. Rede para aquisição e máquina de produção ficam fora da abertura local.",
+  "rows": [
+    [
+      "Fornecedor",
+      "planta",
+      "Produção",
+      "entrega",
+      "Página local"
+    ],
+    [
+      "Fontes externas",
+      "insumos",
+      "Produção",
+      "gera",
+      "Página local"
+    ],
+    [
+      "Visitante",
+      "gestos",
+      "Página local",
+      "WebGL 2",
+      "Navegador e GPU"
+    ],
+    [
+      "Automação",
+      "comandos",
+      "Página local",
+      "capturas",
+      "Avaliadores"
+    ]
+  ]
+}

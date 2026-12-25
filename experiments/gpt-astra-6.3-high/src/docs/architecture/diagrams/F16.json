@@ -1,0 +1,43 @@
+{
+  "id": "F16",
+  "title": "Relógios do ensaio",
+  "doc": "11",
+  "kind": "sequência",
+  "refs": [
+    "benchmark.mjs",
+    "audit-timing.mjs"
+  ],
+  "note": "Resumo de uma iteração com extensão disponível. A coleta GPU é assíncrona e pode terminar em iterações posteriores.",
+  "rows": [
+    [
+      "Chrome",
+      "Ensaio",
+      "Cliente",
+      "WebGL"
+    ],
+    [
+      "01 timestamp e chegada"
+    ],
+    [
+      "13 consultar pendências anteriores"
+    ],
+    [
+      "13 iniciar tempo de GPU"
+    ],
+    [
+      "12 aplicar ações vencidas e pose"
+    ],
+    [
+      "23 submeter quadro"
+    ],
+    [
+      "21 render retorna"
+    ],
+    [
+      "13 encerrar consulta"
+    ],
+    [
+      "01 novo timestamp para intervalo"
+    ]
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.1.0",
+  "canonical_wall_precision_within_4px_pct": 97.21,
+  "room_polygon_overlaps": [],
+  "interior_floor_voids": [],
+  "opening_room_binding_mismatches": [],
+  "full_exterior_envelope_px": [
+    27,
+    34,
+    718,
+    1046
+  ],
+  "full_exterior_width_deviation_pct": 0.0,
+  "full_exterior_depth_deviation_pct": 0.0,
+  "macro_interior_ew_deviation_pct": 0.0,
+  "macro_interior_ns_deviation_pct": 0.221,
+  "rooms_summary": [
+    {
+      "id": "master_suite",
+      "name": "Master Suite",
+      "width_m": 6.3953,
+      "depth_m": 3.2093,
+      "area_m2": 20.52
+    },
+    {
+      "id": "master_closet",
+      "name": "Master Walk-in Closet",
+      "width_m": 5.2093,
+      "depth_m": 2.2326,
+      "area_m2": 11.63
+    },
+    {
+      "id": "master_bath",
+      "name": "Master Spa Bathroom",
+      "width_m": 3.1163,
+      "depth_m": 3.5814,
+      "area_m2": 10.32
+    },
+    {
+      "id": "suite_2",
+      "name": "Suite 2 (North-West)",
+      "width_m": 3.2558,
+      "depth_m": 4.6512,
+      "area_m2": 11.9
+    },
+    {
+      "id": "bath_2",
+      "name": "Suite 2 Bathroom",
+      "width_m": 2.6744,
+      "depth_m": 1.3023,
+      "area_m2": 2.86
+    },
+    {
+      "id": "bath_3",
+      "name": "Suite 3 Bathroom",
+      "width_m": 2.6744,
+      "depth_m": 1.2558,
+      "area_m2": 2.77
+    },
+    {
+      "id": "suite_3",
+      "name": "Suite 3 (Mid-West)",
+      "width_m": 3.2558,
+      "depth_m": 4.4651,
+      "area_m2": 11.39
+    },
+    {
+      "id": "bath_4",
+      "name": "Suite 4 Bathroom",
+      "width_m": 2.6744,
+      "depth_m": 1.2093,
+      "area_m2": 2.69
+    },
+    {
+      "id": "suite_4",
+      "name": "Suite 4 (South-West)",
+      "width_m": 3.2558,
+      "depth_m": 4.3256,
+      "area_m2": 11.03
+    },
+    {
+      "id": "corridor_bedrooms",
+      "name": "Intimate Gallery & Corridor",
+      "width_m": 3.9535,
+      "depth_m": 13.4884,
+      "area_m2": 19.35
+    },
+    {
+      "id": "powder_room",
+      "name": "Powder Room (Lavabo)",
+      "width_m": 1.3256,
+      "depth_m": 1.6744,
+      "area_m2": 1.79
+    },
+    {
+      "id": "social_hall",
+      "name": "Social Elevator Gallery",
+      "width_m": 4.0465,
+      "depth_m": 1.1163,
+      "area_m2": 4.52
+    },
+    {
+      "id": "tv_lounge",
+      "name": "Home Theater & TV Lounge",
+      "width_m": 4.093,
+      "depth_m": 4.2326,
+      "area_m2": 17.32
+    },
+    {
+      "id": "living_room",
+      "name": "Grand Formal Living Room",
+      "width_m": 5.2093,
+      "depth_m": 4.9302,
+      "area_m2": 24.59
+    },
+    {
+      "id": "south_terrace",
+      "name": "South Panoramic Terrace",
+      "width_m": 4.5116,
+      "depth_m": 1.6744,
+      "area_m2": 7.55
+    },
+    {
+      "id": "dining_room",
+      "name": "Formal Dining Room",
+      "width_m": 5.186,
+      "depth_m": 4.9302,
+      "area_m2": 23.3
+    },
+    {
+      "id": "gourmet_area",
+      "name": "Gourmet Balcony & Bar",
+      "width_m": 5.4186,
+      "depth_m": 3.5814,
+      "area_m2": 19.41
+    },
+    {
+      "id": "wine_cellar",
+      "name": "Walk-in Wine Cellar",
+      "width_m": 1.1163,
+      "depth_m": 1.2558,
+      "area_m2": 1.4
+    },
+    {
+      "id": "pantry",
+      "name": "Walk-in Dry Pantry",
+      "width_m": 1.0698,
+      "depth_m": 0.9302,
+      "area_m2": 1.0
+    },
+    {
+      "id": "kitchen",
+      "name": "Chef's Kitchen",
+      "width_m": 3.1628,
+      "depth_m": 2.3721,
+      "area_m2": 7.5
+    },
+    {
+      "id": "service_hall",
+      "name": "Service Hall & Lobby",
+      "width_m": 2.3721,
+      "depth_m": 5.1628,
+      "area_m2": 7.17
+    },
+    {
+      "id": "laundry",
+      "name": "Laundry & Utility Gallery",
+      "width_m": 5.6744,
+      "depth_m": 1.5814,
+      "area_m2": 8.97
+    },
+    {
+      "id": "staff_bedroom",
+      "name": "Staff Suite",
+      "width_m": 1.6512,
+      "depth_m": 2.186,
+      "area_m2": 3.35
+    },
+    {
+      "id": "staff_bath",
+      "name": "Staff Bathroom",
+      "width_m": 1.093,
+      "depth_m": 1.7674,
+      "area_m2": 1.93
+    }
+  ]
+}

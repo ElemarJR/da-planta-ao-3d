@@ -1,0 +1,9 @@
+{
+  "total_navigable_rooms": 24,
+  "reachable_rooms_bfs": 24,
+  "unreachable_rooms": 0,
+  "total_walls": 64,
+  "total_openings": 44,
+  "invalid_openings": 0,
+  "topology_pass": true
+}

@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-25T05:18:13.856Z",
+  "bootInfo": {
+    "wallMs": 3681,
+    "appBootMs": 3377,
+    "shaderWarmupMs": 2631,
+    "webglRenderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Max, Unspecified Version)",
+    "webglVendor": "Google Inc. (Apple)"
+  },
+  "externalRequests": [],
+  "consoleErrors": [],
+  "results": [
+    {
+      "name": "Application boots cleanly offline (awaits all textures & prewarms shaders)",
+      "pass": true,
+      "detail": "appBootMs=3377, warmupMs=2631, external=0"
+    },
+    {
+      "name": "Visualization modes preserve camera pose AND timeOfDay",
+      "pass": true,
+      "detail": "{\"maxDelta\":0,\"tCinematic\":11.25,\"tEnd\":11.25,\"maquetteOff\":true}"
+    },
+    {
+      "name": "Real keyboard shortcuts (F1/F2/F3, Free Cam E ascend conflict-free, M drawer, T tour, R stops tour)",
+      "pass": true,
+      "detail": "{\"inFreeCam\":true,\"afterE\":{\"drawerStillClosed\":true,\"ascendedY\":true},\"drawerOpenedByM\":true,\"inOrbitByF3\":true,\"inFpByF1\":true,\"tourStartedByT\":true,\"rStoppedTour\":true}"
+    },
+    {
+      "name": "Automated cinematic walkthrough spline maintains zero wall collision across 241 samples",
+      "pass": true,
+      "detail": "{\"samples\":241,\"maxCollisionPushM\":0,\"worstU\":0,\"minForwardWallM\":1.654,\"worstForwardU\":0.6}"
+    },
+    {
+      "name": "Wall collision & dynamic door open/close collision",
+      "pass": true,
+      "detail": "{\"wallBlocked\":true,\"blockedWhenClosed\":true,\"passableWhenOpen\":true}"
+    },
+    {
+      "name": "All 24 canonical rooms accessible & tracked by interactive floor plan",
+      "pass": true,
+      "detail": "24/24 exact"
+    },
+    {
+      "name": "Lights, Time-of-Day, Curtains, Furnished/Unfurnished, Hardware Cutaway & UI Restore Sync",
+      "pass": true,
+      "detail": "{\"lightsOk\":true,\"todOk\":true,\"curtainsOk\":true,\"unfurnishedOk\":true,\"cutawayClipActive\":true,\"drawerSynced\":true}"
+    },
+    {
+      "name": "Zero console/runtime errors during full UX sweep",
+      "pass": true,
+      "detail": "errors=0"
+    }
+  ]
+}
